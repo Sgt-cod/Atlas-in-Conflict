@@ -1,0 +1,13 @@
+# tier: outlet = news organisation | official = institutional source
+# org:  publisher group — several feeds of the SAME org count as ONE independent source
+# authority (official only): neutral = IGO/humanitarian body | party = a government/belligerent
+feeds:
+  - {id: bbc_world,       name: "BBC News",        org: bbc,        tier: outlet, region: world,       url: "https://feeds.bbci.co.uk/news/world/rss.xml"}
+  - {id: bbc_europe,      name: "BBC News",        org: bbc,        tier: outlet, region: europe,      url: "https://feeds.bbci.co.uk/news/world/europe/rss.xml"}
+  - {id: bbc_middle_east, name: "BBC News",        org: bbc,        tier: outlet, region: middle_east, url: "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml"}
+  - {id: bbc_asia,        name: "BBC News",        org: bbc,        tier: outlet, region: asia,        url: "https://feeds.bbci.co.uk/news/world/asia/rss.xml"}
+  - {id: guardian_world,  name: "The Guardian",    org: guardian,   tier: outlet, region: world,       url: "https://www.theguardian.com/world/rss"}
+  - {id: aljazeera_en,    name: "Al Jazeera English", org: aljazeera, tier: outlet, region: world,     url: "https://www.aljazeera.com/xml/rss/all.xml"}
+  - {id: npr_world,       name: "NPR",             org: npr,        tier: outlet, region: world,       url: "https://feeds.npr.org/1004/rss.xml"}
+  - {id: sky_world,       name: "Sky News",        org: sky,        tier: outlet, region: world,       url: "https://feeds.skynews.com/feeds/rss/world.xml"}
+  - {id: un_news,         name: "UN News",         org: un,         tier: official, authority: neutral, region: world, url: "https://news.un.org/feed/subscribe/en/news/all/rss.xml"}

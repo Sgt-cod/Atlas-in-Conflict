@@ -1,0 +1,10 @@
+# An article is a candidate only if it matches ≥1 include keyword (prefix match) and no exclude keyword.
+include: [war, warfare, conflict, ceasefire, truce, military, troops, soldier, army, missile, drone, airstrike, strike, shell, offensive, invasion, occupation, frontline, attack, bomb, nuclear, sanction, treaty, summit, diplomat, talks, negotiat, peace, hostage, border, coup, insurgent, militia, rebel, terror, security council, nato, defence, defense, navy, warship, blockade, annex, refugee, humanitarian, genocide, tribunal, embargo, arms]
+exclude: [football, soccer, cricket, tennis, olympic, golf, rugby, oscars, grammy, celebrity, recipe, horoscope, royal wedding, box office, fashion, album, netflix]
+conflict_boost: [war, ceasefire, missile, airstrike, invasion, offensive, nuclear, sanction, hostage, troops]
+gdelt:
+  queries:
+    - '(war OR ceasefire OR airstrike OR missile OR invasion) sourcelang:english'
+    - '(sanctions OR "security council" OR nuclear OR hostage OR "peace talks") sourcelang:english'
+  timespan: "6h"
+  max_records: 75

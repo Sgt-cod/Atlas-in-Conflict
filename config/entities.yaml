@@ -1,0 +1,502 @@
+# Entity registry — the ONLY way scripts may reference people/places/orgs for media and maps.
+# wikidata: optional QID. The resolver verifies the live Wikidata label matches `label`/`aliases`
+#           before trusting it, so a wrong QID is rejected rather than used. Run
+#           `python -m geonews validate-registry` after editing.  No QID → resolved by label search.
+# iso3:     Natural Earth ADM0_A3 code (used to highlight countries on maps).
+# lat/lon:  used for map markers (never taken from the LLM).
+entities:
+- id: ukraine
+  type: country
+  label: Ukraine
+  aliases: [Ukrainian, Ukrainians]
+  wikidata: Q212
+  iso3: UKR
+- id: russia
+  type: country
+  label: Russia
+  aliases: [Russian, Russians, Kremlin]
+  wikidata: Q159
+  iso3: RUS
+- id: israel
+  type: country
+  label: Israel
+  aliases: [Israeli, Israelis]
+  wikidata: Q801
+  iso3: ISR
+- id: palestine
+  type: country
+  label: Palestine
+  aliases: [Palestinian, Palestinians]
+  wikidata: Q219060
+  iso3: PSX
+- id: iran
+  type: country
+  label: Iran
+  aliases: [Iranian, Iranians]
+  wikidata: Q794
+  iso3: IRN
+- id: china
+  type: country
+  label: China
+  aliases: [Chinese, Beijing government]
+  wikidata: Q148
+  iso3: CHN
+- id: united_states
+  type: country
+  label: United States
+  aliases: [U.S., US, American, Americans, Pentagon, White House]
+  wikidata: Q30
+  iso3: USA
+- id: taiwan
+  type: country
+  label: Taiwan
+  aliases: [Taiwanese]
+  wikidata: Q865
+  iso3: TWN
+- id: syria
+  type: country
+  label: Syria
+  aliases: [Syrian, Syrians]
+  wikidata: Q858
+  iso3: SYR
+- id: lebanon
+  type: country
+  label: Lebanon
+  aliases: [Lebanese]
+  wikidata: Q822
+  iso3: LBN
+- id: yemen
+  type: country
+  label: Yemen
+  aliases: [Yemeni]
+  wikidata: Q805
+  iso3: YEM
+- id: sudan
+  type: country
+  label: Sudan
+  aliases: [Sudanese]
+  wikidata: Q1049
+  iso3: SDN
+- id: north_korea
+  type: country
+  label: North Korea
+  aliases: [North Korean, DPRK]
+  wikidata: Q423
+  iso3: PRK
+- id: south_korea
+  type: country
+  label: South Korea
+  aliases: [South Korean]
+  wikidata: Q884
+  iso3: KOR
+- id: india
+  type: country
+  label: India
+  aliases: [Indian, Indians]
+  wikidata: Q668
+  iso3: IND
+- id: pakistan
+  type: country
+  label: Pakistan
+  aliases: [Pakistani]
+  wikidata: Q843
+  iso3: PAK
+- id: turkey
+  type: country
+  label: Turkey
+  aliases: [Turkish, Türkiye, Turkiye]
+  wikidata: Q43
+  iso3: TUR
+- id: saudi_arabia
+  type: country
+  label: Saudi Arabia
+  aliases: [Saudi]
+  wikidata: Q851
+  iso3: SAU
+- id: iraq
+  type: country
+  label: Iraq
+  aliases: [Iraqi, Iraqis]
+  wikidata: Q796
+  iso3: IRQ
+- id: afghanistan
+  type: country
+  label: Afghanistan
+  aliases: [Afghan, Taliban government]
+  wikidata: Q889
+  iso3: AFG
+- id: egypt
+  type: country
+  label: Egypt
+  aliases: [Egyptian]
+  wikidata: Q79
+  iso3: EGY
+- id: jordan
+  type: country
+  label: Jordan
+  aliases: [Jordanian]
+  wikidata: Q810
+  iso3: JOR
+- id: qatar
+  type: country
+  label: Qatar
+  aliases: [Qatari]
+  wikidata: Q846
+  iso3: QAT
+- id: armenia
+  type: country
+  label: Armenia
+  aliases: [Armenian]
+  wikidata: Q399
+  iso3: ARM
+- id: azerbaijan
+  type: country
+  label: Azerbaijan
+  aliases: [Azerbaijani]
+  wikidata: Q227
+  iso3: AZE
+- id: georgia
+  type: country
+  label: Georgia
+  aliases: [Georgian]
+  wikidata: Q230
+  iso3: GEO
+- id: belarus
+  type: country
+  label: Belarus
+  aliases: [Belarusian]
+  wikidata: Q184
+  iso3: BLR
+- id: poland
+  type: country
+  label: Poland
+  aliases: [Polish]
+  wikidata: Q36
+  iso3: POL
+- id: germany
+  type: country
+  label: Germany
+  aliases: [German, Germans]
+  wikidata: Q183
+  iso3: DEU
+- id: france
+  type: country
+  label: France
+  aliases: [French]
+  wikidata: Q142
+  iso3: FRA
+- id: united_kingdom
+  type: country
+  label: United Kingdom
+  aliases: [UK, U.K., Britain, British, Downing Street]
+  wikidata: Q145
+  iso3: GBR
+- id: japan
+  type: country
+  label: Japan
+  aliases: [Japanese]
+  wikidata: Q17
+  iso3: JPN
+- id: myanmar
+  type: country
+  label: Myanmar
+  aliases: [Burma, Burmese]
+  wikidata: Q836
+  iso3: MMR
+- id: ethiopia
+  type: country
+  label: Ethiopia
+  aliases: [Ethiopian]
+  wikidata: Q115
+  iso3: ETH
+- id: dr_congo
+  type: country
+  label: Democratic Republic of the Congo
+  aliases: [DR Congo, DRC, Congolese]
+  wikidata: Q974
+  iso3: COD
+- id: somalia
+  type: country
+  label: Somalia
+  aliases: [Somali]
+  wikidata: Q1045
+  iso3: SOM
+- id: libya
+  type: country
+  label: Libya
+  aliases: [Libyan]
+  wikidata: Q1016
+  iso3: LBY
+- id: venezuela
+  type: country
+  label: Venezuela
+  aliases: [Venezuelan]
+  wikidata: Q717
+  iso3: VEN
+- id: serbia
+  type: country
+  label: Serbia
+  aliases: [Serbian]
+  wikidata: Q403
+  iso3: SRB
+- id: philippines
+  type: country
+  label: Philippines
+  aliases: [Philippine, Filipino]
+  wikidata: Q928
+  iso3: PHL
+- id: kyiv
+  type: place
+  label: Kyiv
+  aliases: [Kiev]
+  wikidata: Q1899
+  lat: 50.45
+  lon: 30.52
+- id: kharkiv
+  type: place
+  label: Kharkiv
+  aliases: [Kharkov]
+  wikidata: Q42308
+  lat: 49.99
+  lon: 36.23
+- id: odesa
+  type: place
+  label: Odesa
+  aliases: [Odessa]
+  wikidata: Q1874
+  lat: 46.48
+  lon: 30.73
+- id: crimea
+  type: place
+  label: Crimea
+  aliases: []
+  wikidata: Q7835
+  lat: 45.3
+  lon: 34.4
+- id: donbas
+  type: place
+  label: Donbas
+  aliases: [Donbass]
+  lat: 48.0
+  lon: 37.8
+- id: moscow
+  type: place
+  label: Moscow
+  aliases: []
+  wikidata: Q649
+  lat: 55.75
+  lon: 37.62
+- id: jerusalem
+  type: place
+  label: Jerusalem
+  aliases: []
+  wikidata: Q1218
+  lat: 31.77
+  lon: 35.21
+- id: tel_aviv
+  type: place
+  label: Tel Aviv
+  aliases: []
+  wikidata: Q33935
+  lat: 32.08
+  lon: 34.78
+- id: gaza
+  type: place
+  label: Gaza Strip
+  aliases: [Gaza]
+  wikidata: Q39760
+  lat: 31.42
+  lon: 34.36
+- id: west_bank
+  type: place
+  label: West Bank
+  aliases: []
+  wikidata: Q36678
+  lat: 32.0
+  lon: 35.25
+- id: tehran
+  type: place
+  label: Tehran
+  aliases: []
+  wikidata: Q3616
+  lat: 35.69
+  lon: 51.39
+- id: beirut
+  type: place
+  label: Beirut
+  aliases: []
+  wikidata: Q3820
+  lat: 33.89
+  lon: 35.5
+- id: damascus
+  type: place
+  label: Damascus
+  aliases: []
+  wikidata: Q3766
+  lat: 33.51
+  lon: 36.29
+- id: baghdad
+  type: place
+  label: Baghdad
+  aliases: []
+  wikidata: Q1530
+  lat: 33.31
+  lon: 44.37
+- id: kabul
+  type: place
+  label: Kabul
+  aliases: []
+  wikidata: Q5838
+  lat: 34.53
+  lon: 69.17
+- id: khartoum
+  type: place
+  label: Khartoum
+  aliases: []
+  wikidata: Q1963
+  lat: 15.5
+  lon: 32.56
+- id: sanaa
+  type: place
+  label: Sanaa
+  aliases: [Sana'a]
+  lat: 15.37
+  lon: 44.19
+- id: taipei
+  type: place
+  label: Taipei
+  aliases: []
+  wikidata: Q1867
+  lat: 25.03
+  lon: 121.57
+- id: beijing
+  type: place
+  label: Beijing
+  aliases: []
+  wikidata: Q956
+  lat: 39.9
+  lon: 116.4
+- id: pyongyang
+  type: place
+  label: Pyongyang
+  aliases: []
+  wikidata: Q18808
+  lat: 39.04
+  lon: 125.76
+- id: seoul
+  type: place
+  label: Seoul
+  aliases: []
+  wikidata: Q8684
+  lat: 37.57
+  lon: 126.98
+- id: washington_dc
+  type: place
+  label: Washington, D.C.
+  aliases: [Washington D.C.]
+  wikidata: Q61
+  lat: 38.9
+  lon: -77.04
+- id: strait_of_hormuz
+  type: place
+  label: Strait of Hormuz
+  aliases: [Hormuz]
+  lat: 26.57
+  lon: 56.25
+- id: red_sea
+  type: place
+  label: Red Sea
+  aliases: []
+  lat: 20.0
+  lon: 38.5
+- id: black_sea
+  type: place
+  label: Black Sea
+  aliases: []
+  wikidata: Q166
+  lat: 43.3
+  lon: 34.0
+- id: taiwan_strait
+  type: place
+  label: Taiwan Strait
+  aliases: []
+  lat: 24.5
+  lon: 119.5
+- id: nato
+  type: org
+  label: NATO
+  aliases: [North Atlantic Treaty Organization, North Atlantic Treaty Organisation]
+  wikidata: Q7184
+- id: united_nations
+  type: org
+  label: United Nations
+  aliases: [UN, U.N.]
+  wikidata: Q1065
+- id: european_union
+  type: org
+  label: European Union
+  aliases: [EU, E.U., Brussels]
+  wikidata: Q458
+- id: un_security_council
+  type: org
+  label: UN Security Council
+  aliases: [Security Council]
+  wikidata: Q37470
+- id: hamas
+  type: org
+  label: Hamas
+  aliases: []
+  wikidata: Q41183
+- id: hezbollah
+  type: org
+  label: Hezbollah
+  aliases: [Hizbollah]
+  wikidata: Q41925
+- id: houthis
+  type: org
+  label: Houthis
+  aliases: [Houthi, Ansar Allah]
+- id: iaea
+  type: org
+  label: International Atomic Energy Agency
+  aliases: [IAEA]
+- id: putin
+  type: person
+  label: Vladimir Putin
+  aliases: [Putin]
+- id: zelensky
+  type: person
+  label: Volodymyr Zelensky
+  aliases: [Zelensky, Zelenskyy, Zelenskiy]
+- id: netanyahu
+  type: person
+  label: Benjamin Netanyahu
+  aliases: [Netanyahu]
+- id: xi
+  type: person
+  label: Xi Jinping
+  aliases: [Xi]
+- id: trump
+  type: person
+  label: Donald Trump
+  aliases: [Trump]
+- id: erdogan
+  type: person
+  label: Recep Tayyip Erdoğan
+  aliases: [Erdogan, Erdoğan]
+- id: modi
+  type: person
+  label: Narendra Modi
+  aliases: [Modi]
+- id: kim_jong_un
+  type: person
+  label: Kim Jong Un
+  aliases: [Kim Jong-un]
+- id: guterres
+  type: person
+  label: António Guterres
+  aliases: [Antonio Guterres, Guterres]
+- id: macron
+  type: person
+  label: Emmanuel Macron
+  aliases: [Macron]

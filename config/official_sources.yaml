@@ -1,0 +1,14 @@
+# Extra official feeds used ONLY for confirmation. Failing feeds are logged and skipped.
+# Run `python -m geonews check-feeds` and enable/disable entries based on the report.
+# authority: neutral → can confirm facts (events, casualties) · party → can only confirm
+# that the body itself said/decided something (a belligerent's claim is "reported").
+official:
+  - {id: reliefweb,   name: "ReliefWeb (OCHA)", org: reliefweb, authority: neutral, enabled: true,  url: "https://reliefweb.int/updates/rss.xml"}
+  - {id: iaea,        name: "IAEA",             org: iaea,      authority: neutral, enabled: true,  url: "https://www.iaea.org/feeds/topnews"}
+  - {id: eu_council,  name: "Council of the EU", org: eu_council, authority: party, enabled: true, url: "https://www.consilium.europa.eu/en/rss/pressreleases.ashx"}
+  - {id: uk_mod,      name: "UK Ministry of Defence", org: uk_mod, authority: party, enabled: true, url: "https://www.gov.uk/government/organisations/ministry-of-defence.atom"}
+  - {id: uk_fcdo,     name: "UK FCDO",         org: uk_fcdo,   authority: party, enabled: true,  url: "https://www.gov.uk/government/organisations/foreign-commonwealth-development-office.atom"}
+  - {id: kremlin_en,  name: "Kremlin (English)", org: kremlin, authority: party, enabled: true,  url: "http://en.kremlin.ru/events/president/news/feed"}
+  # Unverified URLs — confirm with check-feeds before enabling:
+  - {id: us_state,    name: "US State Dept",   org: us_state,  authority: party, enabled: false, url: "https://www.state.gov/rss-feed/press-releases/feed/"}
+  - {id: nato,        name: "NATO",            org: nato,      authority: party, enabled: false, url: "https://www.nato.int/cps/en/natohq/news.rss"}
