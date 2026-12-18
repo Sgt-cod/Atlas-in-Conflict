@@ -297,6 +297,14 @@ class Pipeline:
                         [e for p in preps for e in p.cluster.entities[:4]])
 
     # ── delivery ────────────────────────────────────────────────────────────
+    @staticmethod
+    def _tg_note(tg, text: str) -> None:
+        if tg:
+            try:
+                tg.send(text)
+            except Exception:  # noqa: BLE001
+                pass
+
     def deliver(self, v: VideoOut) -> dict:
         entry = {"format": v.fmt, "title": v.title, "cluster_ids": v.cluster_ids, "signature": v.signature,
                  "entities": v.entities, "claims": v.claims_summary, "manifest": v.manifest_path.name}
@@ -322,8 +330,14 @@ class Pipeline:
         elif decision != "approve":
             entry.update(status="rejected", reason=decision)
             log.info("not uploading (%s)", decision)
+            self._tg_note(tg, f"⚠️ Not uploaded: {decision} (no click received in time, or Telegram error)" if decision in ("timeout", "error")
+                          else "❌ Rejected, nothing uploaded.")
         else:
-            up = self._uploader().upload(v.path, v.title, v.description, v.tags, self.s.get("youtube.privacy"), v.thumbnail)
+            try:
+                up = self._uploader().upload(v.path, v.title, v.description, v.tags, self.s.get("youtube.privacy"), v.thumbnail)
+            except Exception as e:  # noqa: BLE001
+                self._tg_note(tg, f"❌ YouTube upload FAILED: {type(e).__name__}: {str(e)[:600]}")
+                raise
             entry.update(status="uploaded", **up)
             if tg:
                 try:
