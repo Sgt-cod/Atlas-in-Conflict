@@ -14,6 +14,15 @@ def _settings() -> Settings:
     return Settings.load()
 
 
+def _tg_report(s: Settings, text: str) -> None:
+    """Best-effort run report to Telegram so a silent/green run never leaves you guessing."""
+    try:
+        from .telegram import Telegram
+        Telegram(s).send(text[:3500])
+    except Exception as e:  # noqa: BLE001
+        get_logger("cli").warning("telegram report not sent: %s", e)
+
+
 def cmd_run(a) -> int:
     s = _settings()
     run_id = time.strftime("%Y%m%dT%H%M%SZ", time.gmtime())
@@ -32,7 +41,18 @@ def cmd_run(a) -> int:
         summ = p.run(a.format, a.count)
     except MissingSecret as e:
         log.error("%s", e)
+        _tg_report(s, f"❌ Run aborted: {e}")
         return 2
+    except Exception as e:  # noqa: BLE001
+        log.exception("run crashed")
+        _tg_report(s, f"❌ Run crashed: {type(e).__name__}: {str(e)[:500]}")
+        raise
+    lines = [f"{'🧪 DRY-RUN' if summ.dry_run else '▶️ RUN'} {a.format}: produced={len(summ.produced)} skipped={len(summ.skipped)} errors={len(summ.errors)}"]
+    lines += [f"• skipped: {x.get('reason', '')[:160]}" for x in summ.skipped[:4]]
+    lines += [f"• error: {x[:200]}" for x in summ.errors[:3]]
+    if not summ.produced and not summ.skipped and not summ.errors:
+        lines.append("• nothing to do (daily limit reached, format disabled, or no eligible stories)")
+    _tg_report(s, "\n".join(lines))
     print(json.dumps({"produced": len(summ.produced), "skipped": summ.skipped, "errors": summ.errors, "dry_run": summ.dry_run}, indent=1))
     return 1 if summ.errors and not summ.produced else 0
 
