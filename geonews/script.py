@@ -9,7 +9,7 @@ from pydantic import ValidationError
 from . import prompts, schemas, verify
 from .config import Settings
 from .entities import Registry
-from .gemini import LLM, GeminiError
+from .gemini import LLM, GeminiError, GeminiFatal
 from .logging_setup import get_logger
 from .models import Article, Cluster
 from .schemas import Claim, ClaimSet, ScriptOut
@@ -66,6 +66,8 @@ def extract_claims(cluster: Cluster, llm: LLM, settings: Settings) -> tuple[list
             errs = schemas.pydantic_errors(e)
             log.warning("claims invalid (attempt %d): %s", attempt + 1, errs[:3])
             continue
+        except GeminiFatal:
+            raise
         except GeminiError as e:
             raise StorySkipped(f"Gemini failed during claim extraction: {e}") from e
         claims = verify.finalize_claims(cs.claims, by_short)
@@ -105,6 +107,8 @@ def write_script(claims: list[Claim], evidence: dict[str, Article], cluster: Clu
             errs = schemas.pydantic_errors(e)
             log.warning("script schema invalid (attempt %d): %s", attempt + 1, errs[:3])
             continue
+        except GeminiFatal:
+            raise
         except GeminiError as e:
             raise StorySkipped(f"Gemini failed during scripting: {e}") from e
         errs = verify.validate_script(script, by_id, evidence, registry, scenes_range=scenes_rng,
