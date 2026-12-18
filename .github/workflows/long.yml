@@ -33,7 +33,7 @@ jobs:
           restore-keys: media-
       - name: Pull state branch
         env: {GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"}
-        run: scripts/state_sync.sh pull
+        run: bash scripts/state_sync.sh pull
       - name: Generate (long)
         id: gen
         run: |
@@ -77,7 +77,7 @@ jobs:
       - name: Push state
         if: ${{ always() }}
         env: {GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"}
-        run: scripts/state_sync.sh push
+        run: bash scripts/state_sync.sh push
       - name: Upload logs + manifests (+ review MP4 only for dry-runs)
         if: ${{ always() }}
         uses: actions/upload-artifact@v4
