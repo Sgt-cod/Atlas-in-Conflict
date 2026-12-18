@@ -1,0 +1,93 @@
+name: Daily long briefing
+on:
+  schedule:
+    - cron: '47 16 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "dry-run never uploads; auto = publish only if repo variable FF_PUBLISH_ENABLED=true"
+        type: choice
+        options: [dry-run, auto]
+        default: dry-run
+permissions:
+  contents: write          # only used to push the small JSON 'state' branch
+concurrency:
+  group: geonews-state     # serialises runs so state pushes never race
+  cancel-in-progress: false
+jobs:
+  run:
+    if: ${{ vars.PIPELINE_ENABLED != 'false' }}     # kill switch
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip, cache-dependency-path: requirements.txt}
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - run: pip install -r requirements.txt
+      - name: Restore external media cache (never committed to the repo)
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/geonews
+          key: media-${{ github.run_id }}
+          restore-keys: media-
+      - name: Pull state branch
+        env: {GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"}
+        run: scripts/state_sync.sh pull
+      - name: Generate (long)
+        id: gen
+        run: |
+          if [ "$EVENT" = "workflow_dispatch" ] && [ "$IN_MODE" = "dry-run" ]; then MODE=--dry-run
+          elif [ "$FF_PUBLISH_ENABLED" = "true" ]; then MODE=--publish
+          else MODE=--dry-run; fi
+          echo "mode=$MODE"
+          python -m geonews run --format long $MODE
+        env:
+          EVENT: ${{ github.event_name }}
+          IN_MODE: ${{ inputs.mode }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          FISH_API_KEY: ${{ secrets.FISH_API_KEY }}
+          FISH_VOICE_ID: ${{ secrets.FISH_VOICE_ID }}
+          FISH_MODEL: ${{ vars.FISH_MODEL }}
+          YOUTUBE_CREDENTIALS: ${{ secrets.YOUTUBE_CREDENTIALS }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          CANAL_YOUTUBE_URL: ${{ secrets.CANAL_YOUTUBE_URL }}
+          OPENVERSE_CLIENT_ID: ${{ secrets.OPENVERSE_CLIENT_ID }}
+          OPENVERSE_CLIENT_SECRET: ${{ secrets.OPENVERSE_CLIENT_SECRET }}
+          WIKIMEDIA_CONTACT: ${{ secrets.WIKIMEDIA_CONTACT }}
+          # ── feature flags / kill switch: repository VARIABLES (Settings → Secrets and variables → Variables)
+          PIPELINE_ENABLED: ${{ vars.PIPELINE_ENABLED }}
+          FF_PUBLISH_ENABLED: ${{ vars.FF_PUBLISH_ENABLED }}
+          FF_TELEGRAM_APPROVAL: ${{ vars.FF_TELEGRAM_APPROVAL }}
+          FF_TELEGRAM_NOTIFY: ${{ vars.FF_TELEGRAM_NOTIFY }}
+          FF_VISION_CHECK: ${{ vars.FF_VISION_CHECK }}
+          FF_GDELT_RADAR: ${{ vars.FF_GDELT_RADAR }}
+          FF_OFFICIAL_SOURCES: ${{ vars.FF_OFFICIAL_SOURCES }}
+          FF_PEXELS_FALLBACK: ${{ vars.FF_PEXELS_FALLBACK }}
+          FF_ALLOW_SHARE_ALIKE: ${{ vars.FF_ALLOW_SHARE_ALIKE }}
+          GN_YOUTUBE__PRIVACY: ${{ vars.YOUTUBE_PRIVACY }}
+          GN_GEMINI__MODEL: ${{ vars.GEMINI_MODEL }}
+          GN_FORMATS__SHORT__PER_DAY: ${{ vars.SHORTS_PER_DAY }}
+          GN_FORMATS__LONG__PER_DAY: ${{ vars.LONG_PER_DAY }}
+          GN_FORMATS__LONG__STORIES: ${{ vars.LONG_STORIES }}
+          GN_CHANNEL__NAME: ${{ vars.CHANNEL_NAME }}
+      - name: Push state
+        if: ${{ always() }}
+        env: {GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"}
+        run: scripts/state_sync.sh push
+      - name: Upload logs + manifests (+ review MP4 only for dry-runs)
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: long-${{ github.run_number }}
+          path: |
+            logs/
+            out/**/summary.json
+            out/**/manifest_*.json
+            out/**/thumbnail.jpg
+            out/**/*.mp4
+          retention-days: 3
+          if-no-files-found: ignore
