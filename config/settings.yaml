@@ -13,9 +13,9 @@ channel:
 
 flags:
   # SAFE DEFAULTS: nothing is uploaded until you flip publish_enabled to true.
-  publish_enabled: false         # master switch for any YouTube upload
+  publish_enabled: true         # master switch for any YouTube upload
   telegram_notify: true          # send review message (+ video if small enough)
-  telegram_approval: false       # wait for ✅/❌ in Telegram before uploading
+  telegram_approval: true       # wait for ✅/❌ in Telegram before uploading
   gdelt_radar: true              # GDELT = trending radar only, never evidence
   official_sources: true         # fetch official feeds for confirmation
   vision_check: false            # Gemini looks at candidate images (extra cost)
