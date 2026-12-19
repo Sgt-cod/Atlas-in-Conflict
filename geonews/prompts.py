@@ -47,8 +47,8 @@ Hard rules:
 Respond with JSON only."""
 
 FORMAT_NOTES = {
-    "short": "Vertical Short: ~40-55 seconds spoken. Fast, one idea per scene.",
-    "long": "One chapter of a longer daily briefing: a little more context per scene is fine.",
+    "short": "Vertical Short: ~35-55 seconds spoken. Fast, one idea per scene.",
+    "long": "One chapter of a longer daily briefing. Give every claim 2-3 spoken sentences (what happened, who says so, why it matters) using ONLY the claims; reach the word count by explaining, never by inventing.",
 }
 
 
