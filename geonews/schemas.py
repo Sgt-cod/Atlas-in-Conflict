@@ -284,3 +284,18 @@ def clip_to_limits(data, model):
         if subs and isinstance(data[name], (dict, list)):
             data[name] = clip_to_limits(data[name], subs[0])
     return data
+
+
+def degrade_incomplete_scenes(raw):
+    """If the model picked a visual type but forgot its data object (e.g. type 'map' without 'map'),
+    fall back to a plain photo scene instead of discarding the whole story. watch_next is left alone."""
+    if not isinstance(raw, dict):
+        return raw
+    for sc in raw.get("scenes") or []:
+        if not isinstance(sc, dict):
+            continue
+        want = _PAYLOAD.get(sc.get("type"))
+        if want and want != "watch_next" and want != "photo" and not sc.get(want):
+            sc["type"] = "photo"
+            sc["photo"] = {"entity_ids": [], "search_terms": [], "shot": "generic"}
+    return raw
