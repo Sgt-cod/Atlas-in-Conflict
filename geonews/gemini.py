@@ -49,6 +49,7 @@ class GeminiClient:
         self.thinking_budget, self.timeout = thinking_budget, timeout
         self.calls = 0
         self.fallback_model = fallback_model or None
+        self._fb_until = 0.0     # while now < this, use the fallback model
 
     def _payload(self, system: str, user: str, schema: dict | None, images: list[bytes] | None) -> dict:
         parts: list[dict] = [{"text": user}]
@@ -70,7 +71,8 @@ class GeminiClient:
         last = "unknown"
         for attempt in range(5):
             self.calls += 1
-            url = f"{BASE}/models/{self.model}:generateContent"
+            model = self.fallback_model if (self.fallback_model and time.time() < self._fb_until) else self.model
+            url = f"{BASE}/models/{model}:generateContent"
             try:
                 r = requests.post(url, headers=headers, json=self._payload(system, user, use_schema, images),
                                   timeout=self.timeout)
@@ -98,9 +100,9 @@ class GeminiClient:
                 continue
             if r.status_code == 429:
                 last = "HTTP 429"
-                if self.fallback_model and self.model != self.fallback_model:
-                    log.warning("Gemini 429 on %s → switching to fallback model %s", self.model, self.fallback_model)
-                    self.model = self.fallback_model  # quotas are per model; stays switched for the rest of the run
+                if self.fallback_model and model != self.fallback_model:
+                    log.warning("Gemini 429 on %s → using fallback model %s for the next 90s", model, self.fallback_model)
+                    self._fb_until = time.time() + 90   # quotas are per model; then go back to the stronger model
                     continue
                 m = re.search(r"retry in ([0-9.]+)s", r.text)
                 time.sleep(min(float(m.group(1)) + 2, 70) if m else 20 * (attempt + 1))
