@@ -119,10 +119,12 @@ def validate_script(script: ScriptOut, claims: dict[str, Claim], by_id: dict[str
     sc = script.scenes
     smin, smax = scenes_range
     if not smin <= len(sc) <= smax:
-        errs.append(f"need {smin}-{smax} scenes, got {len(sc)}")
+        errs.append(f"need {smin}-{smax} scenes, got {len(sc)}" + (f" — split the content into at least {smin} scenes" if len(sc) < smin else " — merge scenes"))
     words = sum(word_count(s.narration) for s in sc)
     if not words_range[0] <= words <= words_range[1]:
-        errs.append(f"total narration must be {words_range[0]}-{words_range[1]} words, got {words}")
+        errs.append(f"total narration must be {words_range[0]}-{words_range[1]} words, got {words}" + (
+            f" — add about {words_range[0] - words + 10} words: give each claim 2-3 spoken sentences (what happened, who says so, why it matters) "
+            f"using ONLY the claims, no new facts" if words < words_range[0] else " — shorten"))
 
     all_ev = [by_id[i] for c in claims.values() for i in c.evidence if i in by_id]
     all_nums = evidence_numbers(all_ev)
