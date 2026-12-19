@@ -42,11 +42,13 @@ def _extract_json(text: str) -> Any:
 
 class GeminiClient:
     def __init__(self, api_key: str, model: str = "gemini-3.5-flash", temperature: float = 0.3,
-                 max_output_tokens: int = 8192, thinking_budget: int | None = None, timeout: int = 150):
+                 max_output_tokens: int = 8192, thinking_budget: int | None = None, timeout: int = 150,
+                 fallback_model: str | None = None):
         self.api_key, self.model = api_key, model
         self.temperature, self.max_output_tokens = temperature, max_output_tokens
         self.thinking_budget, self.timeout = thinking_budget, timeout
         self.calls = 0
+        self.fallback_model = fallback_model or None
 
     def _payload(self, system: str, user: str, schema: dict | None, images: list[bytes] | None) -> dict:
         parts: list[dict] = [{"text": user}]
@@ -63,12 +65,12 @@ class GeminiClient:
 
     def generate_json(self, system: str, user: str, schema: dict | None = None, *,
                       images: list[bytes] | None = None) -> Any:
-        url = f"{BASE}/models/{self.model}:generateContent"
         headers = {"x-goog-api-key": self.api_key, "Content-Type": "application/json"}
         use_schema = schema
         last = "unknown"
-        for attempt in range(4):
+        for attempt in range(5):
             self.calls += 1
+            url = f"{BASE}/models/{self.model}:generateContent"
             try:
                 r = requests.post(url, headers=headers, json=self._payload(system, user, use_schema, images),
                                   timeout=self.timeout)
@@ -94,7 +96,16 @@ class GeminiClient:
                 log.warning("Gemini rejected responseSchema; retrying with JSON mode only")
                 use_schema = None
                 continue
-            if r.status_code in (429, 500, 502, 503, 504):
+            if r.status_code == 429:
+                last = "HTTP 429"
+                if self.fallback_model and self.model != self.fallback_model:
+                    log.warning("Gemini 429 on %s → switching to fallback model %s", self.model, self.fallback_model)
+                    self.model = self.fallback_model  # quotas are per model; stays switched for the rest of the run
+                    continue
+                m = re.search(r"retry in ([0-9.]+)s", r.text)
+                time.sleep(min(float(m.group(1)) + 2, 70) if m else 20 * (attempt + 1))
+                continue
+            if r.status_code in (500, 502, 503, 504):
                 last = f"HTTP {r.status_code}"
                 time.sleep(min(2 ** attempt * 3, 30))
                 continue
