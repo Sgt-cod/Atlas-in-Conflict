@@ -27,7 +27,7 @@ flags:
   rate_limit_guard: true
   music_enabled: true            # quiet background bed under the narration (see audio: below)
   translate_review: true         # send the script in Portuguese (pt-BR) to Telegram before you approve
-  auto_publish_on_timeout: false # true = if you don't click ✅/❌ in time, publish anyway (NEVER on ❌ or errors)
+  auto_publish_on_timeout: true # true = if you don't click ✅/❌ in time, publish anyway (NEVER on ❌ or errors)
 
 formats:
   short:
