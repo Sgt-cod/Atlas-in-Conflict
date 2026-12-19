@@ -100,7 +100,8 @@ class Pipeline:
             from .gemini import GeminiClient
             k = self.s.require("GEMINI_API_KEY")["GEMINI_API_KEY"]
             self.llm = GeminiClient(k, self.s.get("gemini.model"), self.s.get("gemini.temperature", 0.3),
-                                    self.s.get("gemini.max_output_tokens", 8192), self.s.get("gemini.thinking_budget"))
+                                    self.s.get("gemini.max_output_tokens", 8192), self.s.get("gemini.thinking_budget"),
+                                    fallback_model=self.s.get("gemini.fallback_model"))
         return self.llm
 
     def _notifier(self):
@@ -333,6 +334,8 @@ class Pipeline:
             self._tg_note(tg, f"⚠️ Not uploaded: {decision} (no click received in time, or Telegram error)" if decision in ("timeout", "error")
                           else "❌ Rejected, nothing uploaded.")
         else:
+            if tg and self.s.flag("telegram_approval"):
+                self._tg_note(tg, "👍 Click received. Uploading to YouTube…")
             try:
                 up = self._uploader().upload(v.path, v.title, v.description, v.tags, self.s.get("youtube.privacy"), v.thumbnail)
             except Exception as e:  # noqa: BLE001
