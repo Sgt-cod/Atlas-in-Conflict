@@ -239,3 +239,48 @@ def script_response_schema() -> dict:
         "photo": ph, "number": num, "chart": ch, "map": mp, "timeline": tl, "comparison": cp, "watch_next": wn,
     }, required=["type", "section", "headline", "narration", "claim_ids"])
     return _obj({"title": STR, "summary": STR, "tags": _arr(STR), "scenes": _arr(scene)})
+
+
+# ── tolerant length handling ────────────────────────────────────────────────
+_NO_CLIP = {"narration", "value", "date", "id", "claim_id", "claim_ids", "entity_ids", "highlight_ids", "marker_ids"}
+
+
+def _max_len(field) -> int | None:
+    for m in field.metadata:
+        if getattr(m, "max_length", None):
+            return m.max_length
+    return None
+
+
+def _models_in(ann) -> list:
+    import typing
+    out = []
+    if isinstance(ann, type) and issubclass(ann, BaseModel):
+        return [ann]
+    for a in typing.get_args(ann):
+        out += _models_in(a)
+    return out
+
+
+def clip_to_limits(data, model):
+    """Trim on-screen strings that are a few characters too long (e.g. 'what' > 100 chars) so one verbose
+    field does not throw away a whole script. Never touches narration or numbers/ids."""
+    if isinstance(data, list):
+        return [clip_to_limits(x, model) for x in data]
+    if not isinstance(data, dict):
+        return data
+    for name, f in model.model_fields.items():
+        if name not in data or name in _NO_CLIP or data[name] is None:
+            continue
+        v, ml = data[name], _max_len(f)
+        if isinstance(v, str) and ml and len(v) > ml:
+            cut = v[: ml - 1]
+            if " " in cut[ml // 2:]:
+                cut = cut[: cut.rfind(" ")]
+            data[name] = cut.rstrip(" ,;:-") + "\u2026"
+        elif isinstance(v, list) and ml and len(v) > ml:
+            data[name] = v[:ml]
+        subs = _models_in(f.annotation)
+        if subs and isinstance(data[name], (dict, list)):
+            data[name] = clip_to_limits(data[name], subs[0])
+    return data
