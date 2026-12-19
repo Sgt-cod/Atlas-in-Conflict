@@ -102,7 +102,7 @@ def write_script(claims: list[Claim], evidence: dict[str, Article], cluster: Clu
         try:
             raw = llm.generate_json(system, prompts.script_user_prompt(claims_json, registry_list, errs or None),
                                     schemas.script_response_schema())
-            script = schemas.normalize_script(ScriptOut.model_validate(schemas.clip_to_limits(raw, ScriptOut)))
+            script = schemas.normalize_script(ScriptOut.model_validate(schemas.clip_to_limits(schemas.degrade_incomplete_scenes(raw), ScriptOut)))
         except ValidationError as e:
             errs = schemas.pydantic_errors(e)
             log.warning("script schema invalid (attempt %d): %s", attempt + 1, errs[:3])
