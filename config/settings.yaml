@@ -52,11 +52,12 @@ selection:
   cluster_threshold: 0.30
   cluster_window_hours: 48
   min_independent_orgs: 2        # outlets (BBC feeds count as ONE org)
-  max_candidates_tried: 6
+  max_candidates_tried: 3
   weights: {org: 2.0, official: 3.0, keyword: 1.0, recency: 3.0, radar: 1.5}
 
 gemini:
   model: gemini-3.5-flash
+  fallback_model: gemini-3.5-flash-lite   # used automatically when the main model hits 429 (free-tier quota is per model)
   temperature: 0.3
   max_output_tokens: 16384
   thinking_budget: null          # e.g. 0 to disable thinking on 2.5 models
