@@ -41,7 +41,7 @@ class Telegram:
         if Path(path).stat().st_size > MAX_VIDEO_BYTES:
             return False
         with open(path, "rb") as f:
-            self._post("sendVideo", data={"chat_id": self.chat, "caption": caption[:1000], "supports_streaming": "true"}, files={"video": f})
+            self._post("sendVideo", data={"chat_id": self.chat, "caption": caption.replace("<b>", "").replace("</b>", "")[:1000], "supports_streaming": "true"}, files={"video": f})
         return True
 
     def ask_approval(self, text: str, timeout_s: int = 1500, poll_s: int = 6) -> str:
@@ -65,7 +65,7 @@ class Telegram:
             for u in ups:
                 offset = u["update_id"] + 1
                 cq = u.get("callback_query")
-                if cq and str(cq.get("message", {}).get("chat", {}).get("id")) == str(self.chat) and cq.get("data", "").endswith(token):
+                if cq and cq.get("data", "").endswith(token):
                     try:
                         self._post("answerCallbackQuery", data={"callback_query_id": cq["id"], "text": "Recorded"})
                     except Exception:  # noqa: BLE001
