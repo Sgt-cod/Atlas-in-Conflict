@@ -27,7 +27,7 @@ class YouTube:
             raise RuntimeError(f"YOUTUBE_CREDENTIALS missing keys: {missing}")
         info.setdefault("token_uri", "https://oauth2.googleapis.com/token")
         self.s = settings
-        self.api = build("youtube", "v3", credentials=Credentials.from_authorized_user_info(info, SCOPES), cache_discovery=False)
+        self.api = build("youtube", "v3", credentials=Credentials.from_authorized_user_info(info, None), cache_discovery=False)
 
     def channel_title(self) -> str:
         r = self.api.channels().list(part="snippet", mine=True).execute()
