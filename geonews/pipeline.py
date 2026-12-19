@@ -1,6 +1,7 @@
 """Orchestrator: feeds → clusters → verified script → media → TTS → render → review → (optional) upload."""
 from __future__ import annotations
 
+import html
 import json
 import time
 import uuid
@@ -17,6 +18,7 @@ from .config import MissingSecret, Settings, load_yaml
 from .entities import Registry
 from .logging_setup import get_logger
 from .media.cache import MediaCache
+from .music import mix_music
 from .media.manifest import Manifest
 from .media.resolver import MediaResolver
 from .models import Article, Cluster
@@ -55,6 +57,7 @@ class VideoOut:
     claims_summary: dict
     signature: list[str]
     entities: list[str]
+    narration: list[str] = field(default_factory=list)
 
 
 @dataclass
@@ -202,6 +205,7 @@ class Pipeline:
         prep = self.prepare_story(cluster, "short", layout, manifest)
         out = self.out / f"short_{cluster.id}.mp4"
         assemble(prep.scenes, out, f["fps"], self.s.get("tts.pad_seconds", 0.35))
+        mix_music(out, self.s, self.out)
         info = self._qc(out, "short", f)
         return self._package(out, "short", [prep], info, None)
 
@@ -250,6 +254,7 @@ class Pipeline:
         seq.append(timed(outro, None, "outro"))
         out = self.out / f"long_{self.run_id}.mp4"
         assemble(seq, out, f["fps"], pad, crf=24)
+        mix_music(out, self.s, self.out)
         info = self._qc(out, "long", f)
         # chapters from real scene durations
         t = seq[0].ctx.duration
@@ -295,7 +300,8 @@ class Pipeline:
         cs = {s: sum(1 for c in claims.values() if c.status == s) for s in ("confirmed", "reported", "unverified")}
         sig = sorted(set().union(*(p.cluster.signature_tokens() for p in preps)))
         return VideoOut(fmt, path, title, desc, tags, thumb, mpath, info["duration"], [p.cluster.id for p in preps], cs, sig,
-                        [e for p in preps for e in p.cluster.entities[:4]])
+                        [e for p in preps for e in p.cluster.entities[:4]],
+                        [sc.narration for p in preps for sc in p.result.script.scenes])
 
     # ── delivery ────────────────────────────────────────────────────────────
     @staticmethod
@@ -306,6 +312,35 @@ class Pipeline:
             except Exception:  # noqa: BLE001
                 pass
 
+    def _send_pt_review(self, tg, v: VideoOut) -> None:
+        """Send the narration translated to pt-BR so the reviewer understands the story. Never blocks delivery."""
+        if not (tg and self.s.flag("translate_review") and v.narration):
+            return
+        text = ""
+        try:
+            out = self._llm().generate_json(
+                "You are a precise English to Brazilian Portuguese translator for news video scripts. Stay faithful to names, "
+                "numbers and attribution words (according to, reportedly, said). Do not add or remove facts. Reply with JSON only.",
+                json.dumps({"title": v.title, "lines": v.narration}, ensure_ascii=False)
+                + '\nReturn {"title": "...", "lines": ["..."]} with EXACTLY the same number of lines, same order.')
+            lines = [str(x) for x in out["lines"]]
+            if len(lines) != len(v.narration):
+                raise ValueError(f"translation returned {len(lines)} lines for {len(v.narration)}")
+            body = "\n".join(f"{i}. {html.escape(t)}" for i, t in enumerate(lines, 1))
+            text = f"🇧🇷 <b>Roteiro (pt-BR)</b>\n<b>{html.escape(str(out.get('title', v.title)))}</b>\n\n{body}"
+        except Exception as e:  # noqa: BLE001
+            log.warning("pt-BR translation unavailable: %s", e)
+            text = "🇧🇷 (tradução indisponível agora; roteiro original em inglês)\n\n" + "\n".join(
+                f"{i}. {html.escape(t)}" for i, t in enumerate(v.narration, 1))
+        chunk = ""
+        for line in text.split("\n"):
+            if len(chunk) + len(line) + 1 > 3800:
+                self._tg_note(tg, chunk)
+                chunk = ""
+            chunk += line + "\n"
+        if chunk.strip():
+            self._tg_note(tg, chunk)
+
     def deliver(self, v: VideoOut) -> dict:
         entry = {"format": v.fmt, "title": v.title, "cluster_ids": v.cluster_ids, "signature": v.signature,
                  "entities": v.entities, "claims": v.claims_summary, "manifest": v.manifest_path.name}
@@ -314,14 +349,22 @@ class Pipeline:
                   f"privacy on upload: {self.s.get('youtube.privacy')}")
         tg = self._notifier()
         decision = "approve"
+        auto_pub = False
         try:
             if tg and self.s.flag("telegram_approval") and not self.dry_run:
                 if not tg.send_video(v.path, review):
                     tg.send(review + "\n(video >48MB, preview not attached)")
-                decision = tg.ask_approval(review + "\n\nPublish?", 1500)
+                self._send_pt_review(tg, v)
+                wait_min = int(self.s.get("telegram.approval_timeout_min", 25))
+                decision = tg.ask_approval(review + "\n\nPublish?", wait_min * 60)
+                if decision == "timeout" and self.s.flag("auto_publish_on_timeout"):
+                    self._tg_note(tg, f"⏱ No answer in {wait_min} min → publishing automatically ({self.s.get('youtube.privacy')}).")
+                    decision = "approve"
+                    auto_pub = True
             elif tg and self.s.flag("telegram_notify"):
                 if not tg.send_video(v.path, review):
                     tg.send(review + "\n(video >48MB, preview not attached)")
+                self._send_pt_review(tg, v)
         except Exception as e:  # noqa: BLE001
             log.warning("telegram step failed: %s", e)
             if self.s.flag("telegram_approval") and not self.dry_run:
@@ -334,7 +377,7 @@ class Pipeline:
             self._tg_note(tg, f"⚠️ Not uploaded: {decision} (no click received in time, or Telegram error)" if decision in ("timeout", "error")
                           else "❌ Rejected, nothing uploaded.")
         else:
-            if tg and self.s.flag("telegram_approval"):
+            if tg and self.s.flag("telegram_approval") and not auto_pub:
                 self._tg_note(tg, "👍 Click received. Uploading to YouTube…")
             try:
                 up = self._uploader().upload(v.path, v.title, v.description, v.tags, self.s.get("youtube.privacy"), v.thumbnail)
