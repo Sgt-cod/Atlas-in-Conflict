@@ -27,7 +27,7 @@ flags:
   rate_limit_guard: true
   music_enabled: true            # quiet background bed under the narration (see audio: below)
   translate_review: true         # send the script in Portuguese (pt-BR) to Telegram before you approve
-  auto_publish_on_timeout: true # true = if you don't click ✅/❌ in time, publish anyway (NEVER on ❌ or errors)
+  auto_publish_on_timeout: false # true = if you don't click ✅/❌ in time, publish anyway (NEVER on ❌ or errors)
 
 formats:
   short:
@@ -36,8 +36,8 @@ formats:
     width: 1080
     height: 1920
     fps: 30
-    scenes: {min: 6, max: 9}
-    words: {min: 95, max: 150}
+    scenes: {min: 5, max: 9}
+    words: {min: 80, max: 150}
   long:
     enabled: true
     per_day: 1
@@ -45,8 +45,8 @@ formats:
     height: 1080
     fps: 24
     stories: 4                   # stories per daily briefing
-    scenes_per_story: {min: 6, max: 11}
-    words_per_story: {min: 230, max: 380}
+    scenes_per_story: {min: 5, max: 10}
+    words_per_story: {min: 150, max: 300}
 
 selection:
   max_age_hours: 30
@@ -64,7 +64,7 @@ gemini:
   temperature: 0.3
   max_output_tokens: 16384
   thinking_budget: null          # e.g. 0 to disable thinking on 2.5 models
-  repair_attempts: 2
+  repair_attempts: 3
 
 audio:
   music_volume: 0.06             # 0.06 = 6% of the music's level under the voice
