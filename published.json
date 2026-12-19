@@ -250,6 +250,44 @@
    "privacy": "public",
    "ts": "2026-12-19T04:11:38+00:00",
    "id": "1797653498-1"
+  },
+  {
+   "format": "short",
+   "title": "Sudan Faces Severe Humanitarian Crisis and Urgent Funding Appeal #Shorts",
+   "cluster_ids": [
+    "a456458171"
+   ],
+   "signature": [
+    "action",
+    "avert",
+    "catastrophe",
+    "ent:sudan",
+    "ent:united_nations",
+    "food",
+    "joint",
+    "needed",
+    "nutrition",
+    "statement",
+    "sudan",
+    "urgent",
+    "worsening"
+   ],
+   "entities": [
+    "sudan",
+    "united_nations"
+   ],
+   "claims": {
+    "confirmed": 2,
+    "reported": 0,
+    "unverified": 0
+   },
+   "manifest": "manifest_short_a456458171.json",
+   "status": "uploaded",
+   "video_id": "AynlAdOTkRE",
+   "url": "https://youtu.be/AynlAdOTkRE",
+   "privacy": "public",
+   "ts": "2026-12-19T22:41:46+00:00",
+   "id": "1797720106-2"
   }
  ]
 }
