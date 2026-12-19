@@ -25,6 +25,9 @@ flags:
   allow_share_alike: true        # accept CC BY-SA images (see docs/MEDIA_LICENSES.md)
   make_thumbnail: true           # long format only
   rate_limit_guard: true
+  music_enabled: true            # quiet background bed under the narration (see audio: below)
+  translate_review: true         # send the script in Portuguese (pt-BR) to Telegram before you approve
+  auto_publish_on_timeout: false # true = if you don't click ✅/❌ in time, publish anyway (NEVER on ❌ or errors)
 
 formats:
   short:
@@ -62,6 +65,13 @@ gemini:
   max_output_tokens: 16384
   thinking_budget: null          # e.g. 0 to disable thinking on 2.5 models
   repair_attempts: 2
+
+audio:
+  music_volume: 0.06             # 0.06 = 6% of the music's level under the voice
+  music_dir: assets/music        # drop royalty-free .mp3/.wav here to replace the built-in bed
+
+telegram:
+  approval_timeout_min: 25       # how long the job waits for your ✅/❌ (shorts job limit is 40 min total)
 
 tts:
   provider: auto                 # auto = Fish → Edge fallback | fish | edge | silent
