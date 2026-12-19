@@ -1,0 +1,480 @@
+{
+ "summary": {
+  "run_id": "20261219T022424Z",
+  "fmt": "short",
+  "dry_run": false,
+  "started": "2026-12-19T02:24:25+00:00",
+  "produced": [
+   {
+    "format": "short",
+    "title": "New York Memorial Held for Chef Liang Jie Cai #Shorts",
+    "cluster_ids": [
+     "a0ad026a43"
+    ],
+    "signature": [
+     "attack",
+     "cai",
+     "chef",
+     "chinese",
+     "ent:china",
+     "gather",
+     "hundred",
+     "immigrant",
+     "jacky",
+     "jie",
+     "killed",
+     "liang",
+     "memorial",
+     "mourn",
+     "nyc",
+     "one",
+     "remembered",
+     "subway",
+     "who"
+    ],
+    "entities": [
+     "china"
+    ],
+    "claims": {
+     "confirmed": 1,
+     "reported": 3,
+     "unverified": 0
+    },
+    "manifest": "manifest_short_a0ad026a43.json",
+    "status": "uploaded",
+    "video_id": "RpdloFjO5_M",
+    "url": "https://youtu.be/RpdloFjO5_M",
+    "privacy": "private",
+    "duration": 38.12,
+    "file": "short_a0ad026a43.mp4"
+   }
+  ],
+  "skipped": [
+   {
+    "cluster": "8804bf1ae0",
+    "headline": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+    "reason": "no confirmed claim (confirmed/reported/unverified = {'confirmed': 0, 'reported': 5, 'unverified': 0}); not publishable"
+   },
+   {
+    "cluster": "eed68533dc",
+    "headline": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+    "reason": "script failed validation after retries: ['need 6-9 scenes, got 5', 'total narration must be 95-150 words, got 87']"
+   }
+  ],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 20,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 5,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 2,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 3,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 35,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 6,
+    "error": null
+   },
+   "sky_world": {
+    "items": 4,
+    "error": null
+   },
+   "un_news": {
+    "items": 4,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 20,
+    "error": null
+   },
+   "iaea": {
+    "items": 1,
+    "error": null
+   },
+   "eu_council": {
+    "items": 6,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 13,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 20,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ReadTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Read timed out. (read timeout=20)"
+   }
+  },
+  "radar_only": []
+ },
+ "manifests": {
+  "manifest_short_a0ad026a43.json": {
+   "run_id": "20261219T022424Z",
+   "title": "New York Memorial Held for Chef Liang Jie Cai",
+   "used": [
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "Lower Manhattan from Governors Island with a fishing boat (46294p).jpg",
+     "creator": "Rhododendrites",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_(46294p).jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_%2846294p%29.jpg/3840px-Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_%2846294p%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "b78abb142fd66e25f2e32482ac4f6c14404457cec422cb0fedcc6edc39041ef1",
+     "date": "2021-10-24 15:44:54",
+     "restrictions": null,
+     "credit_short": "Archive photo: Rhododendrites / CC BY-SA 4.0",
+     "credit_full": "“Lower Manhattan from Governors Island with a fishing boat (46294p).jpg” by Rhododendrites — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_(46294p).jpg",
+     "retrieved_at": "2026-12-19T02:27:21+00:00"
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "title": "United States - Location Map (2013) - USA - UNOCHA.svg",
+     "creator": "UN Office for the Coordination of Humanitarian Affairs (OCHA)",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "share_alike": false,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:United_States_-_Location_Map_(2013)_-_USA_-_UNOCHA.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/United_States_-_Location_Map_%282013%29_-_USA_-_UNOCHA.svg/3840px-United_States_-_Location_Map_%282013%29_-_USA_-_UNOCHA.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "3834ca06a79988ed9329322f53b78825edc614c7e8169317a70d22f2a7e13f8b",
+     "date": "2013",
+     "restrictions": null,
+     "credit_short": "Archive photo: UN Office for the… / CC BY 3.0",
+     "credit_full": "“United States - Location Map (2013) - USA - UNOCHA.svg” by UN Office for the Coordination of Humanitarian Affairs (OCHA) — CC BY 3.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:United_States_-_Location_Map_(2013)_-_USA_-_UNOCHA.svg",
+     "retrieved_at": "2026-12-19T02:27:25+00:00"
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "title": "United States - Location Map (2013) - USA - UNOCHA.svg",
+     "creator": "UN Office for the Coordination of Humanitarian Affairs (OCHA)",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "share_alike": false,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:United_States_-_Location_Map_(2013)_-_USA_-_UNOCHA.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/United_States_-_Location_Map_%282013%29_-_USA_-_UNOCHA.svg/3840px-United_States_-_Location_Map_%282013%29_-_USA_-_UNOCHA.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "3834ca06a79988ed9329322f53b78825edc614c7e8169317a70d22f2a7e13f8b",
+     "date": "2013",
+     "restrictions": null,
+     "credit_short": "Archive photo: UN Office for the… / CC BY 3.0",
+     "credit_full": "“United States - Location Map (2013) - USA - UNOCHA.svg” by UN Office for the Coordination of Humanitarian Affairs (OCHA) — CC BY 3.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:United_States_-_Location_Map_(2013)_-_USA_-_UNOCHA.svg",
+     "retrieved_at": "2026-12-19T02:27:28+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "City Lights of the United States 2012.jpg",
+     "creator": "NASA Earth Observatory",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:City_Lights_of_the_United_States_2012.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/City_Lights_of_the_United_States_2012.jpg/3840px-City_Lights_of_the_United_States_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "cac1ee1e3d6f822acaa95110095c6c4da8d7b46d5c710de4bd004b4e5907df5b",
+     "date": "2012-12-05",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“City Lights of the United States 2012.jpg” by NASA Earth Observatory — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:City_Lights_of_the_United_States_2012.jpg",
+     "retrieved_at": "2026-12-19T02:27:32+00:00"
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "title": "United States - Location Map (2013) - USA - UNOCHA.svg",
+     "creator": "UN Office for the Coordination of Humanitarian Affairs (OCHA)",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "share_alike": false,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:United_States_-_Location_Map_(2013)_-_USA_-_UNOCHA.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/United_States_-_Location_Map_%282013%29_-_USA_-_UNOCHA.svg/3840px-United_States_-_Location_Map_%282013%29_-_USA_-_UNOCHA.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "3834ca06a79988ed9329322f53b78825edc614c7e8169317a70d22f2a7e13f8b",
+     "date": "2013",
+     "restrictions": null,
+     "credit_short": "Archive photo: UN Office for the… / CC BY 3.0",
+     "credit_full": "“United States - Location Map (2013) - USA - UNOCHA.svg” by UN Office for the Coordination of Humanitarian Affairs (OCHA) — CC BY 3.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:United_States_-_Location_Map_(2013)_-_USA_-_UNOCHA.svg",
+     "retrieved_at": "2026-12-19T02:27:36+00:00"
+    }
+   ],
+   "rejected": [
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:United States - Location Map (2013) - USA - UNOCHA.svg",
+     "title": "United States - Location Map (2013) - USA - UNOCHA.svg",
+     "license": "CC BY 3.0",
+     "reasons": [
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Jefferson Memorial At Dusk 1.jpg",
+     "title": "Jefferson Memorial At Dusk 1.jpg",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "context_blocklist:memorial",
+      "event_photo_too_old:2011"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Stanford Memorial Church May 2011 HDR 1.jpg",
+     "title": "Stanford Memorial Church May 2011 HDR 1.jpg",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "context_blocklist:memorial",
+      "event_photo_too_old:2011"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:United States Navy Memorial, Washington, D.C. (2013) - 05.JPG",
+     "title": "United States Navy Memorial, Washington, D.C. (2013) - 05.JPG",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "context_blocklist:memorial",
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:United States Navy Memorial, Washington, D.C. (2013) - 04.JPG",
+     "title": "United States Navy Memorial, Washington, D.C. (2013) - 04.JPG",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "context_blocklist:memorial",
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Lincoln Memorial east side.JPG",
+     "title": "Lincoln Memorial east side.JPG",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "context_blocklist:memorial",
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:United States Navy Memorial (14140483708).jpg",
+     "title": "United States Navy Memorial (14140483708).jpg",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "context_blocklist:memorial",
+      "event_photo_too_old:2014"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:United States Submariners Memorial at Fremantle War Memorial by night.jpg",
+     "title": "United States Submariners Memorial at Fremantle War Memorial by night.jpg",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "context_blocklist:memorial",
+      "event_photo_too_old:2010"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Jefferson Memorial Washington April 2017 002.jpg",
+     "title": "Jefferson Memorial Washington April 2017 002.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "context_blocklist:memorial",
+      "event_photo_too_old:2017"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:United States Submariners Memorial at Fremantle War Memorial, March 2021.jpg",
+     "title": "United States Submariners Memorial at Fremantle War Memorial, March 2021.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "context_blocklist:memorial"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Memorial to the \"Start Westward of the United States\" (back).jpg",
+     "title": "Memorial to the \"Start Westward of the United States\" (back).jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "context_blocklist:memorial"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Memorial to the \"Start Westward of the United States\" (front).jpg",
+     "title": "Memorial to the \"Start Westward of the United States\" (front).jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "context_blocklist:memorial"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Start Westward Monument 3 (cropped).jpg",
+     "title": "Start Westward Monument 3 (cropped).jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "context_blocklist:memorial"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:National Park Service 9-11 Statue of Liberty and WTC fire.jpg",
+     "title": "National Park Service 9-11 Statue of Liberty and WTC fire.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2001"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:United States Declaration of Independence.jpg",
+     "title": "United States Declaration of Independence.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:World War I veteran Joseph Ambrose, 86, at the dedication day parade for the Vietnam Veterans Memorial in 1982.jpg",
+     "title": "World War I veteran Joseph Ambrose, 86, at the dedication day parade for the Vietnam Veterans Memorial in 1982.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "context_blocklist:memorial",
+      "graphic:killed",
+      "not_a_photo:flag of",
+      "event_photo_too_old:1982"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Malcolm X NYWTS 2a.jpg",
+     "title": "Malcolm X NYWTS 2a.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:1964"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Confederate 100 Dollars.jpg",
+     "title": "Confederate 100 Dollars.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Constitution of the United States - DPLA - 9ca804144bd5965e992ae3528bc3c6a3 (page 1).jpg",
+     "title": "Constitution of the United States - DPLA - 9ca804144bd5965e992ae3528bc3c6a3 (page 1).jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:City Lights of the United States 2012.jpg",
+     "title": "City Lights of the United States 2012.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2012"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Bodie September 2016 019.jpg",
+     "title": "Bodie September 2016 019.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2016"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Public Roads of the contiguous United States, from the 2018 TIGER GIS dataset.png",
+     "title": "Public Roads of the contiguous United States, from the 2018 TIGER GIS dataset.png",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2019"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Rally in support of Ukraine in Columbus, Ohio, United States, 26 February 2022 (51906586684) - edited.jpg",
+     "title": "Rally in support of Ukraine in Columbus, Ohio, United States, 26 February 2022 (51906586684) - edited.jpg",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "not_a_photo:flag of"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Eastern United States Map.jpg",
+     "title": "Eastern United States Map.jpg",
+     "license": "CC0",
+     "reasons": [
+      "not_a_photo:map of"
+     ]
+    }
+   ]
+  }
+ }
+}
