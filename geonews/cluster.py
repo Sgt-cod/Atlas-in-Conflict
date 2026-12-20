@@ -17,6 +17,8 @@ class TopicFilter:
         self.inc = [k.lower() for k in cfg["include"]]
         self.exc = [k.lower() for k in cfg["exclude"]]
         self.boost = [k.lower() for k in cfg["conflict_boost"]]
+        self.pri = [str(k).lower() for k in cfg.get("priority", [])]
+        self.low = [str(k).lower() for k in cfg.get("low_priority", [])]
 
     @staticmethod
     def _hits(words: list[str], text: str, keys: list[str]) -> int:
@@ -34,6 +36,18 @@ class TopicFilter:
         if self._hits(words, text, self.exc):
             return False
         return a.tier == "official" and bool(a.entities) or self._hits(words, text, self.inc) > 0
+
+    def _cluster_hits(self, cluster: Cluster, keys: list[str]) -> int:
+        if not keys:
+            return 0
+        text = " ".join(a.text.lower() for a in cluster.articles)
+        return self._hits(tokens(text, keep_stop=True), text, keys)
+
+    def priority_hits(self, cluster: Cluster) -> int:
+        return self._cluster_hits(cluster, self.pri)
+
+    def low_hits(self, cluster: Cluster) -> int:
+        return self._cluster_hits(cluster, self.low)
 
     def boost_hits(self, cluster: Cluster) -> int:
         text = " ".join(a.text.lower() for a in cluster.articles)
@@ -92,6 +106,11 @@ def score_clusters(clusters: list[Cluster], settings: Settings, topics: TopicFil
             "keyword": w.get("keyword", 1.0) * min(4, topics.boost_hits(c)),
             "recency": w.get("recency", 3.0) * math.exp(-age / 12),
         }
+        c.priority_hits = topics.priority_hits(c)
+        if c.priority_hits:
+            parts["priority"] = w.get("priority", 5.0) * min(4, c.priority_hits)
+        else:
+            parts["low_priority"] = -w.get("low_priority", 4.0) * min(2, topics.low_hits(c))
         if radar and settings.flag("gdelt_radar"):
             c.radar_hits = radar_hits(c.signature_tokens(), c.entities, radar)
             parts["radar"] = w.get("radar", 1.5) * math.log1p(c.radar_hits)
@@ -103,5 +122,9 @@ def score_clusters(clusters: list[Cluster], settings: Settings, topics: TopicFil
 def eligible(c: Cluster, settings: Settings) -> bool:
     """Cheap pre-gate: enough independent support to even try to confirm something."""
     need = settings.get("selection.min_independent_orgs", 2)
+    # relevance gate: must match a priority topic, OR be covered by many independent outlets (a proxy for global importance)
+    if settings.get("selection.require_priority", False) and getattr(c, "priority_hits", 0) == 0 \
+            and len(c.outlet_orgs) < settings.get("selection.min_orgs_without_priority", 4):
+        return False
     return len(c.outlet_orgs) >= need or any(a.authority == "neutral" for a in c.officials) or \
         (c.officials and len(c.outlet_orgs) >= 1)
