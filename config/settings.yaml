@@ -80,6 +80,7 @@ tts:
   edge_voice: en-US-AndrewNeural
   edge_rate: "+0%"
   fish_speed: 1.0
+  fish_model: s3-pro-free         # free tier of Fish's current model; the FISH_MODEL variable/secret overrides it
   pad_seconds: 0.35
 
 media:
