@@ -1,6 +1,20 @@
 # An article is a candidate only if it matches ≥1 include keyword (prefix match) and no exclude keyword.
 include: [war, warfare, conflict, ceasefire, truce, military, troops, soldier, army, missile, drone, airstrike, strike, shell, offensive, invasion, occupation, frontline, attack, bomb, nuclear, sanction, treaty, summit, diplomat, talks, negotiat, peace, hostage, border, coup, insurgent, militia, rebel, terror, security council, nato, defence, defense, navy, warship, blockade, annex, refugee, humanitarian, genocide, tribunal, embargo, arms]
 exclude: [football, soccer, cricket, tennis, olympic, golf, rugby, oscars, grammy, celebrity, recipe, horoscope, royal wedding, box office, fashion, album, netflix]
+# PRIORITY = what this channel is about: big geopolitics, wars and global crises. A matching story gets a large score
+# bonus. Single words match as prefixes (ukrain -> Ukraine/Ukrainian); phrases with spaces match as-is. Edit freely.
+priority: [ukrain, russia, putin, kremlin, zelensk, kyiv, moscow, donbas, crimea,
+           taiwan, taipei, china, chinese, beijing, "xi jinping", "south china sea",
+           trump, "white house", pentagon, "national guard", lula, brazil, venezuela, maduro, greenland,
+           gaza, hamas, israel, netanyahu, hezbollah, lebanon, iran, tehran, houthi, "red sea", "west bank", syria,
+           nato, baltic, kaliningrad, poland, "european union", "drone incursion", airspace,
+           "north korea", pyongyang, "kim jong",
+           nuclear, india, pakistan, kashmir,
+           mpox, pandemic, epidemic, outbreak, ebola, marburg, h5n1, "bird flu", "public health emergency", "world health organization"]
+# LOW PRIORITY = aid/development/health-programme stories. Penalised ONLY when the story has no priority keyword.
+low_priority: [famine, malnutrition, "food insecurity", "food crisis", cholera, "funding appeal", "humanitarian appeal", "funding gap",
+               radiotherapy, cancer, clinic, hospital, vaccination, unicef, wfp, "world food programme", "refugee camp", displaced,
+               "school", "education", "climate", "women and girls", "livelihood"]
 conflict_boost: [war, ceasefire, missile, airstrike, invasion, offensive, nuclear, sanction, hostage, troops]
 gdelt:
   queries:
