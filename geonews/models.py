@@ -45,6 +45,7 @@ class Cluster:
     articles: list[Article]
     score: float = 0.0
     radar_hits: int = 0
+    priority_hits: int = 0
     score_parts: dict = field(default_factory=dict)
 
     @property
