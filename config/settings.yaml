@@ -21,13 +21,13 @@ flags:
   vision_check: false            # Gemini looks at candidate images (extra cost)
   pexels_fallback: false         # abstract backgrounds only, never news context
   burn_subtitles: true
-  allow_developing: true        # allow stories with 0 confirmed claims (labelled)
+  allow_developing: true         # allow stories with 0 confirmed claims (labelled)
   allow_share_alike: true        # accept CC BY-SA images (see docs/MEDIA_LICENSES.md)
   make_thumbnail: true           # long format only
   rate_limit_guard: true
   music_enabled: true            # quiet background bed under the narration (see audio: below)
   translate_review: true         # send the script in Portuguese (pt-BR) to Telegram before you approve
-  auto_publish_on_timeout: true # true = if you don't click ✅/❌ in time, publish anyway (NEVER on ❌ or errors)
+  auto_publish_on_timeout: false # true = if you don't click ✅/❌ in time, publish anyway (NEVER on ❌ or errors)
 
 formats:
   short:
@@ -56,7 +56,9 @@ selection:
   cluster_window_hours: 48
   min_independent_orgs: 2        # outlets (BBC feeds count as ONE org)
   max_candidates_tried: 5
-  weights: {org: 2.0, official: 3.0, keyword: 1.0, recency: 3.0, radar: 1.5}
+  weights: {org: 2.0, official: 3.0, keyword: 1.0, recency: 3.0, radar: 1.5, priority: 5.0, low_priority: 4.0}
+  require_priority: true         # story must match a priority topic (config/topics.yaml) ...
+  min_orgs_without_priority: 4   # ... or be covered by at least this many independent outlets
 
 gemini:
   model: gemini-3.5-flash
