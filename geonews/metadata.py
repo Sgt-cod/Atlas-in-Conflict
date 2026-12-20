@@ -18,6 +18,8 @@ def build_title(script_title: str, fmt: str, hashtags: str) -> str:
 def build_description(settings: Settings, script: ScriptOut, claims: dict[str, Claim], evidence: dict[str, Article],
                       credits: list[str], fmt: str, chapters: list[tuple[str, str]] | None = None) -> str:
     parts = [script.summary.strip(), ""]
+    if not any(c.status == "confirmed" and c.kind != "forecast" for c in claims.values()):
+        parts += ["⚠️ DEVELOPING STORY: the details below are reported by the sources named, but have not yet been independently confirmed.", ""]
     if chapters:
         parts += ["CHAPTERS"] + [f"{ts} {name}" for ts, name in chapters] + [""]
     for status, head in (("confirmed", "✅ CONFIRMED"), ("reported", "🟡 REPORTED (attributed, not independently confirmed)"),
