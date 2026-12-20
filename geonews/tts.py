@@ -63,7 +63,7 @@ def _fish(text: str, out: Path, key: str, voice: str, model: str | None, speed: 
                     return out
                 last = "invalid audio"
             elif r.status_code in (400, 401, 402, 403, 422):
-                raise TTSError(f"Fish Audio HTTP {r.status_code}")  # retrying will not help
+                raise TTSError(f"Fish Audio HTTP {r.status_code}: {r.text[:160]}")  # retrying will not help
             else:
                 last = f"HTTP {r.status_code}"
         except TTSError:
@@ -80,10 +80,19 @@ def _edge(text: str, out: Path, voice: str, rate: str) -> Path:
     async def go():
         await edge_tts.Communicate(text, voice, rate=rate).save(str(out))
 
-    try:
-        asyncio.run(go())
-    except Exception as e:  # noqa: BLE001
-        raise TTSError(f"Edge TTS failed ({type(e).__name__})") from None
+    last = "unknown"
+    for attempt in range(4):            # Microsoft's endpoint drops connections now and then; a retry usually works
+        try:
+            out.unlink(missing_ok=True)
+            asyncio.run(go())
+            last = ""
+            break
+        except Exception as e:  # noqa: BLE001
+            last = type(e).__name__
+            log.warning("Edge TTS attempt %d/4 failed (%s)", attempt + 1, last)
+            time.sleep(3 * (attempt + 1))
+    if last:
+        raise TTSError(f"Edge TTS failed ({last})")
     if not out.exists() or out.stat().st_size < 1000 or audio_duration(out) < 0.8:
         raise TTSError("Edge TTS produced invalid audio")
     return out
@@ -94,8 +103,9 @@ class Narrator:
         self.s = settings
         self.provider = provider or settings.get("tts.provider", "auto")
         self.fish_key, self.fish_voice = settings.secret("FISH_API_KEY"), settings.secret("FISH_VOICE_ID")
-        self.fish_model = settings.secret("FISH_MODEL") or os.environ.get("FISH_MODEL") or None
+        self.fish_model = settings.secret("FISH_MODEL") or os.environ.get("FISH_MODEL") or settings.get("tts.fish_model") or None
         self.fish_ok = bool(self.fish_key and self.fish_voice)
+        self.fish_dead = False          # set after a key/credit/voice error so we stop calling Fish for the rest of the run
 
     def _order(self) -> list[str]:
         p = self.provider
@@ -114,14 +124,16 @@ class Narrator:
                 if prov == "silent":
                     p = _silent(text, out_base)
                 elif prov == "fish":
-                    if not self.fish_ok:
-                        raise TTSError("Fish Audio not configured")
+                    if not self.fish_ok or self.fish_dead:
+                        raise TTSError("Fish Audio not configured" if not self.fish_ok else "Fish Audio disabled for this run (earlier error)")
                     p = _fish(text, out_base.with_suffix(".mp3"), self.fish_key, self.fish_voice, self.fish_model,
                               self.s.get("tts.fish_speed", 1.0))
                 else:
                     p = _edge(text, out_base.with_suffix(".mp3"), self.s.get("tts.edge_voice"), self.s.get("tts.edge_rate", "+0%"))
                 return p, audio_duration(p), prov
             except TTSError as e:
+                if prov == "fish" and any(f"HTTP {c}" in str(e) for c in (400, 401, 402, 403, 422)):
+                    self.fish_dead = True
                 errs.append(str(e))
                 log.warning("TTS provider %s failed: %s", prov, e)
         raise TTSError("all TTS providers failed: " + "; ".join(errs))
