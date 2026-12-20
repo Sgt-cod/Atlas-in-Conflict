@@ -288,6 +288,45 @@
    "privacy": "public",
    "ts": "2026-12-19T22:41:46+00:00",
    "id": "1797720106-2"
+  },
+  {
+   "format": "short",
+   "title": "Sudan National Cancer Institute Restarts Radiotherapy #Shorts",
+   "cluster_ids": [
+    "c4fdf3143e"
+   ],
+   "signature": [
+    "cancer",
+    "ent:iaea",
+    "ent:sudan",
+    "hope",
+    "iaea",
+    "initiative",
+    "institute",
+    "national",
+    "radiotherapy",
+    "rays",
+    "restart",
+    "service",
+    "sudan",
+    "support"
+   ],
+   "entities": [
+    "sudan",
+    "iaea"
+   ],
+   "claims": {
+    "confirmed": 2,
+    "reported": 0,
+    "unverified": 0
+   },
+   "manifest": "manifest_short_c4fdf3143e.json",
+   "status": "uploaded",
+   "video_id": "Y7EEb4bL0U0",
+   "url": "https://youtu.be/Y7EEb4bL0U0",
+   "privacy": "public",
+   "ts": "2026-12-20T13:54:49+00:00",
+   "id": "1797774889-3"
   }
  ]
 }

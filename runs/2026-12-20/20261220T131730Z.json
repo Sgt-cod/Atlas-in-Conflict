@@ -1,0 +1,199 @@
+{
+ "summary": {
+  "run_id": "20261220T131730Z",
+  "fmt": "short",
+  "dry_run": false,
+  "started": "2026-12-20T13:17:31+00:00",
+  "produced": [
+   {
+    "format": "short",
+    "title": "Sudan National Cancer Institute Restarts Radiotherapy #Shorts",
+    "cluster_ids": [
+     "c4fdf3143e"
+    ],
+    "signature": [
+     "cancer",
+     "ent:iaea",
+     "ent:sudan",
+     "hope",
+     "iaea",
+     "initiative",
+     "institute",
+     "national",
+     "radiotherapy",
+     "rays",
+     "restart",
+     "service",
+     "sudan",
+     "support"
+    ],
+    "entities": [
+     "sudan",
+     "iaea"
+    ],
+    "claims": {
+     "confirmed": 2,
+     "reported": 0,
+     "unverified": 0
+    },
+    "manifest": "manifest_short_c4fdf3143e.json",
+    "status": "uploaded",
+    "video_id": "Y7EEb4bL0U0",
+    "url": "https://youtu.be/Y7EEb4bL0U0",
+    "privacy": "public",
+    "duration": 52.366667,
+    "file": "short_c4fdf3143e.mp4"
+   }
+  ],
+  "skipped": [
+   {
+    "cluster": "c7d78cd7fa",
+    "headline": "Ecuador: ENOS - Lluvia e inundaciones - Flash Update No. 04 (al 19 de diciembre 2026)",
+    "reason": "Gemini failed during claim extraction: Gemini failed after retries (ReadTimeout)"
+   },
+   {
+    "cluster": "36fa4e5f4a",
+    "headline": "Yemen Market and Trade Bulletin November 2026 - Issued on 20th December 2026",
+    "reason": "Gemini failed during claim extraction: Gemini failed after retries (HTTP 503)"
+   },
+   {
+    "cluster": "13e09964be",
+    "headline": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    "reason": "script failed validation after retries: [\"scene 1: section 'confirmed' but claims ['c1'] have final status ['reported'] — move/split the scene\", \"scene 1: narration cites ['c1'] (not confirmed) but has no attribution ('according to…', 'X said…')\"]"
+   }
+  ],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 17,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 3,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 1,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 1,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 27,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 3,
+    "error": null
+   },
+   "sky_world": {
+    "items": 3,
+    "error": null
+   },
+   "un_news": {
+    "items": 1,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 6,
+    "error": null
+   },
+   "iaea": {
+    "items": 1,
+    "error": null
+   },
+   "eu_council": {
+    "items": 0,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 0,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 1,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ReadTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Read timed out. (read timeout=20)"
+   }
+  },
+  "radar_only": [
+   "4 dead and dozens injured following Russian strikes on Ukrainian city",
+   "Arab News | Pakistani PM to visit Oman on Monday",
+   "Defense bill fails to advance despite a six - decade streak of passage in Congress",
+   "Netanyahu Supports Protests Against New Israeli Government",
+   "Netanyahu Supports Protests Against New Israeli Government"
+  ]
+ },
+ "manifests": {
+  "manifest_short_c4fdf3143e.json": {
+   "run_id": "20261220T131730Z",
+   "title": "Sudan National Cancer Institute Restarts Radiotherapy",
+   "used": [
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "Western Deffufa - Kerma.jpg",
+     "creator": "walter callens",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "share_alike": false,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Western_Deffufa_-_Kerma.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Western_Deffufa_-_Kerma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "fa820be215bc1dee8304fd99e92dad0ee4830cfeaf720e7f2131c9e16970307e",
+     "date": "2009-03-26",
+     "restrictions": null,
+     "credit_short": "Archive photo: walter callens / CC BY 2.0",
+     "credit_full": "“Western Deffufa - Kerma.jpg” by walter callens — CC BY 2.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Western_Deffufa_-_Kerma.jpg",
+     "retrieved_at": "2026-12-20T13:51:41+00:00"
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "title": "Flag of IAEA.svg",
+     "creator": "IAEA",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_IAEA.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Flag_of_IAEA.svg/3840px-Flag_of_IAEA.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "0a6eb40a9e8c39877ff63273cc3279f87a986294d0927d618bb65932fbd9a0c7",
+     "date": "1999",
+     "restrictions": "insignia",
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of IAEA.svg” by IAEA — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_IAEA.svg",
+     "retrieved_at": "2026-12-20T13:51:55+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "Flag of Sudan.svg",
+     "creator": "See File history below for details.",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Sudan.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Flag_of_Sudan.svg/3840px-Flag_of_Sudan.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "6dd33a9c2b487091394768011ae29b85943491738d7bb54ab693bbe1e913590c",
+     "date": "1970-present",
+     "restrictions": "insignia",
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of Sudan.svg” by See File history below for details. — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_Sudan.svg",
+     "retrieved_at": "2026-12-20T13:52:02+00:00"
+    }
+   ],
+   "rejected": []
+  }
+ }
+}
