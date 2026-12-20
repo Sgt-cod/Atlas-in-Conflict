@@ -139,3 +139,44 @@ def test_two_outlets_relaying_neutral_body_confirm_but_party_attribution_does_no
     one = {"a1": art("a1", "bbc", "The UN says 1,200 displaced")}
     [o] = finalize_claims([rc("c1", "About 1,200 people were displaced.", "casualty", "confirmed", ["a1"])], one)
     assert o.status == "reported"
+
+
+# ── developing stories (allow_developing) ───────────────────────────────────
+def _dev_script(first_section="reported", first_text=None):
+    from geonews.schemas import ScriptOut
+    ph = {"entity_ids": [], "search_terms": ["city"], "shot": "generic"}
+    txt = first_text or "This is a developing story, and details have not yet been independently confirmed. According to the BBC, forces entered the city."
+    sc = lambda t, sec, narr, h: {"type": t, "section": sec, "headline": h, "narration": narr, "claim_ids": ["c1"], **({"photo": ph} if t == "photo" else {})}
+    return ScriptOut.model_validate({"title": "Forces reported in the city", "summary": "Reports say forces entered the city.", "tags": [],
+        "scenes": [sc("photo", first_section, txt, "Forces reported in city"),
+                   sc("photo", "reported", "The BBC reports that residents describe heavy movement near the centre.", "Residents describe movement"),
+                   {"type": "watch_next", "section": "outlook", "headline": "What to watch", "narration": "Watch for official statements, according to officials.",
+                    "claim_ids": ["c1"], "watch_next": {"items": [{"what": "Official statement", "when": ""}, {"what": "Independent confirmation", "when": ""}]}}]})
+
+
+def _dev_claims(status):
+    from geonews.schemas import Claim
+    return {"c1": Claim(id="c1", text="Forces entered the city.", kind="event", status=status, attribution="BBC", evidence=[], numbers=[], reason="", flags=[])}
+
+
+def _v(script, claims):
+    return validate_script(script, claims, {}, Registry.load(), scenes_range=(3, 3), words_range=(10, 400), graphic_terms=[])
+
+
+def test_developing_story_can_lead_with_reported_section():
+    assert _v(_dev_script(), _dev_claims("reported")) == []
+
+
+def test_developing_story_must_say_so_in_scene_1():
+    errs = _v(_dev_script(first_text="According to the BBC, forces entered the city."), _dev_claims("reported"))
+    assert any("developing story" in e for e in errs)
+
+
+def test_developing_story_may_not_use_confirmed_section():
+    errs = _v(_dev_script(first_section="confirmed"), _dev_claims("reported"))
+    assert any("scene 1 must be in the 'reported' section" in e for e in errs)
+
+
+def test_normal_story_still_requires_confirmed_lead():
+    errs = _v(_dev_script(first_section="reported"), _dev_claims("confirmed"))
+    assert any("scene 1 must be in the 'confirmed' section" in e for e in errs)
