@@ -96,11 +96,12 @@ def write_script(claims: list[Claim], evidence: dict[str, Article], cluster: Clu
     # always offer the full registry for countries/places (maps) but list story entities first
     registry_list = registry.prompt_list(reg_ids + [i for i in registry.ids() if i not in reg_ids])
     graphic = settings.get("safety.graphic_terms", [])
+    developing = not verify.has_confirmed_headline(claims)
     errs: list[str] = []
     last_script: ScriptOut | None = None
     for attempt in range(settings.get("gemini.repair_attempts", 2) + 1):
         try:
-            raw = llm.generate_json(system, prompts.script_user_prompt(claims_json, registry_list, errs or None),
+            raw = llm.generate_json(system, prompts.script_user_prompt(claims_json, registry_list, errs or None, developing=developing),
                                     schemas.script_response_schema())
             script = schemas.normalize_script(ScriptOut.model_validate(schemas.clip_to_limits(schemas.degrade_incomplete_scenes(raw), ScriptOut)))
         except ValidationError as e:
