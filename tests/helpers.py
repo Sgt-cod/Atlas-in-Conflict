@@ -41,6 +41,7 @@ STORY2 = {
     "npr_world": ("Sudan aid convoy blocked as ceasefire talks stall", "Aid agencies say a convoy carrying food was blocked near Khartoum. Ceasefire talks have stalled.", "https://npr.example/2", 90),
     "sky_world": ("Khartoum aid convoy blocked, ceasefire talks stall, agencies say", "Humanitarian agencies said a food convoy was stopped near Khartoum as ceasefire talks stalled.", "https://sky.example/2", 70),
     "bbc_world": ("Sudan: food convoy stopped near Khartoum as ceasefire talks stall", "The UN says its food convoy was stopped near Khartoum. Ceasefire talks are stalled.", "https://bbc.example/2", 50),
+    "guardian_world": ("Khartoum food convoy halted as ceasefire talks stall, UN says", "The UN said a food convoy was halted near Khartoum while ceasefire talks stalled.", "https://guardian.example/2", 40),
 }
 
 
