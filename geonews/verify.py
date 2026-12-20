@@ -30,6 +30,10 @@ NEUTRAL_ATTRIB = re.compile(
 ATTRIB_CUE = re.compile(
     r"\b(according to|said|says|say|reported|reports?|reportedly|claims?|claimed|alleged|allegedly|"
     r"unconfirmed|unverified|officials?|has not been|could not be|cannot be|accused|announced|stated)\b", re.I)
+DEVELOPING_CUE = re.compile(
+    r"\b(developing|unconfirmed|not yet (?:been )?(?:independently )?(?:confirmed|verified)|"
+    r"(?:has|have|had) not (?:yet )?been (?:independently )?(?:confirmed|verified)|"
+    r"yet to be (?:independently )?(?:confirmed|verified)|cannot (?:yet )?be (?:independently )?(?:confirmed|verified))\b", re.I)
 UNVERIFIED_CUE = re.compile(
     r"\b(unverified|unconfirmed|not (?:been )?(?:independently )?(?:confirmed|verified)|"
     r"cannot be (?:independently )?(?:confirmed|verified)|could not be (?:independently )?(?:confirmed|verified)|"
@@ -130,11 +134,19 @@ def validate_script(script: ScriptOut, claims: dict[str, Claim], by_id: dict[str
     all_nums = evidence_numbers(all_ev)
     claim_nums = {cid: evidence_numbers([by_id[i] for i in c.evidence if i in by_id]) for cid, c in claims.items()}
 
-    if sc and sc[0].section != "confirmed":
-        errs.append("scene 1 must be in the 'confirmed' section (lead with the best-confirmed fact)")
+    developing = not has_confirmed_headline(list(claims.values()))
+    lead = "confirmed"
+    if developing:   # allow_developing: nothing is confirmed, so lead with the strongest status that exists
+        lead = next((st for st in ("reported", "unverified") if any(c.status == st for c in claims.values())), "reported")
+    if sc and sc[0].section != lead:
+        errs.append(f"scene 1 must be in the '{lead}' section " + ("(lead with the best-confirmed fact)" if not developing else
+                    "(this story has NO confirmed claims: do not use the 'confirmed' section at all)"))
+    if developing and sc and not DEVELOPING_CUE.search(sc[0].narration):
+        errs.append("scene 1: this is a developing story with no confirmed claims. Say so plainly in scene 1, e.g. "
+                    "'This is a developing story, and details have not yet been independently confirmed.', then attribute each claim")
     if sc and sc[-1].type != "watch_next":
         errs.append("the last scene must be type 'watch_next'")
-    if not any(s.section == "confirmed" for s in sc):
+    if not developing and not any(s.section == "confirmed" for s in sc):
         errs.append("at least one scene must be in the 'confirmed' section")
     for i, s in enumerate(sc[:-1], 1):
         if s.type == "watch_next":
