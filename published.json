@@ -327,6 +327,48 @@
    "privacy": "public",
    "ts": "2026-12-20T13:54:49+00:00",
    "id": "1797774889-3"
+  },
+  {
+   "format": "short",
+   "title": "Kyiv Car Bombing Investigation #Shorts",
+   "cluster_ids": [
+    "13e09964be"
+   ],
+   "signature": [
+    "bomb",
+    "car",
+    "charge",
+    "commander",
+    "ent:belarus",
+    "ent:kyiv",
+    "ent:russia",
+    "ent:ukraine",
+    "general",
+    "identified",
+    "killed",
+    "kyiv",
+    "man",
+    "military",
+    "senior",
+    "suspect",
+    "ukraine"
+   ],
+   "entities": [
+    "ukraine",
+    "kyiv",
+    "russia",
+    "belarus"
+   ],
+   "claims": {
+    "confirmed": 0,
+    "reported": 4,
+    "unverified": 0
+   },
+   "manifest": "manifest_short_13e09964be.json",
+   "status": "rejected",
+   "reason": "timeout",
+   "ts": "2026-12-20T18:18:55+00:00",
+   "id": "1797790735-4"
   }
  ]
 }
