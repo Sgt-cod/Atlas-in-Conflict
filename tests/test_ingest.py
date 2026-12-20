@@ -30,7 +30,8 @@ def test_parse_feed_filters_old_and_untimed_and_extracts_entities():
 
 def test_clustering_groups_story_across_outlets_and_separates_stories():
     arts, _ = build_articles([STORY1, STORY2])
-    cl = build_clusters(arts, S)
+    topics = TopicFilter(load_yaml("topics.yaml"))
+    cl = score_clusters(build_clusters(arts, S, topics), S, topics, [], NOW)
     assert len(cl) == 2
     big = max(cl, key=lambda c: len(c.articles))
     assert {a.org for a in big.articles} == {"bbc", "guardian", "aljazeera", "un"} or len(big.articles) >= 3
@@ -69,3 +70,16 @@ def test_dedupe_state(tmp_path):
     st.add(format="short", status="dry_run", title="t2", signature=["zzz"])
     assert not st.is_duplicate({"other", "tokens", "here"}, 48, 0.5)
     assert st.count_today("short") == 1, "dry runs must not count toward daily limit"
+
+
+def test_relevance_gate_prefers_big_geopolitics_over_aid_stories():
+    low = {"un_news": ("Sudan: nutrition crisis deepens as funding appeal falls short", "UN humanitarians warn of famine and malnutrition; a funding appeal is urgent.", "https://un.example/9", 30)}
+    high = {"bbc_world": ("Putin says Russia ready for talks as Ukraine strikes", "The Kremlin said Moscow is open to talks while Ukrainian drones struck.", "https://bbc.example/9", 30),
+            "guardian_world": ("Kremlin signals talks as Ukraine drone strikes continue", "Russian officials said talks were possible.", "https://guardian.example/9", 30)}
+    arts, _ = build_articles([low, high])
+    topics = TopicFilter(load_yaml("topics.yaml"))
+    cl = score_clusters(build_clusters(arts, S, topics), S, topics, [], NOW)
+    by = {("ukrain" in c.articles[0].text.lower() or "russia" in c.articles[0].text.lower()): c for c in cl}
+    assert by[True].priority_hits > 0 and by[False].priority_hits == 0
+    assert by[True].score > by[False].score
+    assert eligible(by[True], S) and not eligible(by[False], S), "a UN-only aid story with no priority topic must not be selected"
