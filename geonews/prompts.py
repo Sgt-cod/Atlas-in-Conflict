@@ -65,8 +65,16 @@ def claims_user_prompt(evidence: str) -> str:
     return f"EVIDENCE\n========\n{evidence}\n\nExtract the claims now."
 
 
-def script_user_prompt(claims_json: str, registry_list: str, repair: list[str] | None = None) -> str:
-    p = f"FINAL CLAIMS (immutable statuses)\n{claims_json}\n\nREGISTRY (entity ids you may use)\n{registry_list}\n\nWrite the script now."
+DEVELOPING_NOTE = (
+    "\n\nDEVELOPING STORY: NO claim below is confirmed. This overrides rule 3 and every rule that mentions the 'confirmed' section. "
+    "Do NOT use the 'confirmed' section at all. Scene 1 (a photo or number scene) goes in the 'reported' section (use 'unverified' only if "
+    "there are no reported claims), and its narration must say plainly that this is a developing story and details have not yet been "
+    "independently confirmed. Then attribute every claim (\"according to ...\", \"... said\")."
+)
+
+
+def script_user_prompt(claims_json: str, registry_list: str, repair: list[str] | None = None, developing: bool = False) -> str:
+    p = f"FINAL CLAIMS (immutable statuses)\n{claims_json}\n\nREGISTRY (entity ids you may use)\n{registry_list}" + (DEVELOPING_NOTE if developing else "") + "\n\nWrite the script now."
     if repair:
         p += "\n\nYour previous attempt was REJECTED by validation. Fix ALL of these and return the full corrected JSON:\n- " + "\n- ".join(repair)
     return p
