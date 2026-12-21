@@ -369,6 +369,53 @@
    "reason": "timeout",
    "ts": "2026-12-20T18:18:55+00:00",
    "id": "1797790735-4"
+  },
+  {
+   "format": "short",
+   "title": "Reported Attacks on Kerch Bridge #Shorts",
+   "cluster_ids": [
+    "675241c647"
+   ],
+   "signature": [
+    "all",
+    "attack",
+    "bridge",
+    "connection",
+    "crimea",
+    "cut",
+    "ent:crimea",
+    "ent:moscow",
+    "ent:russia",
+    "ent:ukraine",
+    "fresh",
+    "kerch",
+    "launche",
+    "off",
+    "rise",
+    "russia",
+    "russia-europe",
+    "strike",
+    "tension",
+    "ukraine"
+   ],
+   "entities": [
+    "ukraine",
+    "russia",
+    "crimea",
+    "moscow"
+   ],
+   "claims": {
+    "confirmed": 0,
+    "reported": 5,
+    "unverified": 0
+   },
+   "manifest": "manifest_short_675241c647.json",
+   "status": "uploaded",
+   "video_id": "-tY-nNNwzR4",
+   "url": "https://youtu.be/-tY-nNNwzR4",
+   "privacy": "public",
+   "ts": "2026-12-21T03:58:57+00:00",
+   "id": "1797825537-5"
   }
  ]
 }
