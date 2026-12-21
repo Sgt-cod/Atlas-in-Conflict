@@ -344,7 +344,7 @@ class Pipeline:
     def deliver(self, v: VideoOut) -> dict:
         entry = {"format": v.fmt, "title": v.title, "cluster_ids": v.cluster_ids, "signature": v.signature,
                  "entities": v.entities, "claims": v.claims_summary, "manifest": v.manifest_path.name}
-        review = (f"<b>{'DRY-RUN' if self.dry_run else 'READY'} · {v.fmt.upper()}</b>\n{v.title}\n"
+        review = (f"<b>{'DRY-RUN' if self.dry_run else 'READY'} · {v.fmt.upper()}</b>\n{html.escape(v.title)}\n"
                   f"claims: ✅{v.claims_summary['confirmed']} 🟡{v.claims_summary['reported']} 🔴{v.claims_summary['unverified']} · {v.duration:.0f}s\n"
                   f"privacy on upload: {self.s.get('youtube.privacy')}")
         tg = self._notifier()
@@ -369,13 +369,16 @@ class Pipeline:
             log.warning("telegram step failed: %s", e)
             if self.s.flag("telegram_approval") and not self.dry_run:
                 decision = "error"
+                self._tg_note(tg, f"⚠️ Telegram approval step FAILED, so nothing was uploaded.\nReason: {html.escape(str(e))[:500]}")
         if self.dry_run:
             entry.update(status="dry_run")
         elif decision != "approve":
             entry.update(status="rejected", reason=decision)
             log.info("not uploading (%s)", decision)
-            self._tg_note(tg, f"⚠️ Not uploaded: {decision} (no click received in time, or Telegram error)" if decision in ("timeout", "error")
-                          else "❌ Rejected, nothing uploaded.")
+            if decision == "timeout":
+                self._tg_note(tg, "⚠️ Not uploaded: no click received in time.")
+            elif decision == "reject":
+                self._tg_note(tg, "❌ Rejected, nothing uploaded.")
         else:
             if tg and self.s.flag("telegram_approval") and not auto_pub:
                 self._tg_note(tg, "👍 Click received. Uploading to YouTube…")
@@ -407,6 +410,8 @@ class Pipeline:
             left = f["per_day"] - self.state.count_today(fmt)
             if left <= 0:
                 log.info("daily limit reached for %s (%d) — skipping", fmt, f["per_day"])
+                self.summary.skipped.append({"reason": f"daily limit reached for {fmt}: {f['per_day'] - left}/{f['per_day']} already uploaded "
+                                                       f"today (the day resets at 00:00 UTC). Manual runs count too."})
                 return self.summary
             count = min(count, left)
         clusters = self.select_clusters()
