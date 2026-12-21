@@ -1,0 +1,762 @@
+{
+ "summary": {
+  "run_id": "20261221T214229Z",
+  "fmt": "short",
+  "dry_run": false,
+  "started": "2026-12-21T21:42:30+00:00",
+  "produced": [
+   {
+    "format": "short",
+    "title": "Netanyahu Speaks on Iran as Protests Prompt Heightened Security in Israel #Shorts",
+    "cluster_ids": [
+     "d21a5d4af7"
+    ],
+    "signature": [
+     "cancel",
+     "decision",
+     "dire",
+     "ent:iran",
+     "ent:israel",
+     "ent:netanyahu",
+     "ent:united_states",
+     "intifada",
+     "iran",
+     "israel",
+     "minister",
+     "must",
+     "netanyahu",
+     "protection",
+     "ramification",
+     "strike",
+     "tighten",
+     "warn",
+     "without"
+    ],
+    "entities": [
+     "netanyahu",
+     "israel",
+     "iran",
+     "united_states"
+    ],
+    "claims": {
+     "confirmed": 0,
+     "reported": 5,
+     "unverified": 0
+    },
+    "manifest": "manifest_short_d21a5d4af7.json",
+    "status": "uploaded",
+    "video_id": "GzR3dO8AYBo",
+    "url": "https://youtu.be/GzR3dO8AYBo",
+    "privacy": "public",
+    "duration": 55.166016,
+    "file": "short_d21a5d4af7.mp4"
+   }
+  ],
+  "skipped": [],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 31,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 5,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 8,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 5,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 32,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 3,
+    "error": null
+   },
+   "sky_world": {
+    "items": 3,
+    "error": null
+   },
+   "un_news": {
+    "items": 5,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 20,
+    "error": null
+   },
+   "iaea": {
+    "items": 1,
+    "error": null
+   },
+   "eu_council": {
+    "items": 0,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 8,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 12,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ReadTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Read timed out. (read timeout=20)"
+   }
+  },
+  "radar_only": []
+ },
+ "manifests": {
+  "manifest_short_d21a5d4af7.json": {
+   "run_id": "20261221T214229Z",
+   "title": "Netanyahu Speaks on Iran as Protests Prompt Heightened Security in Israel",
+   "used": [
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "Satellite image of Israel in January 2003.jpg",
+     "creator": "Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Satellite_image_of_Israel_in_January_2003.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Satellite_image_of_Israel_in_January_2003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "92a9b13fc946723a4366579bec64bf66ac4a9869f09ea7425a4da0ead67a505e",
+     "date": "2003-02-17",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Satellite image of Israel in January 2003.jpg” by Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Satellite_image_of_Israel_in_January_2003.jpg",
+     "retrieved_at": "2026-12-21T21:46:40+00:00"
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "title": "Pro democracy israel protest toronto.jpg",
+     "creator": "Khane Rokhl Barazani",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Pro_democracy_israel_protest_toronto.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Pro_democracy_israel_protest_toronto.jpg/1920px-Pro_democracy_israel_protest_toronto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "084996de84034ad8c52e696dd8d1e71a2c525afcf16c68421d4a5ce99bb7b2c4",
+     "date": "2023-01-21",
+     "restrictions": null,
+     "credit_short": "Archive photo: Khane Rokhl Barazani / CC BY-SA 4.0",
+     "credit_full": "“Pro democracy israel protest toronto.jpg” by Khane Rokhl Barazani — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Pro_democracy_israel_protest_toronto.jpg",
+     "retrieved_at": "2026-12-21T21:46:52+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "Pro democracy israel protest toronto.jpg",
+     "creator": "Khane Rokhl Barazani",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Pro_democracy_israel_protest_toronto.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Pro_democracy_israel_protest_toronto.jpg/1920px-Pro_democracy_israel_protest_toronto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "084996de84034ad8c52e696dd8d1e71a2c525afcf16c68421d4a5ce99bb7b2c4",
+     "date": "2023-01-21",
+     "restrictions": null,
+     "credit_short": "Archive photo: Khane Rokhl Barazani / CC BY-SA 4.0",
+     "credit_full": "“Pro democracy israel protest toronto.jpg” by Khane Rokhl Barazani — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Pro_democracy_israel_protest_toronto.jpg",
+     "retrieved_at": "2026-12-21T21:47:00+00:00"
+    }
+   ],
+   "rejected": [
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Satellite image of Israel in January 2003.jpg",
+     "title": "Satellite image of Israel in January 2003.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2003"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Часовая башня султана Абдул Хамида II - panoramio.jpg",
+     "title": "Часовая башня султана Абдул Хамида II - panoramio.jpg",
+     "license": "CC BY 3.0",
+     "reasons": [
+      "event_photo_too_old:2012"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Israeli West Bank Barrier.jpg",
+     "title": "Israeli West Bank Barrier.jpg",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_too_old:2004"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Logo israel securities authority.png",
+     "title": "Logo israel securities authority.png",
+     "license": "Public domain",
+     "reasons": [
+      "not_a_photo:logo"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Security house - Israel state archive - Gevim 1.jpg",
+     "title": "Security house - Israel state archive - Gevim 1.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:1953"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:2009 Anti Israel Protest Tanzania.JPG",
+     "title": "2009 Anti Israel Protest Tanzania.JPG",
+     "license": "GFDL",
+     "reasons": [
+      "license:GFDL/Free Art licences are not accepted (impractical for video)",
+      "event_photo_too_old:2009"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Jews Protest in Solidarity with Palestine -1 (52082106404).jpg",
+     "title": "Jews Protest in Solidarity with Palestine -1 (52082106404).jpg",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "graphic:dead"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Israel solidarity protest Berlin 2023-10-08 05.jpg",
+     "title": "Israel solidarity protest Berlin 2023-10-08 05.jpg",
+     "license": "CC0",
+     "reasons": [
+      "not_a_photo:flag of"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Israel solidarity protest Berlin 2023-10-08 38.jpg",
+     "title": "Israel solidarity protest Berlin 2023-10-08 38.jpg",
+     "license": "CC0",
+     "reasons": [
+      "not_a_photo:flag of"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Israel solidarity protest Berlin 2023-10-08 55.jpg",
+     "title": "Israel solidarity protest Berlin 2023-10-08 55.jpg",
+     "license": "CC0",
+     "reasons": [
+      "not_a_photo:flag of"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Israel solidarity protest Berlin 2023-10-08 61.jpg",
+     "title": "Israel solidarity protest Berlin 2023-10-08 61.jpg",
+     "license": "CC0",
+     "reasons": [
+      "not_a_photo:flag of"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Israel solidarity protest Berlin 2023-10-08 71.jpg",
+     "title": "Israel solidarity protest Berlin 2023-10-08 71.jpg",
+     "license": "CC0",
+     "reasons": [
+      "not_a_photo:flag of"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Israel solidarity protest Berlin 2023-10-08 99.jpg",
+     "title": "Israel solidarity protest Berlin 2023-10-08 99.jpg",
+     "license": "CC0",
+     "reasons": [
+      "not_a_photo:flag of"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Israel solidarity protest Berlin 2023-10-08 112.jpg",
+     "title": "Israel solidarity protest Berlin 2023-10-08 112.jpg",
+     "license": "CC0",
+     "reasons": [
+      "not_a_photo:flag of"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:20240515 MIT pro Palestine and pro Israel protest 03.jpg",
+     "title": "20240515 MIT pro Palestine and pro Israel protest 03.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "not_a_photo:flag of"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Satellite image of Israel in January 2003.jpg",
+     "title": "Satellite image of Israel in January 2003.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2003"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Israel Aerial Ropeway Masada BW 1.jpg",
+     "title": "Israel Aerial Ropeway Masada BW 1.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Oxalis-pes-caprae-16-Zachi-Evenor.jpg",
+     "title": "Oxalis-pes-caprae-16-Zachi-Evenor.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2009"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Jaffa Clock Tower, Juli 2011.jpg",
+     "title": "Jaffa Clock Tower, Juli 2011.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2011"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Israel-2013-Aerial 00-Negev-Makhtesh Ramon.jpg",
+     "title": "Israel-2013-Aerial 00-Negev-Makhtesh Ramon.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Israel-2013-Aerial 21-Masada.jpg",
+     "title": "Israel-2013-Aerial 21-Masada.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "graphic:dead",
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Flag-of-Israel-4-Zachi-Evenor.jpg",
+     "title": "Flag-of-Israel-4-Zachi-Evenor.jpg",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "not_a_photo:flag of",
+      "event_photo_too_old:2015"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:David Ben-Gurion (D597-087).jpg",
+     "title": "David Ben-Gurion (D597-087).jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:1960"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Gaza envelope after coordinated surprise offensive on Israel, October 2023 (KBG GPO05).jpg",
+     "title": "Gaza envelope after coordinated surprise offensive on Israel, October 2023 (KBG GPO05).jpg",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "graphic:massacre"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Satellite image of Israel in January 2003.jpg",
+     "title": "Satellite image of Israel in January 2003.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2003"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Часовая башня султана Абдул Хамида II - panoramio.jpg",
+     "title": "Часовая башня султана Абдул Хамида II - panoramio.jpg",
+     "license": "CC BY 3.0",
+     "reasons": [
+      "event_photo_too_old:2012"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Palestine - 20190204-DSC 0007.jpg",
+     "title": "Palestine - 20190204-DSC 0007.jpg",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "event_photo_too_old:2019"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:2009 Anti Israel Protest Tanzania.JPG",
+     "title": "2009 Anti Israel Protest Tanzania.JPG",
+     "license": "GFDL",
+     "reasons": [
+      "license:GFDL/Free Art licences are not accepted (impractical for video)",
+      "event_photo_too_old:2009"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Jews Protest in Solidarity with Palestine -1 (52082106404).jpg",
+     "title": "Jews Protest in Solidarity with Palestine -1 (52082106404).jpg",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "graphic:dead"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Israel solidarity protest Berlin 2023-10-08 05.jpg",
+     "title": "Israel solidarity protest Berlin 2023-10-08 05.jpg",
+     "license": "CC0",
+     "reasons": [
+      "not_a_photo:flag of"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Israel solidarity protest Berlin 2023-10-08 38.jpg",
+     "title": "Israel solidarity protest Berlin 2023-10-08 38.jpg",
+     "license": "CC0",
+     "reasons": [
+      "not_a_photo:flag of"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Israel solidarity protest Berlin 2023-10-08 55.jpg",
+     "title": "Israel solidarity protest Berlin 2023-10-08 55.jpg",
+     "license": "CC0",
+     "reasons": [
+      "not_a_photo:flag of"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Israel solidarity protest Berlin 2023-10-08 61.jpg",
+     "title": "Israel solidarity protest Berlin 2023-10-08 61.jpg",
+     "license": "CC0",
+     "reasons": [
+      "not_a_photo:flag of"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Israel solidarity protest Berlin 2023-10-08 71.jpg",
+     "title": "Israel solidarity protest Berlin 2023-10-08 71.jpg",
+     "license": "CC0",
+     "reasons": [
+      "not_a_photo:flag of"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Israel solidarity protest Berlin 2023-10-08 99.jpg",
+     "title": "Israel solidarity protest Berlin 2023-10-08 99.jpg",
+     "license": "CC0",
+     "reasons": [
+      "not_a_photo:flag of"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Israel solidarity protest Berlin 2023-10-08 112.jpg",
+     "title": "Israel solidarity protest Berlin 2023-10-08 112.jpg",
+     "license": "CC0",
+     "reasons": [
+      "not_a_photo:flag of"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:20240515 MIT pro Palestine and pro Israel protest 03.jpg",
+     "title": "20240515 MIT pro Palestine and pro Israel protest 03.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "not_a_photo:flag of"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Roadblock Checkpoint Jerusalem Bethlehem.jpg",
+     "title": "Roadblock Checkpoint Jerusalem Bethlehem.jpg",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_too_old:2004"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Roadblock in Palestine.jpg",
+     "title": "Roadblock in Palestine.jpg",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "event_photo_too_old:2006"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Hebron073.JPG",
+     "title": "Hebron073.JPG",
+     "license": "Public domain",
+     "reasons": [
+      "context_blocklist:graffiti",
+      "event_photo_too_old:2007"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Hebron Israeli settlement6.jpg",
+     "title": "Hebron Israeli settlement6.jpg",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "event_photo_too_old:2010"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Israeli roadblock Beit Ommar.jpg",
+     "title": "Israeli roadblock Beit Ommar.jpg",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_too_old:2010"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Military Roadblock & Snow (11354646143).jpg",
+     "title": "Military Roadblock & Snow (11354646143).jpg",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:BRITISH SOLDIERS MAN A ROADBLOCK AND BAR ENTRY INTO THE TEMPLE MOUNT IN THE OLD CITY OF JERUSALEM. חיילים בריטים שומרים על המחסום ואוסרים כניסת מבקריםD221-009.jpg",
+     "title": "BRITISH SOLDIERS MAN A ROADBLOCK AND BAR ENTRY INTO THE TEMPLE MOUNT IN THE OLD CITY OF JERUSALEM. חיילים בריטים שומרים ",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:1938"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Israeli soldiers blocking street in Hebron.jpg",
+     "title": "Israeli soldiers blocking street in Hebron.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2018"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Austin 202 (8469717987).jpg",
+     "title": "Austin 202 (8469717987).jpg",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Jacob Torrey, Roadblocks in Hebron.jpg",
+     "title": "Jacob Torrey, Roadblocks in Hebron.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2015"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:PalFest, Roadblocks in Hebron (2).jpg",
+     "title": "PalFest, Roadblocks in Hebron (2).jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Satellite image of Israel in January 2003.jpg",
+     "title": "Satellite image of Israel in January 2003.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2003"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Israel Aerial Ropeway Masada BW 1.jpg",
+     "title": "Israel Aerial Ropeway Masada BW 1.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Oxalis-pes-caprae-16-Zachi-Evenor.jpg",
+     "title": "Oxalis-pes-caprae-16-Zachi-Evenor.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2009"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Jaffa Clock Tower, Juli 2011.jpg",
+     "title": "Jaffa Clock Tower, Juli 2011.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2011"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Israel-2013-Aerial 00-Negev-Makhtesh Ramon.jpg",
+     "title": "Israel-2013-Aerial 00-Negev-Makhtesh Ramon.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Israel-2013-Aerial 21-Masada.jpg",
+     "title": "Israel-2013-Aerial 21-Masada.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "graphic:dead",
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Flag-of-Israel-4-Zachi-Evenor.jpg",
+     "title": "Flag-of-Israel-4-Zachi-Evenor.jpg",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "not_a_photo:flag of",
+      "event_photo_too_old:2015"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:David Ben-Gurion (D597-087).jpg",
+     "title": "David Ben-Gurion (D597-087).jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:1960"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Gaza envelope after coordinated surprise offensive on Israel, October 2023 (KBG GPO05).jpg",
+     "title": "Gaza envelope after coordinated surprise offensive on Israel, October 2023 (KBG GPO05).jpg",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "graphic:massacre"
+     ]
+    }
+   ]
+  }
+ }
+}
