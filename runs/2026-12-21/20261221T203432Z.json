@@ -1,0 +1,196 @@
+{
+ "summary": {
+  "run_id": "20261221T203432Z",
+  "fmt": "short",
+  "dry_run": false,
+  "started": "2026-12-21T20:34:33+00:00",
+  "produced": [
+   {
+    "format": "short",
+    "title": "Rail Traffic Suspended on Kerch Bridge After Ukrainian Strikes #Shorts",
+    "cluster_ids": [
+     "f0f1037b22"
+    ],
+    "signature": [
+     "bridge",
+     "crimean",
+     "ent:crimea",
+     "ent:putin",
+     "ent:russia",
+     "ent:ukraine",
+     "halted",
+     "kerch",
+     "putin",
+     "rail",
+     "russia",
+     "strike",
+     "suspend",
+     "traffic",
+     "ukraine"
+    ],
+    "entities": [
+     "ukraine",
+     "putin",
+     "russia",
+     "crimea"
+    ],
+    "claims": {
+     "confirmed": 1,
+     "reported": 4,
+     "unverified": 0
+    },
+    "manifest": "manifest_short_f0f1037b22.json",
+    "status": "rejected",
+    "reason": "error",
+    "duration": 36.533333,
+    "file": "short_f0f1037b22.mp4"
+   }
+  ],
+  "skipped": [],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 31,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 5,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 8,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 5,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 32,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 3,
+    "error": null
+   },
+   "sky_world": {
+    "items": 3,
+    "error": null
+   },
+   "un_news": {
+    "items": 3,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 20,
+    "error": null
+   },
+   "iaea": {
+    "items": 1,
+    "error": null
+   },
+   "eu_council": {
+    "items": 0,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 8,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 12,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ReadTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Read timed out. (read timeout=20)"
+   }
+  },
+  "radar_only": []
+ },
+ "manifests": {
+  "manifest_short_f0f1037b22.json": {
+   "run_id": "20261221T203432Z",
+   "title": "Rail Traffic Suspended on Kerch Bridge After Ukrainian Strikes",
+   "used": [
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "Kremlin Moscow.jpg",
+     "creator": "Pavel Kazachkov",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "share_alike": false,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Kremlin_Moscow.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Kremlin_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "dfcd4e7f84a9cc0a3de116b9167c88cab6a91a168f28f952da2f5bdf3e33fdf9",
+     "date": "2012-12-17 17:28:03",
+     "restrictions": null,
+     "credit_short": "Archive photo: Pavel Kazachkov / CC BY 2.0",
+     "credit_full": "“Kremlin Moscow.jpg” by Pavel Kazachkov — CC BY 2.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Kremlin_Moscow.jpg",
+     "retrieved_at": "2026-12-21T20:37:29+00:00"
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "title": "Satellite picture of Crimea, Terra-MODIS, 05-16-2015.jpg",
+     "creator": "NASA",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Satellite_picture_of_Crimea,_Terra-MODIS,_05-16-2015.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Satellite_picture_of_Crimea%2C_Terra-MODIS%2C_05-16-2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "e678e4b97d1c1cde824c500b404817dcea0299bf1bb7a2a0af2f65d09f3a0d44",
+     "date": "2015-05-16",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Satellite picture of Crimea, Terra-MODIS, 05-16-2015.jpg” by NASA — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Satellite_picture_of_Crimea,_Terra-MODIS,_05-16-2015.jpg",
+     "retrieved_at": "2026-12-21T20:37:35+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "Kremlin Moscow.jpg",
+     "creator": "Pavel Kazachkov",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "share_alike": false,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Kremlin_Moscow.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Kremlin_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "dfcd4e7f84a9cc0a3de116b9167c88cab6a91a168f28f952da2f5bdf3e33fdf9",
+     "date": "2012-12-17 17:28:03",
+     "restrictions": null,
+     "credit_short": "Archive photo: Pavel Kazachkov / CC BY 2.0",
+     "credit_full": "“Kremlin Moscow.jpg” by Pavel Kazachkov — CC BY 2.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Kremlin_Moscow.jpg",
+     "retrieved_at": "2026-12-21T20:37:37+00:00"
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "title": "Kremlin Moscow.jpg",
+     "creator": "Pavel Kazachkov",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "share_alike": false,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Kremlin_Moscow.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Kremlin_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "dfcd4e7f84a9cc0a3de116b9167c88cab6a91a168f28f952da2f5bdf3e33fdf9",
+     "date": "2012-12-17 17:28:03",
+     "restrictions": null,
+     "credit_short": "Archive photo: Pavel Kazachkov / CC BY 2.0",
+     "credit_full": "“Kremlin Moscow.jpg” by Pavel Kazachkov — CC BY 2.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Kremlin_Moscow.jpg",
+     "retrieved_at": "2026-12-21T20:37:40+00:00"
+    }
+   ],
+   "rejected": []
+  }
+ }
+}

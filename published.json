@@ -416,6 +416,46 @@
    "privacy": "public",
    "ts": "2026-12-21T03:58:57+00:00",
    "id": "1797825537-5"
+  },
+  {
+   "format": "short",
+   "title": "Rail Traffic Suspended on Kerch Bridge After Ukrainian Strikes #Shorts",
+   "cluster_ids": [
+    "f0f1037b22"
+   ],
+   "signature": [
+    "bridge",
+    "crimean",
+    "ent:crimea",
+    "ent:putin",
+    "ent:russia",
+    "ent:ukraine",
+    "halted",
+    "kerch",
+    "putin",
+    "rail",
+    "russia",
+    "strike",
+    "suspend",
+    "traffic",
+    "ukraine"
+   ],
+   "entities": [
+    "ukraine",
+    "putin",
+    "russia",
+    "crimea"
+   ],
+   "claims": {
+    "confirmed": 1,
+    "reported": 4,
+    "unverified": 0
+   },
+   "manifest": "manifest_short_f0f1037b22.json",
+   "status": "rejected",
+   "reason": "error",
+   "ts": "2026-12-21T20:38:36+00:00",
+   "id": "1797885516-6"
   }
  ]
 }
