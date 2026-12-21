@@ -1,0 +1,511 @@
+{
+ "summary": {
+  "run_id": "20261221T231800Z",
+  "fmt": "long",
+  "dry_run": false,
+  "started": "2026-12-21T23:18:01+00:00",
+  "produced": [
+   {
+    "format": "long",
+    "title": "Daily world briefing: Global humanitarian updates for… | Gaza UNRWA Building Hit by Israeli…",
+    "cluster_ids": [
+     "bdc6773873",
+     "71f5f8869f",
+     "b25b2b51b8",
+     "ce780247da"
+    ],
+    "signature": [
+     "0131",
+     "12",
+     "18",
+     "2026",
+     "2027",
+     "21",
+     "30",
+     "arab",
+     "assessment",
+     "attack",
+     "baseline",
+     "board",
+     "building",
+     "cluster",
+     "current",
+     "daily",
+     "december",
+     "design",
+     "dg",
+     "earthquake",
+     "echo",
+     "eisenkot",
+     "emergency",
+     "en",
+     "ent:gaza",
+     "ent:israel",
+     "ent:jordan",
+     "ent:lebanon",
+     "ent:palestine",
+     "ent:syria",
+     "ent:turkey",
+     "ent:ukraine",
+     "ent:united_kingdom",
+     "ent:united_nations",
+     "ent:venezuela",
+     "flooding",
+     "gaza",
+     "group",
+     "hazard",
+     "health",
+     "humanitarian",
+     "hurricane",
+     "israel",
+     "israeli",
+     "june",
+     "kill",
+     "killed",
+     "least",
+     "lesson",
+     "map",
+     "meet",
+     "meeting",
+     "minute",
+     "mobility",
+     "november",
+     "october",
+     "opt",
+     "partner",
+     "peace",
+     "phase",
+     "population",
+     "project",
+     "public",
+     "rehabilitation",
+     "republic",
+     "response",
+     "round",
+     "rtwg",
+     "season",
+     "seriou",
+     "seven",
+     "shell",
+     "strike",
+     "syrian",
+     "technical",
+     "three",
+     "transition",
+     "turn",
+     "uk",
+     "ukraine",
+     "unrwa",
+     "venezuela",
+     "wastewater",
+     "where",
+     "winter",
+     "working",
+     "world"
+    ],
+    "entities": [
+     "ukraine",
+     "venezuela",
+     "united_kingdom",
+     "israel",
+     "gaza",
+     "palestine",
+     "united_nations",
+     "syria",
+     "lebanon",
+     "turkey",
+     "jordan",
+     "gaza",
+     "palestine"
+    ],
+    "claims": {
+     "confirmed": 10,
+     "reported": 3,
+     "unverified": 0
+    },
+    "manifest": "manifest_long_bdc6773873.json",
+    "status": "uploaded",
+    "video_id": "1L8WWELWOUE",
+    "url": "https://youtu.be/1L8WWELWOUE",
+    "privacy": "public",
+    "duration": 342.25,
+    "file": "long_20261221T231800Z.mp4"
+   }
+  ],
+  "skipped": [
+   {
+    "cluster": "252f34a6d9",
+    "headline": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+    "reason": "script failed validation after retries: [\"scene 5: narration cites ['c1', 'c2', 'c3'] (not confirmed) but has no attribution ('according to…', 'X said…')\"]"
+   },
+   {
+    "cluster": "c24ae897d2",
+    "headline": "EU sends experts to Serbia to help investigate explosives factory blasts",
+    "reason": "Gemini failed during scripting: Gemini failed after retries (HTTP 503)"
+   }
+  ],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 33,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 5,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 7,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 6,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 31,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 4,
+    "error": null
+   },
+   "sky_world": {
+    "items": 3,
+    "error": null
+   },
+   "un_news": {
+    "items": 6,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 20,
+    "error": null
+   },
+   "iaea": {
+    "items": 1,
+    "error": null
+   },
+   "eu_council": {
+    "items": 1,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 8,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 12,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ReadTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Read timed out. (read timeout=20)"
+   }
+  },
+  "radar_only": []
+ },
+ "manifests": {
+  "manifest_long_bdc6773873.json": {
+   "run_id": "20261221T231800Z",
+   "title": "Global humanitarian updates for Ukraine, Venezuela, and hurricane response",
+   "used": [
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "46-101-0548 Lviv Latin Cathedral RB 18.jpg",
+     "creator": "Rbrechko",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg/3840px-46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "c036bad25fe42305699e7bac3eb965d27a29568e5a4e60b024f282563855f8c2",
+     "date": "2017-01-14 16:12:40",
+     "restrictions": null,
+     "credit_short": "Archive photo: Rbrechko / CC BY-SA 4.0",
+     "credit_full": "“46-101-0548 Lviv Latin Cathedral RB 18.jpg” by Rbrechko — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg",
+     "retrieved_at": "2026-12-21T23:20:53+00:00"
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "title": "Flag of Ukraine.svg",
+     "creator": "Government of Ukraine",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Ukraine.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Ukraine.svg/3840px-Flag_of_Ukraine.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "848c9220a088f5c5935fa01d86c02cd3289b1aec55c65bd62e5f62f8894cba71",
+     "date": "2006-09-01",
+     "restrictions": "insignia",
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of Ukraine.svg” by Government of Ukraine — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_Ukraine.svg",
+     "retrieved_at": "2026-12-21T23:21:07+00:00"
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "Gaza Strip - Palestine.JPG",
+     "creator": "Al Mogheer shurrab",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Gaza_Strip_-_Palestine.JPG",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Gaza_Strip_-_Palestine.JPG/3840px-Gaza_Strip_-_Palestine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "d5e2a78eaec532add375ce4ed818b2ea7a361a95d19a33fb2fc467239445dfb4",
+     "date": "2015-05-10 19:11:40",
+     "restrictions": null,
+     "credit_short": "Archive photo: Al Mogheer shurrab / CC BY-SA 3.0",
+     "credit_full": "“Gaza Strip - Palestine.JPG” by Al Mogheer shurrab — CC BY-SA 3.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Gaza_Strip_-_Palestine.JPG",
+     "retrieved_at": "2026-12-21T23:21:48+00:00"
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "title": "Gaza Strip - Palestine.JPG",
+     "creator": "Al Mogheer shurrab",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Gaza_Strip_-_Palestine.JPG",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Gaza_Strip_-_Palestine.JPG/3840px-Gaza_Strip_-_Palestine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "d5e2a78eaec532add375ce4ed818b2ea7a361a95d19a33fb2fc467239445dfb4",
+     "date": "2015-05-10 19:11:40",
+     "restrictions": null,
+     "credit_short": "Archive photo: Al Mogheer shurrab / CC BY-SA 3.0",
+     "credit_full": "“Gaza Strip - Palestine.JPG” by Al Mogheer shurrab — CC BY-SA 3.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Gaza_Strip_-_Palestine.JPG",
+     "retrieved_at": "2026-12-21T23:22:01+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "Michael E. Kurilla visiting Israel, April 2024. I.jpg",
+     "creator": "IDF Spokesperson's Unit photographer",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Michael_E._Kurilla_visiting_Israel,_April_2024._I.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Michael_E._Kurilla_visiting_Israel%2C_April_2024._I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "22f61808bf1824d53ed0400be8eedb60e2f37d34465e26b04984938956d2968b",
+     "date": "2024-04-12",
+     "restrictions": null,
+     "credit_short": "Archive photo: IDF Spokesperson's Unit… / CC BY-SA 3.0",
+     "credit_full": "“Michael E. Kurilla visiting Israel, April 2024. I.jpg” by IDF Spokesperson's Unit photographer — CC BY-SA 3.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Michael_E._Kurilla_visiting_Israel,_April_2024._I.jpg",
+     "retrieved_at": "2026-12-21T23:22:07+00:00"
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "Damascus general laz1.jpg",
+     "creator": "Lazhar Neftien",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "share_alike": false,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Damascus_general_laz1.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Damascus_general_laz1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "cb673da33138e3cf53050c51ec47a03ae100ba61a95e8f08c59a85e962bdcfa6",
+     "date": "2009-09-20",
+     "restrictions": null,
+     "credit_short": "Archive photo: Lazhar Neftien / CC BY 2.0",
+     "credit_full": "“Damascus general laz1.jpg” by Lazhar Neftien — CC BY 2.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Damascus_general_laz1.jpg",
+     "retrieved_at": "2026-12-21T23:23:24+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "Damascus general laz1.jpg",
+     "creator": "Lazhar Neftien",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "share_alike": false,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Damascus_general_laz1.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Damascus_general_laz1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "cb673da33138e3cf53050c51ec47a03ae100ba61a95e8f08c59a85e962bdcfa6",
+     "date": "2009-09-20",
+     "restrictions": null,
+     "credit_short": "Archive photo: Lazhar Neftien / CC BY 2.0",
+     "credit_full": "“Damascus general laz1.jpg” by Lazhar Neftien — CC BY 2.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Damascus_general_laz1.jpg",
+     "retrieved_at": "2026-12-21T23:23:46+00:00"
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "Gaza Strip - Palestine.JPG",
+     "creator": "Al Mogheer shurrab",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Gaza_Strip_-_Palestine.JPG",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Gaza_Strip_-_Palestine.JPG/3840px-Gaza_Strip_-_Palestine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "d5e2a78eaec532add375ce4ed818b2ea7a361a95d19a33fb2fc467239445dfb4",
+     "date": "2015-05-10 19:11:40",
+     "restrictions": null,
+     "credit_short": "Archive photo: Al Mogheer shurrab / CC BY-SA 3.0",
+     "credit_full": "“Gaza Strip - Palestine.JPG” by Al Mogheer shurrab — CC BY-SA 3.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Gaza_Strip_-_Palestine.JPG",
+     "retrieved_at": "2026-12-21T23:26:03+00:00"
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "title": "Gaza Strip - Palestine.JPG",
+     "creator": "Al Mogheer shurrab",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Gaza_Strip_-_Palestine.JPG",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Gaza_Strip_-_Palestine.JPG/3840px-Gaza_Strip_-_Palestine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "d5e2a78eaec532add375ce4ed818b2ea7a361a95d19a33fb2fc467239445dfb4",
+     "date": "2015-05-10 19:11:40",
+     "restrictions": null,
+     "credit_short": "Archive photo: Al Mogheer shurrab / CC BY-SA 3.0",
+     "credit_full": "“Gaza Strip - Palestine.JPG” by Al Mogheer shurrab — CC BY-SA 3.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Gaza_Strip_-_Palestine.JPG",
+     "retrieved_at": "2026-12-21T23:26:09+00:00"
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "title": "Flag of Palestine.svg",
+     "creator": "Orionist , previous versions by Makaristos , Mysid , etc.",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Palestine.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Palestine.svg/3840px-Flag_of_Palestine.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "f9a9ae5d75853c486e198d406a2718386cd20de350c5e5cf515ca555cb9f5b2f",
+     "date": "2010-08-14",
+     "restrictions": "insignia|noresize",
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of Palestine.svg” by Orionist , previous versions by Makaristos , Mysid , etc. — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_Palestine.svg",
+     "retrieved_at": "2026-12-21T23:26:16+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "Forced Displacement of Gaza Strip Residents During the Gaza-Israel War 23-25.jpg",
+     "creator": "Jaber Jehad Badwan",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Forced_Displacement_of_Gaza_Strip_Residents_During_the_Gaza-Israel_War_23-25.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Forced_Displacement_of_Gaza_Strip_Residents_During_the_Gaza-Israel_War_23-25.jpg/3840px-Forced_Displacement_of_Gaza_Strip_Residents_During_the_Gaza-Israel_War_23-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "1a10a507f52f068c74e6f2a744325ef0b4dadfb9a9acf396c3a13b8b6f6aa397",
+     "date": "2025-01-29",
+     "restrictions": null,
+     "credit_short": "Archive photo: Jaber Jehad Badwan / CC BY-SA 4.0",
+     "credit_full": "“Forced Displacement of Gaza Strip Residents During the Gaza-Israel War 23-25.jpg” by Jaber Jehad Badwan — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Forced_Displacement_of_Gaza_Strip_Residents_During_the_Gaza-Israel_War_23-25.jpg",
+     "retrieved_at": "2026-12-21T23:26:21+00:00"
+    }
+   ],
+   "rejected": [
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Satellite image of Israel in January 2003.jpg",
+     "title": "Satellite image of Israel in January 2003.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2003"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Часовая башня султана Абдул Хамида II - panoramio.jpg",
+     "title": "Часовая башня султана Абдул Хамида II - panoramio.jpg",
+     "license": "CC BY 3.0",
+     "reasons": [
+      "event_photo_too_old:2012"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:PikiWiki Israel 7059 Military School of Medicine Bahad 10.jpg",
+     "title": "PikiWiki Israel 7059 Military School of Medicine Bahad 10.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:1954"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:IDF-D9-Zachi-Evenor-001.jpg",
+     "title": "IDF-D9-Zachi-Evenor-001.jpg",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_too_old:2012"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Israel-2013-Aerial 21-Masada.jpg",
+     "title": "Israel-2013-Aerial 21-Masada.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "graphic:dead",
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Flickr - Israel Defense Forces - Standing Guard in Nablus.jpg",
+     "title": "Flickr - Israel Defense Forces - Standing Guard in Nablus.jpg",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_too_old:2002"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:IDF-Arsenal-09.jpg",
+     "title": "IDF-Arsenal-09.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2017"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Gaza envelope after coordinated surprise offensive on Israel, October 2023 (KBG GPO05).jpg",
+     "title": "Gaza envelope after coordinated surprise offensive on Israel, October 2023 (KBG GPO05).jpg",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "graphic:massacre"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Ephraim Hiram during military activity.jpg",
+     "title": "Ephraim Hiram during military activity.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2019"
+     ]
+    }
+   ]
+  }
+ }
+}
