@@ -1,0 +1,96 @@
+{
+ "summary": {
+  "run_id": "20261221T165126Z",
+  "fmt": "short",
+  "dry_run": false,
+  "started": "2026-12-21T16:51:27+00:00",
+  "produced": [],
+  "skipped": [
+   {
+    "cluster": "f174157eda",
+    "headline": "Ukraine — Displacement and Return Report — General Population Survey Round 26 (October–December 2026)",
+    "reason": "Gemini failed during claim extraction: Gemini failed after retries (HTTP 503)"
+   },
+   {
+    "cluster": "ab1a1ee038",
+    "headline": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+    "reason": "Gemini failed during claim extraction: Gemini failed after retries (HTTP 503)"
+   },
+   {
+    "cluster": "9801e0151f",
+    "headline": "French FM enters Gaza, calls on Israel to lift blockade",
+    "reason": "Gemini failed during claim extraction: Gemini failed after retries (HTTP 503)"
+   },
+   {
+    "cluster": "ce780247da",
+    "headline": "oPt: Gaza: Where winter flooding turns wastewater into a serious public health hazard",
+    "reason": "Gemini failed during claim extraction: Gemini failed after retries (HTTP 503)"
+   }
+  ],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 28,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 2,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 5,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 5,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 33,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 5,
+    "error": null
+   },
+   "sky_world": {
+    "items": 3,
+    "error": null
+   },
+   "un_news": {
+    "items": 4,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 20,
+    "error": null
+   },
+   "iaea": {
+    "items": 1,
+    "error": null
+   },
+   "eu_council": {
+    "items": 0,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 8,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 8,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ReadTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Read timed out. (read timeout=20)"
+   }
+  },
+  "radar_only": []
+ },
+ "manifests": {}
+}
