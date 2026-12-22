@@ -682,6 +682,52 @@
    "privacy": "public",
    "ts": "2026-12-22T01:52:49+00:00",
    "id": "1797904369-9"
+  },
+  {
+   "format": "short",
+   "title": "Tensions Rise After Vehicle Strike in Southern Iraq #Shorts",
+   "cluster_ids": [
+    "d5984bb4d4"
+   ],
+   "signature": [
+    "arrive",
+    "blame",
+    "bodie",
+    "deadly",
+    "drone",
+    "ent:iran",
+    "ent:iraq",
+    "ent:tehran",
+    "ent:united_states",
+    "inside",
+    "iran",
+    "iranian",
+    "iraq",
+    "iraqi",
+    "kill",
+    "killed",
+    "painful",
+    "revenge",
+    "strike",
+    "tehran",
+    "three",
+    "vows"
+   ],
+   "entities": [
+    "iraq",
+    "iran",
+    "united_states",
+    "tehran"
+   ],
+   "claims": {
+    "confirmed": 2,
+    "reported": 4,
+    "unverified": 0
+   },
+   "manifest": "manifest_short_d5984bb4d4.json",
+   "status": "dry_run",
+   "ts": "2026-12-22T14:56:24+00:00",
+   "id": "1797951384-10"
   }
  ]
 }

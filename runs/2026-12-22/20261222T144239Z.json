@@ -1,0 +1,488 @@
+{
+ "summary": {
+  "run_id": "20261222T144239Z",
+  "fmt": "short",
+  "dry_run": true,
+  "started": "2026-12-22T14:42:40+00:00",
+  "produced": [
+   {
+    "format": "short",
+    "title": "Tensions Rise After Vehicle Strike in Southern Iraq #Shorts",
+    "cluster_ids": [
+     "d5984bb4d4"
+    ],
+    "signature": [
+     "arrive",
+     "blame",
+     "bodie",
+     "deadly",
+     "drone",
+     "ent:iran",
+     "ent:iraq",
+     "ent:tehran",
+     "ent:united_states",
+     "inside",
+     "iran",
+     "iranian",
+     "iraq",
+     "iraqi",
+     "kill",
+     "killed",
+     "painful",
+     "revenge",
+     "strike",
+     "tehran",
+     "three",
+     "vows"
+    ],
+    "entities": [
+     "iraq",
+     "iran",
+     "united_states",
+     "tehran"
+    ],
+    "claims": {
+     "confirmed": 2,
+     "reported": 4,
+     "unverified": 0
+    },
+    "manifest": "manifest_short_d5984bb4d4.json",
+    "status": "dry_run",
+    "duration": 45.8,
+    "file": "short_d5984bb4d4.mp4"
+   }
+  ],
+  "skipped": [
+   {
+    "cluster": "fe56e6df76",
+    "headline": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+    "reason": "Gemini failed during claim extraction: Gemini failed after retries (HTTP 503)"
+   },
+   {
+    "cluster": "e83bdae71f",
+    "headline": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+    "reason": "Gemini failed during claim extraction: Gemini failed after retries (HTTP 503)"
+   }
+  ],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 23,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 8,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 9,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 4,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 33,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 7,
+    "error": null
+   },
+   "sky_world": {
+    "items": 4,
+    "error": null
+   },
+   "un_news": {
+    "items": 7,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 20,
+    "error": null
+   },
+   "iaea": {
+    "items": 0,
+    "error": null
+   },
+   "eu_council": {
+    "items": 1,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 7,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 20,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ReadTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Read timed out. (read timeout=20)"
+   }
+  },
+  "radar_only": []
+ },
+ "manifests": {
+  "manifest_short_d5984bb4d4.json": {
+   "run_id": "20261222T144239Z",
+   "title": "Tensions Rise After Vehicle Strike in Southern Iraq",
+   "used": [
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "State flag of Iran (1964–1980).svg",
+     "creator": "Original: Unknown Vector: Sodacan (added new emblem to this file), Pouya , Jooja , and ConflictFan (current version and standardisation) See https://iranflag.org/modern-iranian-flag-history/ for more information",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:State_flag_of_Iran_(1964%E2%80%931980).svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/State_flag_of_Iran_%281964%E2%80%931980%29.svg/3840px-State_flag_of_Iran_%281964%E2%80%931980%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "46adb0e6dee24d3d0c9a9c0bc44d2801fcdb8eaa88ccf3022acbed4cda4fcee9",
+     "date": "2 October 2007 (original upload date) 18 November 2012 (current design) 17 February 2026 (standardisation)",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“State flag of Iran (1964–1980).svg” by Original: Unknown Vector: Sodacan (added new emblem to this file), Pouya , Jooja , and ConflictFan (current version and standardisation) See https://iranflag.org/modern-iranian-flag-history/ for more information — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:State_flag_of_Iran_(1964%E2%80%931980).svg",
+     "retrieved_at": "2026-12-22T14:54:58+00:00"
+    }
+   ],
+   "rejected": [
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:United States - Location Map (2013) - USA - UNOCHA.svg",
+     "title": "United States - Location Map (2013) - USA - UNOCHA.svg",
+     "license": "CC BY 3.0",
+     "reasons": [
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Iran - Location Map (2013) - IRN - UNOCHA.svg",
+     "title": "Iran - Location Map (2013) - IRN - UNOCHA.svg",
+     "license": "CC BY 3.0",
+     "reasons": [
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:da01d051-35bf-4dc4-9cd6-ca4f54aadf61",
+     "title": "The United States Military Telegraph Line",
+     "license": "PDM",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:b36690b9-a843-4972-b02e-fcafa45b323c",
+     "title": "P-51D-5-NA 44-13410, E2-C, flown by group commander Colonel Thomas J.J. Christian, Jr., and named Lou IV after his wife,",
+     "license": "PDM",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:4c7433ac-d585-4ba1-a61c-deaa93d39076",
+     "title": "United States Military Police K-9 Ford Police Interceptor Utility - USA",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:9ab4b8ec-19fb-4e30-a5c4-168d7d23dad4",
+     "title": "United States Military Police Ford Police Interceptor Utility - USA",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:f6fae32f-c9c3-406b-b344-d73f058f3f3c",
+     "title": "United States Military Tournament - St. Joseph Missouri",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:1a69d751-dbb3-4b98-b79c-88574e86f32b",
+     "title": "Chief of United State Military Group, Lieutenant Colonel Romelo L. Delos Santos on Ambassador's Youth Diplomacy Academy ",
+     "license": "PDM",
+     "reasons": [
+      "too_small:1024x491",
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:ea371c3f-5545-43f5-9f48-4c5aee2741df",
+     "title": "Chief of United State Military Group, Lieutenant Colonel Romelo L. Delos Santos on Ambassador's Youth Diplomacy Academy ",
+     "license": "PDM",
+     "reasons": [
+      "too_small:1024x497",
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:dabc4f86-f378-4e52-91dd-4a0b44e8efda",
+     "title": "United States Military Atlantic Region Escape and Evasion Kit. Black rubber box used by pilots and paratroopers; the exa",
+     "license": "PDM",
+     "reasons": [
+      "too_small:832x976",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:0c5b6c79-49a7-46e0-b25d-9189c7211ce8",
+     "title": "Chief of United State Military Group, Lieutenant Colonel Romelo L. Delos Santos on Ambassador's Youth Diplomacy Academy ",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:59b0589b-81aa-4851-a95b-f6ee16481833",
+     "title": "Chief of United State Military Group, Lieutenant Colonel Romelo L. Delos Santos on Ambassador's Youth Diplomacy Academy ",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:fd8668b2-da88-4053-9d4e-b94a9915174f",
+     "title": "Chief of United State Military Group, Lieutenant Colonel Romelo L. Delos Santos on Ambassador's Youth Diplomacy Academy ",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:86584fce-a12b-4e73-956e-2da50d3970a8",
+     "title": "Chief of United State Military Group, Lieutenant Colonel Romelo L. Delos Santos on Ambassador's Youth Diplomacy Academy ",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:aff2f47b-79e9-4082-8ea7-610288d4fa4d",
+     "title": "United States Military Academy at West Point, Looking North | George Catlin 1796–1872",
+     "license": "CC0",
+     "reasons": [
+      "too_small:500x492",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:d22c94f6-5c0e-4fdb-bf83-bc3bd8276f84",
+     "title": "United States Military Academy at West Point, Looking South | George Catlin 1796–1872",
+     "license": "CC0",
+     "reasons": [
+      "too_small:500x459",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:fedcea4b-9374-4aa7-b248-1fec6d91c3aa",
+     "title": "4th Brigade Combat Team (Airborne) homecoming [Image 9 of 26]",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:2b12cfca-6e42-4da5-b1b8-7f5bf97d0564",
+     "title": "Statistical atlas United States, based",
+     "license": "CC0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:ea3e213c-387c-448c-a5b8-6e261f3b2dea",
+     "title": "United States base map",
+     "license": "CC0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:3e77f9f8-6785-4be2-8c99-fe7edb83b5b6",
+     "title": "Lockport New York - United States - Bacon Merchant House",
+     "license": "PDM",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:49b7142d-e534-420a-898e-79a595d0b2e2",
+     "title": "New York National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:ce1b30b8-8533-43bf-b60d-e6e8633dad37",
+     "title": "Vermont National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:236fa1d1-cb98-4dce-ab9c-11d00a36755e",
+     "title": "Pittsburgh Pennsylvania ~ Carnegie Museum of Natural History ~ Historic Building - United States",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:f17fb127-057d-43ba-83cc-a273c678fba3",
+     "title": "Lockheed Martin F-35C Lightning II (BuNo 169601) (with VMFA-314 at Miramar NAS) and McDonnell Douglas (now Boeing) F/A-1",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:fc94744a-74fe-421d-aa5e-58ed8ce57548",
+     "title": "Lockheed Martin F-35C Lightning II (BuNo 169601) (with VMFA-314 at Miramar NAS) and McDonnell Douglas (now Boeing) F/A-1",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:4579f6ac-1396-4e78-b43f-952fe09a5297",
+     "title": "Lockheed Martin F-35C 'Lightning II' with 2 Boeing F/A-18E/F 'Super Hornet's'",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:cef13739-cdda-412e-ae5b-4ed29aa30f4b",
+     "title": "Lockheed Martin F-35C 'Lightning II' (BuNo 169601) (with VMFA-314 at Miramar NAS)",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:c05cff33-474b-4f43-a0cc-199cb4d05527",
+     "title": "Lockheed Martin F-35C Lightning II aircraft train in Nevada",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:43764c02-5691-4c90-847b-2e4189481c6a",
+     "title": "Lockheed Martin F-35C Lightning II (BuNo 169601) (with VMFA-314 at Miramar NAS) and McDonnell Douglas F/A-18A-15-MC Horn",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:2cdf96f1-e2ae-4a08-9da2-9fad6b2da717",
+     "title": "Command Sergeant Major Antonio R. Lopez U.S. Army Garrison Humphreys and Area III Command Sergeant Major",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:e2cab344-dd10-480e-9541-8740b291b2a5",
+     "title": "California-06721 - Pigeon Point Lighthouse",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    }
+   ]
+  }
+ }
+}
