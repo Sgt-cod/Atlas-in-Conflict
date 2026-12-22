@@ -1,0 +1,772 @@
+{
+ "summary": {
+  "run_id": "20261222T214308Z",
+  "fmt": "long",
+  "dry_run": false,
+  "started": "2026-12-22T21:43:09+00:00",
+  "produced": [
+   {
+    "format": "long",
+    "title": "Daily world briefing: US AI Export Restrictions Draw… | Drone Strike in Iraq and Regional…",
+    "cluster_ids": [
+     "fe56e6df76",
+     "e75a5b9b23",
+     "5df23eceaf",
+     "a2b135c462"
+    ],
+    "signature": [
+     "across",
+     "ai",
+     "aid",
+     "attack",
+     "bank",
+     "billion",
+     "blame",
+     "blocking",
+     "board",
+     "child",
+     "china",
+     "chip",
+     "condition",
+     "congress",
+     "control",
+     "countermeasure",
+     "criticise",
+     "deadly",
+     "dies",
+     "do",
+     "drone",
+     "eisenkot",
+     "enact",
+     "ent:beijing",
+     "ent:china",
+     "ent:european_union",
+     "ent:gaza",
+     "ent:hamas",
+     "ent:iran",
+     "ent:iraq",
+     "ent:israel",
+     "ent:tehran",
+     "ent:united_nations",
+     "ent:united_states",
+     "ent:west_bank",
+     "eu",
+     "export",
+     "fifth",
+     "five",
+     "gaza",
+     "government",
+     "health",
+     "hypothermia",
+     "if",
+     "inside",
+     "iran",
+     "iranian",
+     "iraq",
+     "iraqi",
+     "israeli",
+     "kill",
+     "know",
+     "meet",
+     "move",
+     "mystery",
+     "one",
+     "painful",
+     "palestinian",
+     "peace",
+     "require",
+     "restrict",
+     "revenge",
+     "seven",
+     "still",
+     "strike",
+     "tehran",
+     "three",
+     "vows",
+     "warn",
+     "west",
+     "what",
+     "worsening"
+    ],
+    "entities": [
+     "china",
+     "united_states",
+     "beijing",
+     "european_union",
+     "iraq",
+     "iran",
+     "united_states",
+     "tehran",
+     "israel",
+     "gaza",
+     "united_nations",
+     "hamas",
+     "gaza",
+     "west_bank",
+     "united_nations"
+    ],
+    "claims": {
+     "confirmed": 3,
+     "reported": 14,
+     "unverified": 0
+    },
+    "manifest": "manifest_long_fe56e6df76.json",
+    "status": "uploaded",
+    "video_id": "Uq5tYSeb5JA",
+    "url": "https://youtu.be/Uq5tYSeb5JA",
+    "privacy": "public",
+    "duration": 390.041667,
+    "file": "long_20261222T214308Z.mp4"
+   }
+  ],
+  "skipped": [],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 25,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 9,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 8,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 5,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 34,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 5,
+    "error": null
+   },
+   "sky_world": {
+    "items": 4,
+    "error": null
+   },
+   "un_news": {
+    "items": 2,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 20,
+    "error": null
+   },
+   "iaea": {
+    "items": 0,
+    "error": null
+   },
+   "eu_council": {
+    "items": 2,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 1,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 15,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ReadTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Read timed out. (read timeout=20)"
+   }
+  },
+  "radar_only": []
+ },
+ "manifests": {
+  "manifest_long_fe56e6df76.json": {
+   "run_id": "20261222T214308Z",
+   "title": "US AI Export Restrictions Draw International Opposition",
+   "used": [
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "City Lights of the United States 2012.jpg",
+     "creator": "NASA Earth Observatory",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:City_Lights_of_the_United_States_2012.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/City_Lights_of_the_United_States_2012.jpg/3840px-City_Lights_of_the_United_States_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "cac1ee1e3d6f822acaa95110095c6c4da8d7b46d5c710de4bd004b4e5907df5b",
+     "date": "2012-12-05",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“City Lights of the United States 2012.jpg” by NASA Earth Observatory — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:City_Lights_of_the_United_States_2012.jpg",
+     "retrieved_at": "2026-12-22T21:47:41+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "Flag of the People's Republic of China.svg",
+     "creator": "Zeng Liansong",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_People%27s_Republic_of_China.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/3840px-Flag_of_the_People%27s_Republic_of_China.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "75c6d98693a1dfb58790d2dfeec8f9b580d841b41ed8f816ff390259484b770f",
+     "date": "1949-10-01",
+     "restrictions": "insignia|communist",
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of the People's Republic of China.svg” by Zeng Liansong — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_the_People%27s_Republic_of_China.svg",
+     "retrieved_at": "2026-12-22T21:48:00+00:00"
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "LocationIraq.svg",
+     "creator": "By Rei-artur pt en Rei-artur blog",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:LocationIraq.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/LocationIraq.svg/3840px-LocationIraq.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "05951f97f72f3010a6cdaff3c533a11695ee46e457db8711f550f0e02a2180fb",
+     "date": "2006-12-10 01:30",
+     "restrictions": null,
+     "credit_short": "Archive photo: By Rei-artur pt en… / CC BY-SA 3.0",
+     "credit_full": "“LocationIraq.svg” by By Rei-artur pt en Rei-artur blog — CC BY-SA 3.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:LocationIraq.svg",
+     "retrieved_at": "2026-12-22T21:48:44+00:00"
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "title": "4758976353 tehran b.jpg",
+     "creator": "Babak Farrokhi from Tehran, IRAN",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "share_alike": false,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:4758976353_tehran_b.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/4758976353_tehran_b.jpg/3840px-4758976353_tehran_b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "b2c22b2fff97ebe31954389d45a905835b0154c1977937df07861579f7f06744",
+     "date": "Taken on 3 July 2010, 21:27",
+     "restrictions": null,
+     "credit_short": "Archive photo: Babak Farrokhi from… / CC BY 2.0",
+     "credit_full": "“4758976353 tehran b.jpg” by Babak Farrokhi from Tehran, IRAN — CC BY 2.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:4758976353_tehran_b.jpg",
+     "retrieved_at": "2026-12-22T21:48:55+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "Flag of Iraq.svg",
+     "creator": "See File history below for details.",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Iraq.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Flag_of_Iraq.svg/3840px-Flag_of_Iraq.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "db5b807d5961c96894812f5a6c6832e36376f762fb18b91bc05cb6c91745c35d",
+     "date": "22 January 2008 (current version); 31 July 1963 (original version).",
+     "restrictions": "insignia",
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of Iraq.svg” by See File history below for details. — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_Iraq.svg",
+     "retrieved_at": "2026-12-22T21:49:00+00:00"
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "title": "Flag of the United States (1818–1819).svg",
+     "creator": "No machine-readable author provided. Jacobolus assumed (based on copyright claims).",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(1818%E2%80%931819).svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Flag_of_the_United_States_%281818%E2%80%931819%29.svg/3840px-Flag_of_the_United_States_%281818%E2%80%931819%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "79a135459725e96b54afdd5ea8361480ac6d915ca2bd6eb5d429a9c77474f5ce",
+     "date": "26 April 2006 (original upload date)",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of the United States (1818–1819).svg” by No machine-readable author provided. Jacobolus assumed (based on copyright claims). — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(1818%E2%80%931819).svg",
+     "retrieved_at": "2026-12-22T21:49:06+00:00"
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "Gaza Strip - Palestine.JPG",
+     "creator": "Al Mogheer shurrab",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Gaza_Strip_-_Palestine.JPG",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Gaza_Strip_-_Palestine.JPG/3840px-Gaza_Strip_-_Palestine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "d5e2a78eaec532add375ce4ed818b2ea7a361a95d19a33fb2fc467239445dfb4",
+     "date": "2015-05-10 19:11:40",
+     "restrictions": null,
+     "credit_short": "Archive photo: Al Mogheer shurrab / CC BY-SA 3.0",
+     "credit_full": "“Gaza Strip - Palestine.JPG” by Al Mogheer shurrab — CC BY-SA 3.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Gaza_Strip_-_Palestine.JPG",
+     "retrieved_at": "2026-12-22T21:49:29+00:00"
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "title": "Israeli Defense Forces practice shooting.jpg",
+     "creator": "Mark C. Olsen, New Jersey National Guard",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Israeli_Defense_Forces_practice_shooting.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Israeli_Defense_Forces_practice_shooting.jpg/3840px-Israeli_Defense_Forces_practice_shooting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "7e309d1b78343d29fbc5d6e3f2a4f3b8969898f80b3f583dc9c9f4e53262f95f",
+     "date": "2023-03-28 14:17:29",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Israeli Defense Forces practice shooting.jpg” by Mark C. Olsen, New Jersey National Guard — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Israeli_Defense_Forces_practice_shooting.jpg",
+     "retrieved_at": "2026-12-22T21:49:47+00:00"
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "title": "Flag of Palestine.svg",
+     "creator": "Orionist , previous versions by Makaristos , Mysid , etc.",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Palestine.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Palestine.svg/3840px-Flag_of_Palestine.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "f9a9ae5d75853c486e198d406a2718386cd20de350c5e5cf515ca555cb9f5b2f",
+     "date": "2010-08-14",
+     "restrictions": "insignia|noresize",
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of Palestine.svg” by Orionist , previous versions by Makaristos , Mysid , etc. — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_Palestine.svg",
+     "retrieved_at": "2026-12-22T21:49:52+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "Flag of the United Nations.svg",
+     "creator": "See File history below for details. Denelson83 , Zscout370 ve Madden",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Nations.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Flag_of_the_United_Nations.svg/3840px-Flag_of_the_United_Nations.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "4f16b8d492fd796df87b854a16bcff8c265313f3edab89f777f068384b9f8575",
+     "date": "2022-07-20 12:40:01",
+     "restrictions": "insignia",
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of the United Nations.svg” by See File history below for details. Denelson83 , Zscout370 ve Madden — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Nations.svg",
+     "retrieved_at": "2026-12-22T21:49:59+00:00"
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "title": "Satellite image of Israel in January 2003.jpg",
+     "creator": "Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Satellite_image_of_Israel_in_January_2003.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Satellite_image_of_Israel_in_January_2003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "92a9b13fc946723a4366579bec64bf66ac4a9869f09ea7425a4da0ead67a505e",
+     "date": "2003-02-17",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Satellite image of Israel in January 2003.jpg” by Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Satellite_image_of_Israel_in_January_2003.jpg",
+     "retrieved_at": "2026-12-22T21:50:04+00:00"
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "title": "Secretary Kerry Addresses Delegates Before Signing the COP21 Climate Change Agreement on Earth Day in New York (26514585581).jpg",
+     "creator": "U.S. Department of State from United States",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_(26514585581).jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_%2826514585581%29.jpg/3840px-Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_%2826514585581%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "deec791868128f8310e3118c4729bd57148bb19321799faa058eed025cdec581",
+     "date": "2016-04-22 09:10",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Secretary Kerry Addresses Delegates Before Signing the COP21 Climate Change Agreement on Earth Day in New York (26514585581).jpg” by U.S. Department of State from United States — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_(26514585581).jpg",
+     "retrieved_at": "2026-12-22T21:50:48+00:00"
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "title": "Secretary Kerry Addresses Delegates Before Signing the COP21 Climate Change Agreement on Earth Day in New York (26514585581).jpg",
+     "creator": "U.S. Department of State from United States",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_(26514585581).jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_%2826514585581%29.jpg/3840px-Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_%2826514585581%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "deec791868128f8310e3118c4729bd57148bb19321799faa058eed025cdec581",
+     "date": "2016-04-22 09:10",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Secretary Kerry Addresses Delegates Before Signing the COP21 Climate Change Agreement on Earth Day in New York (26514585581).jpg” by U.S. Department of State from United States — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_(26514585581).jpg",
+     "retrieved_at": "2026-12-22T21:50:55+00:00"
+    }
+   ],
+   "rejected": [
+    {
+     "scene": 6,
+     "provider": "commons",
+     "key": "commons:File:Iran - Location Map (2013) - IRN - UNOCHA.svg",
+     "title": "Iran - Location Map (2013) - IRN - UNOCHA.svg",
+     "license": "CC BY 3.0",
+     "reasons": [
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "commons",
+     "key": "commons:File:Skyline of Doha West Bay.jpg",
+     "title": "Skyline of Doha West Bay.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2019"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "openverse",
+     "key": "openverse:d3f6c89b-e1bd-443f-b40e-5b3e349fa8b6",
+     "title": "Heather Cox Richardson",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "too_small:240x126",
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "openverse",
+     "key": "openverse:f3035464-57d7-49f4-80d2-33bc388973b1",
+     "title": "Tennessee National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "openverse",
+     "key": "openverse:00c92548-0532-49ad-94be-d3b255cbfdeb",
+     "title": "Tennessee National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "openverse",
+     "key": "openverse:9fec4ef1-a254-4482-841c-bc6535130761",
+     "title": "Heather Cox Richardson",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "too_small:240x126",
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "openverse",
+     "key": "openverse:ff29a644-d816-4935-b359-e419cbe816a3",
+     "title": "rump's CLOWN CAR CABINET now an alarming liability as retaliation from Iran spikes",
+     "license": "CC0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "openverse",
+     "key": "openverse:5910da9c-684a-4754-a9e3-e9fb09f0f3eb",
+     "title": "rump's CLOWN CAR CABINET now an alarming liability as retaliation from Iran spikes.",
+     "license": "CC0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "openverse",
+     "key": "openverse:205f32a2-687a-4a2a-9790-e1b3fa37072a",
+     "title": "Heather Cox Richardson",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "too_small:240x126",
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "openverse",
+     "key": "openverse:338b3947-e52c-4775-be0d-d5eb4b9d361c",
+     "title": "M36 Jackson ‘U.S.A.40191688’ “Easy Tiger”",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "openverse",
+     "key": "openverse:0fbde659-4b8e-4ce8-a0fd-8ccfa02d9ea8",
+     "title": "Heather Cox Richardson",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "too_small:240x126",
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "openverse",
+     "key": "openverse:101e7469-ab37-43d9-a3f6-8f4295a76881",
+     "title": "Type 69-II ‘417’ (ex Iraqi Army)",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "openverse",
+     "key": "openverse:adb08567-7167-41c4-89fb-b90af871977a",
+     "title": "13-1008-011",
+     "license": "PDM",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "openverse",
+     "key": "openverse:7941c4c0-df07-40d9-a155-ac47fdea9dec",
+     "title": "Abyaneh, Iran",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "openverse",
+     "key": "openverse:f7c66121-4581-411f-ab11-c0314d023e4e",
+     "title": "In the days to come",
+     "license": "CC0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "openverse",
+     "key": "openverse:4ad91f4a-5443-469c-8494-f81e8af5c372",
+     "title": "1771st BOG Meeting (01615551)",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "openverse",
+     "key": "openverse:44492bf0-f2f4-44d0-a3ad-04032a89d97d",
+     "title": "Howard Solomon (01615547)",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "openverse",
+     "key": "openverse:67296c76-3b4e-427f-af7d-09342bad8456",
+     "title": "1771st BOG Meeting (01615546)",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "openverse",
+     "key": "openverse:e114a9f5-564a-4224-9f9e-cd44b43226ba",
+     "title": "Rafael Mariano Grossi delivers remarks (01615540)",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "openverse",
+     "key": "openverse:72b95bda-1c6a-4362-ab2e-7ea0fb3ea866",
+     "title": "LI Song (01615549)",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "openverse",
+     "key": "openverse:d6cdfffb-0efd-4e9f-9a94-37fbe5e52317",
+     "title": "1771st BOG Meeting (01615545)",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "openverse",
+     "key": "openverse:bdd37487-9260-46b6-ae85-7ba4e403e434",
+     "title": "Rafael Mariano Grossi delivers remarks (01615542)",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Satellite image of Israel in January 2003.jpg",
+     "title": "Satellite image of Israel in January 2003.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2003"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Часовая башня султана Абдул Хамида II - panoramio.jpg",
+     "title": "Часовая башня султана Абдул Хамида II - panoramio.jpg",
+     "license": "CC BY 3.0",
+     "reasons": [
+      "event_photo_too_old:2012"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Flickr - Israel Defense Forces - Golani Battalion Exercise with IDF Chief of Staff.jpg",
+     "title": "Flickr - Israel Defense Forces - Golani Battalion Exercise with IDF Chief of Staff.jpg",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "event_photo_too_old:2012"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Flickr - Israel Defense Forces - IDF's Combat Engineering Corps Conducts Battalion Drill.jpg",
+     "title": "Flickr - Israel Defense Forces - IDF's Combat Engineering Corps Conducts Battalion Drill.jpg",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_too_old:2011"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Flickr - Israel Defense Forces - Standing Guard in Nablus.jpg",
+     "title": "Flickr - Israel Defense Forces - Standing Guard in Nablus.jpg",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_too_old:2002"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Flickr - Israel Defense Forces - Storming Ahead.jpg",
+     "title": "Flickr - Israel Defense Forces - Storming Ahead.jpg",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_too_old:2007"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:IDF-Arsenal-09.jpg",
+     "title": "IDF-Arsenal-09.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2017"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Gaza envelope after coordinated surprise offensive on Israel, October 2023 (KBG GPO05).jpg",
+     "title": "Gaza envelope after coordinated surprise offensive on Israel, October 2023 (KBG GPO05).jpg",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "graphic:massacre"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Col. Grisha Yakubovich Head of the Civil Coordination Department, COGAT, briefing Foreign Ambassadors in Israel on the humanitarian situation in the Gaza Strip, 31 July 2014.jpg",
+     "title": "Col. Grisha Yakubovich Head of the Civil Coordination Department, COGAT, briefing Foreign Ambassadors in Israel on the h",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2014"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Logo of the Ministry of Defense of Israel (Hebrew).png",
+     "title": "Logo of the Ministry of Defense of Israel (Hebrew).png",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "not_a_photo:logo"
+     ]
+    }
+   ]
+  }
+ }
+}
