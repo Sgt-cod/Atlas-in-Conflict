@@ -1,0 +1,189 @@
+{
+ "summary": {
+  "run_id": "20261222T235021Z",
+  "fmt": "short",
+  "dry_run": false,
+  "started": "2026-12-22T23:50:22+00:00",
+  "produced": [
+   {
+    "format": "short",
+    "title": "US Passes AI Export Control Bill Prompting China Warning #Shorts",
+    "cluster_ids": [
+     "fe56e6df76"
+    ],
+    "signature": [
+     "ai",
+     "china",
+     "chip",
+     "congress",
+     "control",
+     "countermeasure",
+     "criticise",
+     "enact",
+     "ent:beijing",
+     "ent:china",
+     "ent:european_union",
+     "ent:united_states",
+     "eu",
+     "export",
+     "if",
+     "move",
+     "restrict",
+     "warn"
+    ],
+    "entities": [
+     "china",
+     "united_states",
+     "beijing",
+     "european_union"
+    ],
+    "claims": {
+     "confirmed": 1,
+     "reported": 3,
+     "unverified": 0
+    },
+    "manifest": "manifest_short_fe56e6df76.json",
+    "status": "uploaded",
+    "video_id": "wr55XaJP1d8",
+    "url": "https://youtu.be/wr55XaJP1d8",
+    "privacy": "public",
+    "duration": 39.366016,
+    "file": "short_fe56e6df76.mp4"
+   }
+  ],
+  "skipped": [],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 24,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 8,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 7,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 5,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 32,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 5,
+    "error": null
+   },
+   "sky_world": {
+    "items": 3,
+    "error": null
+   },
+   "un_news": {
+    "items": 5,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 20,
+    "error": null
+   },
+   "iaea": {
+    "items": 0,
+    "error": null
+   },
+   "eu_council": {
+    "items": 2,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 1,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 12,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ReadTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Read timed out. (read timeout=20)"
+   }
+  },
+  "radar_only": [
+   "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
+   "UN housing rights experts urge world leaders to force Israel to let mobile homes into Gaza",
+   "Gaza rejects France claim that Israeli blockade lifted",
+   "US - Iran 2027 : Another round of war or a Trump deal ? ",
+   "Tony Blair and Netanyahu backed the Ellisons ambitions to dominate US media , report shows"
+  ]
+ },
+ "manifests": {
+  "manifest_short_fe56e6df76.json": {
+   "run_id": "20261222T235021Z",
+   "title": "US Passes AI Export Control Bill Prompting China Warning",
+   "used": [
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "中華人民共和國國徽.svg",
+     "creator": "multiple authors, such as Lin Huiyin and Liang Sicheng",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E8%8F%AF%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9C%8B%E5%9C%8B%E5%BE%BD.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/%E4%B8%AD%E8%8F%AF%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9C%8B%E5%9C%8B%E5%BE%BD.svg/3840px-%E4%B8%AD%E8%8F%AF%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9C%8B%E5%9C%8B%E5%BE%BD.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "cf8a3e1c6ea21ecc9d10c31ccbfd22caf961b4c031efa67fb5be244344e4c89f",
+     "date": "3 April 2025",
+     "restrictions": "insignia",
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“中華人民共和國國徽.svg” by multiple authors, such as Lin Huiyin and Liang Sicheng — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E8%8F%AF%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9C%8B%E5%9C%8B%E5%BE%BD.svg",
+     "retrieved_at": "2026-12-22T23:57:05+00:00"
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "title": "EU on a globe.svg",
+     "creator": "S. Solberg J. , Kolja21 , Masterdeis / derivative work: Kolja21",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:EU_on_a_globe.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/EU_on_a_globe.svg/3840px-EU_on_a_globe.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "9fbea38a6774db3830a8f00037ed8bf9079f3815f2b3939481dfe7a197ee3063",
+     "date": "2013-07-05",
+     "restrictions": null,
+     "credit_short": "Archive photo: S. Solberg J. , Kolja21… / CC BY-SA 3.0",
+     "credit_full": "“EU on a globe.svg” by S. Solberg J. , Kolja21 , Masterdeis / derivative work: Kolja21 — CC BY-SA 3.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:EU_on_a_globe.svg",
+     "retrieved_at": "2026-12-22T23:57:14+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "Flag of the People's Republic of China.svg",
+     "creator": "Zeng Liansong",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_People%27s_Republic_of_China.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/3840px-Flag_of_the_People%27s_Republic_of_China.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "75c6d98693a1dfb58790d2dfeec8f9b580d841b41ed8f816ff390259484b770f",
+     "date": "1949-10-01",
+     "restrictions": "insignia|communist",
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of the People's Republic of China.svg” by Zeng Liansong — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_the_People%27s_Republic_of_China.svg",
+     "retrieved_at": "2026-12-22T23:57:18+00:00"
+    }
+   ],
+   "rejected": []
+  }
+ }
+}

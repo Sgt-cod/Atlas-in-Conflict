@@ -841,6 +841,51 @@
    "privacy": "public",
    "ts": "2026-12-22T22:24:34+00:00",
    "id": "1797978274-11"
+  },
+  {
+   "format": "short",
+   "title": "US Passes AI Export Control Bill Prompting China Warning #Shorts",
+   "cluster_ids": [
+    "fe56e6df76"
+   ],
+   "signature": [
+    "ai",
+    "china",
+    "chip",
+    "congress",
+    "control",
+    "countermeasure",
+    "criticise",
+    "enact",
+    "ent:beijing",
+    "ent:china",
+    "ent:european_union",
+    "ent:united_states",
+    "eu",
+    "export",
+    "if",
+    "move",
+    "restrict",
+    "warn"
+   ],
+   "entities": [
+    "china",
+    "united_states",
+    "beijing",
+    "european_union"
+   ],
+   "claims": {
+    "confirmed": 1,
+    "reported": 3,
+    "unverified": 0
+   },
+   "manifest": "manifest_short_fe56e6df76.json",
+   "status": "uploaded",
+   "video_id": "wr55XaJP1d8",
+   "url": "https://youtu.be/wr55XaJP1d8",
+   "privacy": "public",
+   "ts": "2026-12-23T00:23:31+00:00",
+   "id": "1797985411-12"
   }
  ]
 }
