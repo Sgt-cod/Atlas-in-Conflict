@@ -1,0 +1,467 @@
+{
+ "summary": {
+  "run_id": "20261223T213839Z",
+  "fmt": "long",
+  "dry_run": false,
+  "started": "2026-12-23T21:38:40+00:00",
+  "produced": [
+   {
+    "format": "long",
+    "title": "Daily world briefing: Russian Strikes Hit Ukraine Ahead of… | US and Israel Hold Talks on Iran…",
+    "cluster_ids": [
+     "f679f8ec44",
+     "ea90941a09",
+     "d4ed713ae3",
+     "5b4db1ba69"
+    ],
+    "signature": [
+     "14",
+     "19",
+     "across",
+     "action",
+     "against",
+     "ahead",
+     "approache",
+     "attack",
+     "ballistic",
+     "ceasefire",
+     "children",
+     "christma",
+     "compromise",
+     "crackdown",
+     "cut",
+     "did",
+     "discuss",
+     "donald",
+     "eisenkot",
+     "ent:iran",
+     "ent:israel",
+     "ent:kharkiv",
+     "ent:kyiv",
+     "ent:moscow",
+     "ent:odesa",
+     "ent:russia",
+     "ent:trump",
+     "ent:ukraine",
+     "ent:united_nations",
+     "ent:united_states",
+     "fall",
+     "first",
+     "further",
+     "gadi",
+     "greater",
+     "heat",
+     "hour",
+     "immediate",
+     "intensifie",
+     "iran",
+     "israel",
+     "kill",
+     "know",
+     "kyiv",
+     "least",
+     "massive",
+     "meeting",
+     "military",
+     "missile",
+     "move",
+     "netanyahu",
+     "oil",
+     "plan",
+     "power",
+     "price",
+     "protest",
+     "putting",
+     "ready",
+     "refuse",
+     "repression",
+     "risk",
+     "russia",
+     "russian",
+     "show",
+     "strike",
+     "truce",
+     "trump",
+     "ukraine",
+     "water",
+     "what",
+     "year"
+    ],
+    "entities": [
+     "russia",
+     "ukraine",
+     "kyiv",
+     "moscow",
+     "trump",
+     "israel",
+     "iran",
+     "united_states",
+     "ukraine",
+     "kyiv",
+     "kharkiv",
+     "odesa",
+     "iran",
+     "united_nations"
+    ],
+    "claims": {
+     "confirmed": 6,
+     "reported": 12,
+     "unverified": 0
+    },
+    "manifest": "manifest_long_f679f8ec44.json",
+    "status": "uploaded",
+    "video_id": "BwH8AA7GXpE",
+    "url": "https://youtu.be/BwH8AA7GXpE",
+    "privacy": "public",
+    "duration": 309.25,
+    "file": "long_20261223T213839Z.mp4"
+   }
+  ],
+  "skipped": [
+   {
+    "cluster": "9d7bd0cb33",
+    "headline": "DR Congo: RD Congo : Situation humanitaire dans la province du Nord-Kivu – rapport de situation #12, 30 novembre 2026",
+    "reason": "script failed validation after retries: [\"scene 7: narration cites ['c5'] (not confirmed) but has no attribution ('according to…', 'X said…')\"]"
+   },
+   {
+    "cluster": "b95fc7667e",
+    "headline": "Bangladesh: Weekly Epidemiological Bulletin - #Week 47: 22-28 Nov 2026",
+    "reason": "script failed validation after retries: ['need 5-10 scenes, got 4 — split the content into at least 5 scenes']"
+   }
+  ],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 22,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 9,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 6,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 3,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 38,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 4,
+    "error": null
+   },
+   "sky_world": {
+    "items": 1,
+    "error": null
+   },
+   "un_news": {
+    "items": 5,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 20,
+    "error": null
+   },
+   "iaea": {
+    "items": 2,
+    "error": null
+   },
+   "eu_council": {
+    "items": 4,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 2,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 17,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ReadTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Read timed out. (read timeout=20)"
+   }
+  },
+  "radar_only": []
+ },
+ "manifests": {
+  "manifest_long_f679f8ec44.json": {
+   "run_id": "20261223T213839Z",
+   "title": "Russian Strikes Hit Ukraine Ahead of Scheduled Ceasefire",
+   "used": [
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "Rusanivka Canal and Hotel Slavutych. Kyiv, Ukraine.jpg",
+     "creator": "Ввласенко",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Rusanivka_Canal_and_Hotel_Slavutych._Kyiv,_Ukraine.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Rusanivka_Canal_and_Hotel_Slavutych._Kyiv%2C_Ukraine.jpg/3840px-Rusanivka_Canal_and_Hotel_Slavutych._Kyiv%2C_Ukraine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "4fdb11b381488667eef27609902654c728f535e51b3563f924f5fb851d6adabb",
+     "date": "2024-07-06 15:55:38",
+     "restrictions": null,
+     "credit_short": "Archive photo: Ввласенко / CC BY-SA 4.0",
+     "credit_full": "“Rusanivka Canal and Hotel Slavutych. Kyiv, Ukraine.jpg” by Ввласенко — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Rusanivka_Canal_and_Hotel_Slavutych._Kyiv,_Ukraine.jpg",
+     "retrieved_at": "2026-12-23T21:42:32+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "Russia 87.74494E 66.20034N.jpg",
+     "creator": "",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Russia_87.74494E_66.20034N.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Russia_87.74494E_66.20034N.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "d8593645d45c78d6d2d5523927e7d9067c9360710b863a21ccc665c1d2fa8e67",
+     "date": "2016-09-05 09:36:27",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Russia 87.74494E 66.20034N.jpg” by Unknown author — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Russia_87.74494E_66.20034N.jpg",
+     "retrieved_at": "2026-12-23T21:42:47+00:00"
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "title": "Maidan Nezalezhnosti view.jpg",
+     "creator": "Juan Antonio Segal",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Maidan_Nezalezhnosti_view.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Maidan_Nezalezhnosti_view.jpg/3840px-Maidan_Nezalezhnosti_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "ca4c8f6c8dbd426bedbce785651bc069b14fe9bfb1349c32d2cf137684a33207",
+     "date": "2018-11-09 15:21:19",
+     "restrictions": null,
+     "credit_short": "Archive photo: Juan Antonio Segal / CC BY-SA 4.0",
+     "credit_full": "“Maidan Nezalezhnosti view.jpg” by Juan Antonio Segal — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Maidan_Nezalezhnosti_view.jpg",
+     "retrieved_at": "2026-12-23T21:42:54+00:00"
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "Satellite image of Israel in January 2003.jpg",
+     "creator": "Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Satellite_image_of_Israel_in_January_2003.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Satellite_image_of_Israel_in_January_2003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "92a9b13fc946723a4366579bec64bf66ac4a9869f09ea7425a4da0ead67a505e",
+     "date": "2003-02-17",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Satellite image of Israel in January 2003.jpg” by Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Satellite_image_of_Israel_in_January_2003.jpg",
+     "retrieved_at": "2026-12-23T21:44:07+00:00"
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "title": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+     "creator": "Daniel Torok",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025)_(3x4).jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "3ea92dd5f55095504c88c7edf0919c8c94029497d15269750a075a5f25f6ce7e",
+     "date": "2025-06-02",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg” by Daniel Torok — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025)_(3x4).jpg",
+     "retrieved_at": "2026-12-23T21:44:17+00:00"
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "46-101-0548 Lviv Latin Cathedral RB 18.jpg",
+     "creator": "Rbrechko",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg/3840px-46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "c036bad25fe42305699e7bac3eb965d27a29568e5a4e60b024f282563855f8c2",
+     "date": "2017-01-14 16:12:40",
+     "restrictions": null,
+     "credit_short": "Archive photo: Rbrechko / CC BY-SA 4.0",
+     "credit_full": "“46-101-0548 Lviv Latin Cathedral RB 18.jpg” by Rbrechko — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg",
+     "retrieved_at": "2026-12-23T21:45:53+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "46-101-0548 Lviv Latin Cathedral RB 18.jpg",
+     "creator": "Rbrechko",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg/3840px-46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "c036bad25fe42305699e7bac3eb965d27a29568e5a4e60b024f282563855f8c2",
+     "date": "2017-01-14 16:12:40",
+     "restrictions": null,
+     "credit_short": "Archive photo: Rbrechko / CC BY-SA 4.0",
+     "credit_full": "“46-101-0548 Lviv Latin Cathedral RB 18.jpg” by Rbrechko — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg",
+     "retrieved_at": "2026-12-23T21:46:10+00:00"
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "4758976353 tehran b.jpg",
+     "creator": "Babak Farrokhi from Tehran, IRAN",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "share_alike": false,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:4758976353_tehran_b.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/4758976353_tehran_b.jpg/3840px-4758976353_tehran_b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "b2c22b2fff97ebe31954389d45a905835b0154c1977937df07861579f7f06744",
+     "date": "Taken on 3 July 2010, 21:27",
+     "restrictions": null,
+     "credit_short": "Archive photo: Babak Farrokhi from… / CC BY 2.0",
+     "credit_full": "“4758976353 tehran b.jpg” by Babak Farrokhi from Tehran, IRAN — CC BY 2.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:4758976353_tehran_b.jpg",
+     "retrieved_at": "2026-12-23T21:48:15+00:00"
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "title": "Fatima Masumeh Shrine, Qom, Iran.jpg",
+     "creator": "Amir Pashaei",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Fatima_Masumeh_Shrine,_Qom,_Iran.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Fatima_Masumeh_Shrine%2C_Qom%2C_Iran.jpg/3840px-Fatima_Masumeh_Shrine%2C_Qom%2C_Iran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "240fe6b7a810b5164a6ce6473758ca126e39ff158cfdb9ea5b138afe962837dc",
+     "date": "2020-06-11",
+     "restrictions": null,
+     "credit_short": "Archive photo: Amir Pashaei / CC BY-SA 4.0",
+     "credit_full": "“Fatima Masumeh Shrine, Qom, Iran.jpg” by Amir Pashaei — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Fatima_Masumeh_Shrine,_Qom,_Iran.jpg",
+     "retrieved_at": "2026-12-23T21:48:28+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "Flag of the United Nations.svg",
+     "creator": "See File history below for details. Denelson83 , Zscout370 ve Madden",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Nations.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Flag_of_the_United_Nations.svg/3840px-Flag_of_the_United_Nations.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "4f16b8d492fd796df87b854a16bcff8c265313f3edab89f777f068384b9f8575",
+     "date": "2022-07-20 12:40:01",
+     "restrictions": "insignia",
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of the United Nations.svg” by See File history below for details. Denelson83 , Zscout370 ve Madden — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Nations.svg",
+     "retrieved_at": "2026-12-23T21:48:34+00:00"
+    }
+   ],
+   "rejected": [
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Iran - Location Map (2013) - IRN - UNOCHA.svg",
+     "title": "Iran - Location Map (2013) - IRN - UNOCHA.svg",
+     "license": "CC BY 3.0",
+     "reasons": [
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Iran - Location Map (2013) - IRN - UNOCHA.svg",
+     "title": "Iran - Location Map (2013) - IRN - UNOCHA.svg",
+     "license": "CC BY 3.0",
+     "reasons": [
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Shahbanu of Iran.jpg",
+     "title": "Shahbanu of Iran.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:1973"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Iranian Tiles 1.JPG",
+     "title": "Iranian Tiles 1.JPG",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "event_photo_too_old:2012"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:NOURUZ-1396.jpg",
+     "title": "NOURUZ-1396.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2017"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:کاروانسرای دیر گچین استان قم - ویکی دوستدار یادمان 2018 21.jpg",
+     "title": "کاروانسرای دیر گچین استان قم - ویکی دوستدار یادمان 2018 21.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2018"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:کاروانسرای دیرگچین بزرگترین کاروانسرای خشتی گچی ایران - نورپردازی با فانوس - عکاسی در شب 09.jpg",
+     "title": "کاروانسرای دیرگچین بزرگترین کاروانسرای خشتی گچی ایران - نورپردازی با فانوس - عکاسی در شب 09.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2018"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Maharloo Lake, Iran ESA23463799.jpeg",
+     "title": "Maharloo Lake, Iran ESA23463799.jpeg",
+     "license": "Attribution",
+     "reasons": [
+      "license:unrecognised or restrictive licence"
+     ]
+    }
+   ]
+  }
+ }
+}
