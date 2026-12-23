@@ -886,6 +886,67 @@
    "privacy": "public",
    "ts": "2026-12-23T00:23:31+00:00",
    "id": "1797985411-12"
+  },
+  {
+   "format": "short",
+   "title": "Russian strikes hit Ukrainian cities ahead of Christmas ceasefire #Shorts",
+   "cluster_ids": [
+    "02ad03b975"
+   ],
+   "signature": [
+    "14",
+    "19",
+    "across",
+    "ahead",
+    "attack",
+    "building",
+    "ceasefire",
+    "children",
+    "christma",
+    "cut",
+    "damage",
+    "deadly",
+    "ent:kharkiv",
+    "ent:kyiv",
+    "ent:russia",
+    "ent:ukraine",
+    "eve",
+    "greater",
+    "heat",
+    "hit",
+    "kill",
+    "kyiv",
+    "least",
+    "massive",
+    "power",
+    "putting",
+    "residential",
+    "risk",
+    "russian",
+    "school",
+    "strike",
+    "truce",
+    "ukraine",
+    "water"
+   ],
+   "entities": [
+    "kyiv",
+    "russia",
+    "ukraine",
+    "kharkiv"
+   ],
+   "claims": {
+    "confirmed": 4,
+    "reported": 2,
+    "unverified": 0
+   },
+   "manifest": "manifest_short_02ad03b975.json",
+   "status": "uploaded",
+   "video_id": "BQ-b6s2Ilgc",
+   "url": "https://youtu.be/BQ-b6s2Ilgc",
+   "privacy": "public",
+   "ts": "2026-12-23T15:27:38+00:00",
+   "id": "1798039658-13"
   }
  ]
 }
