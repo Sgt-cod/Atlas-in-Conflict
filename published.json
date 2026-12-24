@@ -1277,6 +1277,44 @@
    "privacy": "public",
    "ts": "2026-12-24T22:20:08+00:00",
    "id": "1798150808-17"
+  },
+  {
+   "format": "short",
+   "title": "US and China extend trade truce #Shorts",
+   "cluster_ids": [
+    "adbabab06b"
+   ],
+   "signature": [
+    "agree",
+    "china",
+    "ent:beijing",
+    "ent:china",
+    "ent:trump",
+    "ent:united_states",
+    "extend",
+    "month",
+    "six",
+    "trade",
+    "truce"
+   ],
+   "entities": [
+    "china",
+    "united_states",
+    "beijing",
+    "trump"
+   ],
+   "claims": {
+    "confirmed": 1,
+    "reported": 4,
+    "unverified": 0
+   },
+   "manifest": "manifest_short_adbabab06b.json",
+   "status": "uploaded",
+   "video_id": "313IucNRN-U",
+   "url": "https://youtu.be/313IucNRN-U",
+   "privacy": "public",
+   "ts": "2026-12-24T23:56:48+00:00",
+   "id": "1798156608-18"
   }
  ]
 }

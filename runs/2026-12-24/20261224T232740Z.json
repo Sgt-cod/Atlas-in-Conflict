@@ -1,0 +1,235 @@
+{
+ "summary": {
+  "run_id": "20261224T232740Z",
+  "fmt": "short",
+  "dry_run": false,
+  "started": "2026-12-24T23:27:41+00:00",
+  "produced": [
+   {
+    "format": "short",
+    "title": "US and China extend trade truce #Shorts",
+    "cluster_ids": [
+     "adbabab06b"
+    ],
+    "signature": [
+     "agree",
+     "china",
+     "ent:beijing",
+     "ent:china",
+     "ent:trump",
+     "ent:united_states",
+     "extend",
+     "month",
+     "six",
+     "trade",
+     "truce"
+    ],
+    "entities": [
+     "china",
+     "united_states",
+     "beijing",
+     "trump"
+    ],
+    "claims": {
+     "confirmed": 1,
+     "reported": 4,
+     "unverified": 0
+    },
+    "manifest": "manifest_short_adbabab06b.json",
+    "status": "uploaded",
+    "video_id": "313IucNRN-U",
+    "url": "https://youtu.be/313IucNRN-U",
+    "privacy": "public",
+    "duration": 39.5,
+    "file": "short_adbabab06b.mp4"
+   }
+  ],
+  "skipped": [],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 23,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 10,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 2,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 5,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 26,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 8,
+    "error": null
+   },
+   "sky_world": {
+    "items": 5,
+    "error": null
+   },
+   "un_news": {
+    "items": 5,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 20,
+    "error": null
+   },
+   "iaea": {
+    "items": 1,
+    "error": null
+   },
+   "eu_council": {
+    "items": 1,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 1,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 9,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ReadTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Read timed out. (read timeout=20)"
+   }
+  },
+  "radar_only": []
+ },
+ "manifests": {
+  "manifest_short_adbabab06b.json": {
+   "run_id": "20261224T232740Z",
+   "title": "US and China extend trade truce",
+   "used": [
+    {
+     "scene": 2,
+     "provider": "commons",
+     "title": "United States - Location Map (2013) - USA - UNOCHA.svg",
+     "creator": "UN Office for the Coordination of Humanitarian Affairs (OCHA)",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "share_alike": false,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:United_States_-_Location_Map_(2013)_-_USA_-_UNOCHA.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/United_States_-_Location_Map_%282013%29_-_USA_-_UNOCHA.svg/3840px-United_States_-_Location_Map_%282013%29_-_USA_-_UNOCHA.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "3834ca06a79988ed9329322f53b78825edc614c7e8169317a70d22f2a7e13f8b",
+     "date": "2013",
+     "restrictions": null,
+     "credit_short": "Archive photo: UN Office for the… / CC BY 3.0",
+     "credit_full": "“United States - Location Map (2013) - USA - UNOCHA.svg” by UN Office for the Coordination of Humanitarian Affairs (OCHA) — CC BY 3.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:United_States_-_Location_Map_(2013)_-_USA_-_UNOCHA.svg",
+     "retrieved_at": "2026-12-24T23:30:08+00:00"
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "title": "Seagate Wuxi China Factory Tour.jpg",
+     "creator": "Robert Scoble",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "share_alike": false,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Seagate_Wuxi_China_Factory_Tour.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Seagate_Wuxi_China_Factory_Tour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "6b56f907bc90772159286a681c1d0c335310187b50bc61d53a751a0e011b1af8",
+     "date": "2008-11-06 21:08:40",
+     "restrictions": null,
+     "credit_short": "Archive photo: Robert Scoble / CC BY 2.0",
+     "credit_full": "“Seagate Wuxi China Factory Tour.jpg” by Robert Scoble — CC BY 2.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Seagate_Wuxi_China_Factory_Tour.jpg",
+     "retrieved_at": "2026-12-24T23:30:15+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+     "creator": "Daniel Torok",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025)_(3x4).jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "3ea92dd5f55095504c88c7edf0919c8c94029497d15269750a075a5f25f6ce7e",
+     "date": "2025-06-02",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg” by Daniel Torok — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025)_(3x4).jpg",
+     "retrieved_at": "2026-12-24T23:30:23+00:00"
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "title": "Large Beijing Landsat.jpg",
+     "creator": "",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Large_Beijing_Landsat.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Large_Beijing_Landsat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "b6036f242bd62cf1a181cfe9088f99445a24b1ddd1e97190f1a2d8fa1c659a7a",
+     "date": "2006-02-15 02:03:30",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Large Beijing Landsat.jpg” by Unknown author — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Large_Beijing_Landsat.jpg",
+     "retrieved_at": "2026-12-24T23:30:30+00:00"
+    }
+   ],
+   "rejected": [
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:HYCROFT CHINA LTD. FACTORY ID 11505- 5.JPG",
+     "title": "HYCROFT CHINA LTD. FACTORY ID 11505- 5.JPG",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "not_a_photo:logo"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:China-1978 Lacquerware Art Factory Paul Burns.jpg",
+     "title": "China-1978 Lacquerware Art Factory Paul Burns.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "graphic:injured"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Ming Xuanzong.jpg",
+     "title": "Ming Xuanzong.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "no_entity_match"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Volksrepublik China Flagge-20101231-RM-132121.jpg",
+     "title": "Volksrepublik China Flagge-20101231-RM-132121.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "not_a_photo:flag of"
+     ]
+    }
+   ]
+  }
+ }
+}
