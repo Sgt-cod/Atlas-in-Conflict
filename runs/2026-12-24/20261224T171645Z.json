@@ -1,0 +1,236 @@
+{
+ "summary": {
+  "run_id": "20261224T171645Z",
+  "fmt": "short",
+  "dry_run": false,
+  "started": "2026-12-24T17:16:45+00:00",
+  "produced": [
+   {
+    "format": "short",
+    "title": "US-Brokered Christmas Ceasefire Begins Between Russia and Ukraine #Shorts",
+    "cluster_ids": [
+     "f382a71962"
+    ],
+    "signature": [
+     "48-hour",
+     "accuse",
+     "allie",
+     "begin",
+     "both",
+     "call",
+     "calm",
+     "ceasefire",
+     "chao",
+     "christma",
+     "dismisse",
+     "during",
+     "each",
+     "enjoy",
+     "ent:kyiv",
+     "ent:russia",
+     "ent:ukraine",
+     "ent:zelensky",
+     "european",
+     "extend",
+     "extension",
+     "face",
+     "happened",
+     "holding",
+     "holiday",
+     "kremlin",
+     "largely",
+     "last",
+     "leader",
+     "longer",
+     "major",
+     "most",
+     "other",
+     "part",
+     "putin",
+     "respond",
+     "russia",
+     "side",
+     "temporary",
+     "travel",
+     "truce",
+     "two-day",
+     "ukraine",
+     "ukraine-russia",
+     "ukrainian",
+     "violated",
+     "violating",
+     "violation",
+     "warn",
+     "wish",
+     "zelensky",
+     "zelenskyy"
+    ],
+    "entities": [
+     "ukraine",
+     "russia",
+     "zelensky",
+     "kyiv"
+    ],
+    "claims": {
+     "confirmed": 1,
+     "reported": 6,
+     "unverified": 0
+    },
+    "manifest": "manifest_short_f382a71962.json",
+    "status": "uploaded",
+    "video_id": "sTi6mwXazdM",
+    "url": "https://youtu.be/sTi6mwXazdM",
+    "privacy": "public",
+    "duration": 44.233333,
+    "file": "short_f382a71962.mp4"
+   }
+  ],
+  "skipped": [],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 23,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 10,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 6,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 5,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 32,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 8,
+    "error": null
+   },
+   "sky_world": {
+    "items": 4,
+    "error": null
+   },
+   "un_news": {
+    "items": 9,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 20,
+    "error": null
+   },
+   "iaea": {
+    "items": 1,
+    "error": null
+   },
+   "eu_council": {
+    "items": 4,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 1,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 20,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ReadTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Read timed out. (read timeout=20)"
+   }
+  },
+  "radar_only": [
+   "A US - brokered Christmas truce begins between Russia and Ukraine",
+   "Russia and Ukraine begin Christmas ceasefire after deadly wave of Russian strikes",
+   "Russian sabotage suspected to be behind deadly blasts at Serbian plant",
+   "Russian sabotage suspected to be behind deadly blasts at Serbian plant",
+   "Russia , Ukraine accuse each other of violating truce"
+  ]
+ },
+ "manifests": {
+  "manifest_short_f382a71962.json": {
+   "run_id": "20261224T171645Z",
+   "title": "US-Brokered Christmas Ceasefire Begins Between Russia and Ukraine",
+   "used": [
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "Maidan Nezalezhnosti view.jpg",
+     "creator": "Juan Antonio Segal",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Maidan_Nezalezhnosti_view.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Maidan_Nezalezhnosti_view.jpg/3840px-Maidan_Nezalezhnosti_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "ca4c8f6c8dbd426bedbce785651bc069b14fe9bfb1349c32d2cf137684a33207",
+     "date": "2018-11-09 15:21:19",
+     "restrictions": null,
+     "credit_short": "Archive photo: Juan Antonio Segal / CC BY-SA 4.0",
+     "credit_full": "“Maidan Nezalezhnosti view.jpg” by Juan Antonio Segal — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Maidan_Nezalezhnosti_view.jpg",
+     "retrieved_at": "2026-12-24T17:20:29+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "Rusanivka Canal and Hotel Slavutych. Kyiv, Ukraine.jpg",
+     "creator": "Ввласенко",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Rusanivka_Canal_and_Hotel_Slavutych._Kyiv,_Ukraine.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Rusanivka_Canal_and_Hotel_Slavutych._Kyiv%2C_Ukraine.jpg/3840px-Rusanivka_Canal_and_Hotel_Slavutych._Kyiv%2C_Ukraine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "4fdb11b381488667eef27609902654c728f535e51b3563f924f5fb851d6adabb",
+     "date": "2024-07-06 15:55:38",
+     "restrictions": null,
+     "credit_short": "Archive photo: Ввласенко / CC BY-SA 4.0",
+     "credit_full": "“Rusanivka Canal and Hotel Slavutych. Kyiv, Ukraine.jpg” by Ввласенко — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Rusanivka_Canal_and_Hotel_Slavutych._Kyiv,_Ukraine.jpg",
+     "retrieved_at": "2026-12-24T17:21:28+00:00"
+    }
+   ],
+   "rejected": [
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Russia 87.74494E 66.20034N.jpg",
+     "title": "Russia 87.74494E 66.20034N.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2016"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Kremlin Moscow.jpg",
+     "title": "Kremlin Moscow.jpg",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_too_old:2012"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Maidan Nezalezhnosti view.jpg",
+     "title": "Maidan Nezalezhnosti view.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2018"
+     ]
+    }
+   ]
+  }
+ }
+}
