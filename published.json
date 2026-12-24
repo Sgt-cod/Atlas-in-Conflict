@@ -1058,6 +1058,62 @@
    "privacy": "public",
    "ts": "2026-12-23T22:18:54+00:00",
    "id": "1798064334-14"
+  },
+  {
+   "format": "short",
+   "title": "US-Israel Meeting and Oil Price Movements #Shorts",
+   "cluster_ids": [
+    "ea90941a09"
+   ],
+   "signature": [
+    "action",
+    "against",
+    "did",
+    "discuss",
+    "donald",
+    "eisenkot",
+    "ent:iran",
+    "ent:israel",
+    "ent:trump",
+    "ent:united_states",
+    "fall",
+    "first",
+    "further",
+    "gadi",
+    "immediate",
+    "iran",
+    "israel",
+    "meeting",
+    "military",
+    "move",
+    "netanyahu",
+    "oil",
+    "plan",
+    "price",
+    "ready",
+    "show",
+    "strike",
+    "trump",
+    "what"
+   ],
+   "entities": [
+    "trump",
+    "israel",
+    "iran",
+    "united_states"
+   ],
+   "claims": {
+    "confirmed": 1,
+    "reported": 5,
+    "unverified": 0
+   },
+   "manifest": "manifest_short_ea90941a09.json",
+   "status": "uploaded",
+   "video_id": "o1L_GB62gMc",
+   "url": "https://youtu.be/o1L_GB62gMc",
+   "privacy": "public",
+   "ts": "2026-12-24T00:15:06+00:00",
+   "id": "1798071306-15"
   }
  ]
 }

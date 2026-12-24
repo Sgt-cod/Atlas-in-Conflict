@@ -1,0 +1,200 @@
+{
+ "summary": {
+  "run_id": "20261223T234356Z",
+  "fmt": "short",
+  "dry_run": false,
+  "started": "2026-12-23T23:43:56+00:00",
+  "produced": [
+   {
+    "format": "short",
+    "title": "US-Israel Meeting and Oil Price Movements #Shorts",
+    "cluster_ids": [
+     "ea90941a09"
+    ],
+    "signature": [
+     "action",
+     "against",
+     "did",
+     "discuss",
+     "donald",
+     "eisenkot",
+     "ent:iran",
+     "ent:israel",
+     "ent:trump",
+     "ent:united_states",
+     "fall",
+     "first",
+     "further",
+     "gadi",
+     "immediate",
+     "iran",
+     "israel",
+     "meeting",
+     "military",
+     "move",
+     "netanyahu",
+     "oil",
+     "plan",
+     "price",
+     "ready",
+     "show",
+     "strike",
+     "trump",
+     "what"
+    ],
+    "entities": [
+     "trump",
+     "israel",
+     "iran",
+     "united_states"
+    ],
+    "claims": {
+     "confirmed": 1,
+     "reported": 5,
+     "unverified": 0
+    },
+    "manifest": "manifest_short_ea90941a09.json",
+    "status": "uploaded",
+    "video_id": "o1L_GB62gMc",
+    "url": "https://youtu.be/o1L_GB62gMc",
+    "privacy": "public",
+    "duration": 43.766667,
+    "file": "short_ea90941a09.mp4"
+   }
+  ],
+  "skipped": [
+   {
+    "cluster": "f679f8ec44",
+    "headline": "What we know about Ukraine's new ballistic missile",
+    "reason": "script failed validation after retries: [\"scene 5: narration cites ['c2', 'c6'] (not confirmed) but has no attribution ('according to…', 'X said…')\"]"
+   }
+  ],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 25,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 8,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 5,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 4,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 38,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 4,
+    "error": null
+   },
+   "sky_world": {
+    "items": 1,
+    "error": null
+   },
+   "un_news": {
+    "items": 6,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 20,
+    "error": null
+   },
+   "iaea": {
+    "items": 2,
+    "error": null
+   },
+   "eu_council": {
+    "items": 4,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 1,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 17,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ReadTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Read timed out. (read timeout=20)"
+   }
+  },
+  "radar_only": []
+ },
+ "manifests": {
+  "manifest_short_ea90941a09.json": {
+   "run_id": "20261223T234356Z",
+   "title": "US-Israel Meeting and Oil Price Movements",
+   "used": [
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "Satellite image of Israel in January 2003.jpg",
+     "creator": "Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Satellite_image_of_Israel_in_January_2003.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Satellite_image_of_Israel_in_January_2003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "92a9b13fc946723a4366579bec64bf66ac4a9869f09ea7425a4da0ead67a505e",
+     "date": "2003-02-17",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Satellite image of Israel in January 2003.jpg” by Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Satellite_image_of_Israel_in_January_2003.jpg",
+     "retrieved_at": "2026-12-23T23:48:50+00:00"
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "title": "Iran - Location Map (2013) - IRN - UNOCHA.svg",
+     "creator": "UN Office for the Coordination of Humanitarian Affairs (OCHA)",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "share_alike": false,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Iran_-_Location_Map_(2013)_-_IRN_-_UNOCHA.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Iran_-_Location_Map_%282013%29_-_IRN_-_UNOCHA.svg/3840px-Iran_-_Location_Map_%282013%29_-_IRN_-_UNOCHA.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "33d8d811a99f35027765e2a01cdd695bfe830145260c7be7128c8586c9d382e6",
+     "date": "2013",
+     "restrictions": null,
+     "credit_short": "Archive photo: UN Office for the… / CC BY 3.0",
+     "credit_full": "“Iran - Location Map (2013) - IRN - UNOCHA.svg” by UN Office for the Coordination of Humanitarian Affairs (OCHA) — CC BY 3.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Iran_-_Location_Map_(2013)_-_IRN_-_UNOCHA.svg",
+     "retrieved_at": "2026-12-23T23:48:55+00:00"
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "title": "Flag of the United Kingdom (1-2).svg",
+     "creator": "Original: Acts of Union 1800 Vector: Zscout370",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(1-2).svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Flag_of_the_United_Kingdom_%281-2%29.svg/3840px-Flag_of_the_United_Kingdom_%281-2%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "78dfe0ecd7fdb52da032bc05c6d820aeee8be79726e55da91fe4315b155b8e43",
+     "date": "1801-01-01",
+     "restrictions": "insignia",
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of the United Kingdom (1-2).svg” by Original: Acts of Union 1800 Vector: Zscout370 — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(1-2).svg",
+     "retrieved_at": "2026-12-23T23:49:05+00:00"
+    }
+   ],
+   "rejected": []
+  }
+ }
+}
