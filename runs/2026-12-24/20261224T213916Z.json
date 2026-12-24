@@ -1,0 +1,648 @@
+{
+ "summary": {
+  "run_id": "20261224T213916Z",
+  "fmt": "long",
+  "dry_run": false,
+  "started": "2026-12-24T21:39:16+00:00",
+  "produced": [
+   {
+    "format": "long",
+    "title": "Daily world briefing: Frontline letters from Mala Shesternia | Sudan Concludes Polio Campaign",
+    "cluster_ids": [
+     "7dce4981b4",
+     "2eefb792af",
+     "67200f969e",
+     "466d9d86e4"
+    ],
+    "signature": [
+     "12",
+     "2026",
+     "235",
+     "236",
+     "action",
+     "asia",
+     "christma",
+     "communitie",
+     "conflict-ravaged",
+     "drive",
+     "emergency",
+     "ent:india",
+     "ent:sudan",
+     "ent:ukraine",
+     "ent:united_nations",
+     "ent:yemen",
+     "extreme",
+     "financing",
+     "frontline",
+     "health",
+     "heat",
+     "inclusive",
+     "india",
+     "indo-afro",
+     "innovation",
+     "issue",
+     "launche",
+     "learning",
+     "lesson",
+     "livelihood",
+     "local",
+     "making",
+     "medical",
+     "miracle",
+     "national",
+     "net",
+     "november",
+     "october",
+     "polio",
+     "possible",
+     "resilience",
+     "scaled",
+     "southasiadisaster",
+     "state",
+     "sudan",
+     "support",
+     "team",
+     "ukraine",
+     "vaccine",
+     "war-torn",
+     "who",
+     "yemen"
+    ],
+    "entities": [
+     "ukraine",
+     "sudan",
+     "united_nations",
+     "india",
+     "yemen",
+     "united_nations"
+    ],
+    "claims": {
+     "confirmed": 10,
+     "reported": 0,
+     "unverified": 0
+    },
+    "manifest": "manifest_long_7dce4981b4.json",
+    "status": "uploaded",
+    "video_id": "SJ-zBjh_aGo",
+    "url": "https://youtu.be/SJ-zBjh_aGo",
+    "privacy": "public",
+    "duration": 347.166667,
+    "file": "long_20261224T213916Z.mp4"
+   }
+  ],
+  "skipped": [
+   {
+    "cluster": "adbabab06b",
+    "headline": "U.S. and China agree to extend their trade truce for 6 months",
+    "reason": "script failed validation after retries: [\"scene 6: narration cites ['c4', 'c5'] (not confirmed) but has no attribution ('according to…', 'X said…')\"]"
+   }
+  ],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 23,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 9,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 3,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 5,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 28,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 8,
+    "error": null
+   },
+   "sky_world": {
+    "items": 4,
+    "error": null
+   },
+   "un_news": {
+    "items": 5,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 20,
+    "error": null
+   },
+   "iaea": {
+    "items": 1,
+    "error": null
+   },
+   "eu_council": {
+    "items": 1,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 1,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 16,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ReadTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Read timed out. (read timeout=20)"
+   }
+  },
+  "radar_only": [
+   "A US - brokered Christmas truce begins between Russia and Ukraine",
+   "Russia and Ukraine begin Christmas ceasefire after deadly wave of Russian strikes",
+   "Russian sabotage suspected to be behind deadly blasts at Serbian plant",
+   "Russian sabotage suspected to be behind deadly blasts at Serbian plant",
+   "Russia , Ukraine accuse each other of violating truce"
+  ]
+ },
+ "manifests": {
+  "manifest_long_7dce4981b4.json": {
+   "run_id": "20261224T213916Z",
+   "title": "Frontline letters from Mala Shesternia",
+   "used": [
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "46-101-0548 Lviv Latin Cathedral RB 18.jpg",
+     "creator": "Rbrechko",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg/3840px-46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "c036bad25fe42305699e7bac3eb965d27a29568e5a4e60b024f282563855f8c2",
+     "date": "2017-01-14 16:12:40",
+     "restrictions": null,
+     "credit_short": "Archive photo: Rbrechko / CC BY-SA 4.0",
+     "credit_full": "“46-101-0548 Lviv Latin Cathedral RB 18.jpg” by Rbrechko — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg",
+     "retrieved_at": "2026-12-24T21:43:06+00:00"
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "title": "Flag of Ukraine.svg",
+     "creator": "Government of Ukraine",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Ukraine.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Ukraine.svg/3840px-Flag_of_Ukraine.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "848c9220a088f5c5935fa01d86c02cd3289b1aec55c65bd62e5f62f8894cba71",
+     "date": "2006-09-01",
+     "restrictions": "insignia",
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of Ukraine.svg” by Government of Ukraine — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_Ukraine.svg",
+     "retrieved_at": "2026-12-24T21:43:25+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "46-101-0548 Lviv Latin Cathedral RB 18.jpg",
+     "creator": "Rbrechko",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg/3840px-46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "c036bad25fe42305699e7bac3eb965d27a29568e5a4e60b024f282563855f8c2",
+     "date": "2017-01-14 16:12:40",
+     "restrictions": null,
+     "credit_short": "Archive photo: Rbrechko / CC BY-SA 4.0",
+     "credit_full": "“46-101-0548 Lviv Latin Cathedral RB 18.jpg” by Rbrechko — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg",
+     "retrieved_at": "2026-12-24T21:43:35+00:00"
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "title": "Flag of Sudan.svg",
+     "creator": "See File history below for details.",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Sudan.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Flag_of_Sudan.svg/3840px-Flag_of_Sudan.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "6dd33a9c2b487091394768011ae29b85943491738d7bb54ab693bbe1e913590c",
+     "date": "1970-present",
+     "restrictions": "insignia",
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of Sudan.svg” by See File history below for details. — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_Sudan.svg",
+     "retrieved_at": "2026-12-24T21:44:07+00:00"
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "title": "India-locator-map-blank.svg",
+     "creator": "",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:India-locator-map-blank.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/India-locator-map-blank.svg/3840px-India-locator-map-blank.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "daecfc71941fffbe985d5537066e016ee1694670ec16c3d86c3f259c7f4649fb",
+     "date": "2020-10-14 14:01:35",
+     "restrictions": null,
+     "credit_short": "Archive photo: Unknown author / CC BY-SA 3.0",
+     "credit_full": "“India-locator-map-blank.svg” by Unknown author — CC BY-SA 3.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:India-locator-map-blank.svg",
+     "retrieved_at": "2026-12-24T21:45:58+00:00"
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "Sanaa HDR (16482367935).jpg",
+     "creator": "المصور أنس الحاج",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Sanaa_HDR_(16482367935).jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Sanaa_HDR_%2816482367935%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "c1e1482d31e3b96d209d7b9c0a7373eb6ef31deee4d48e2e05379b825297ec98",
+     "date": "2015-02-07 17:45",
+     "restrictions": null,
+     "credit_short": "Archive photo: المصور أنس الحاج / CC BY-SA 2.0",
+     "credit_full": "“Sanaa HDR (16482367935).jpg” by المصور أنس الحاج — CC BY-SA 2.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Sanaa_HDR_(16482367935).jpg",
+     "retrieved_at": "2026-12-24T21:47:03+00:00"
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "title": "Flag of Yemen.svg",
+     "creator": "Nightstallion et al., see File history below for details.",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Yemen.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Flag_of_Yemen.svg/3840px-Flag_of_Yemen.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "239f63e260791439bb2ae802c3c8a37a909cefb504d68921f4531407a324ef19",
+     "date": "1990-present",
+     "restrictions": "insignia",
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of Yemen.svg” by Nightstallion et al., see File history below for details. — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_Yemen.svg",
+     "retrieved_at": "2026-12-24T21:47:37+00:00"
+    }
+   ],
+   "rejected": [
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Secretary Kerry Addresses Delegates Before Signing the COP21 Climate Change Agreement on Earth Day in New York (26514585581).jpg",
+     "title": "Secretary Kerry Addresses Delegates Before Signing the COP21 Climate Change Agreement on Earth Day in New York (26514585",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2016"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:f883606e-bdcc-4317-88c1-a3915910238f",
+     "title": "Alaska National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:85a96a5c-04ee-41e5-a845-9d7e61d136c3",
+     "title": "Louisiana National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:cc78761e-87cf-435a-8533-f79ee87c7f5c",
+     "title": "South Carolina National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:cc3ddb40-4279-45ca-ab3b-3624c98b37ad",
+     "title": "California National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:d69fafc7-15c3-43db-8026-e0be0f1e0a12",
+     "title": "Hops Harvest at Goschie Farms",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:c3f5390e-9f41-480c-beb7-a87388700a0b",
+     "title": "Hops Harvest at Goschie Farms",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:5ccec228-7ec0-414c-afba-fb7129ebde81",
+     "title": "SC 196064 - Huge tree felled near Nancy, France, to supply firewood to troops of tank unit being towed in on wrecking cr",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:ef69a165-d7c7-431c-ae19-feba43a3cd5b",
+     "title": "Military Funeral Honors with Funeral Escort are Conducted for U.S. Army Cpl. Charles Lee in Section 33",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:048f56bc-8de9-4557-bd18-dacd9599838e",
+     "title": "Welcome to Michigan State University, East Lansing, Michigan",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:8a4e78a3-aaa6-4158-a69e-1425c97539a4",
+     "title": "Student Housing, Michigan State University, East Lansing, Michigan",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:b4e03f0b-b4bc-4ca2-b127-3441486a2053",
+     "title": "Student Housing, Michigan State University, East Lansing, Michigan",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:df866916-0887-4bc7-8f5c-485bce555b26",
+     "title": "Michigan State University, East Lansing, Michigan",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:ead9c0e0-7783-4b8d-afca-7f67ef8df7f6",
+     "title": "Heather Cox Richardson",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "too_small:240x126",
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:6793d02a-0897-4ec9-a596-c39a24998fd8",
+     "title": "SCARNG Chinook supports Louisiana’s post Hurricane Ida recovery operations",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:e425254c-e2be-4f25-b77e-7ad5682559ce",
+     "title": "South Carolina National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:021c95df-6c5b-41e3-aa4c-3836263c3fb1",
+     "title": "Louisiana National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:33ec7360-0087-477a-ab6e-e6a6db6f8876",
+     "title": "Florida National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:ac918eaf-d608-4bd3-9ee8-972c36fa371c",
+     "title": "New York National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:c86defe2-c7f1-4ac0-98b5-c2d6dbaf5cc4",
+     "title": "Florida National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:53c553bb-790c-469e-b663-b37d64576c1c",
+     "title": "Florida National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:b964ea13-4509-4801-87a6-1e726fa0b84e",
+     "title": "Florida National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:6b14e48c-6fb7-4359-9d16-950f2e5c3fae",
+     "title": "Tennessee National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:6ca4af2f-fad6-4cc9-8b21-370597aa238f",
+     "title": "220901-N-NC885-3004",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:6d76981b-b549-492d-a17d-8f36cdf903d5",
+     "title": "Alabama National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:b9748fdc-24b8-4ffd-a697-120d3653ae74",
+     "title": "220830-N-N1109-017",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:10226f26-fb7d-45ab-9e37-71619967cbbd",
+     "title": "Nebrask National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:ed1ba865-af98-40ca-b48a-e3cd45709f30",
+     "title": "Florida National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:973a3bd0-48f4-4fc4-93e8-0bd244f734b5",
+     "title": "Puerto Rico National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:9d625b47-fba6-401a-ae9f-78779117df2c",
+     "title": "Pacific Partnership 2022 kicks off in Solomon Islands 220829-N-N1109-002",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:6279c8b1-9e17-402c-922d-35e0c65b626f",
+     "title": "Mississippi National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    }
+   ]
+  }
+ }
+}
