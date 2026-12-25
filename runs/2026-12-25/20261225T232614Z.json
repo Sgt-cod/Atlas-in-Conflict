@@ -1,0 +1,168 @@
+{
+ "summary": {
+  "run_id": "20261225T232614Z",
+  "fmt": "short",
+  "dry_run": false,
+  "started": "2026-12-25T23:26:15+00:00",
+  "produced": [
+   {
+    "format": "short",
+    "title": "Christmas Ceasefire Concludes in Ukraine #Shorts",
+    "cluster_ids": [
+     "15778f1aef"
+    ],
+    "signature": [
+     "accusation",
+     "both",
+     "breache",
+     "ceasefire",
+     "despite",
+     "ends",
+     "ent:kyiv",
+     "ent:moscow",
+     "ent:russia",
+     "ent:ukraine",
+     "frontline",
+     "holding",
+     "largely",
+     "major",
+     "russia",
+     "side",
+     "strike",
+     "thousand",
+     "ukraine",
+     "ukraine-russia",
+     "violation"
+    ],
+    "entities": [
+     "ukraine",
+     "russia",
+     "kyiv",
+     "moscow"
+    ],
+    "claims": {
+     "confirmed": 1,
+     "reported": 4,
+     "unverified": 0
+    },
+    "manifest": "manifest_short_15778f1aef.json",
+    "status": "uploaded",
+    "video_id": "DrUUa3CjbnU",
+    "url": "https://youtu.be/DrUUa3CjbnU",
+    "privacy": "public",
+    "duration": 40.533008,
+    "file": "short_15778f1aef.mp4"
+   }
+  ],
+  "skipped": [],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 17,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 4,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 0,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 0,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 23,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 4,
+    "error": null
+   },
+   "sky_world": {
+    "items": 1,
+    "error": null
+   },
+   "un_news": {
+    "items": 2,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 11,
+    "error": null
+   },
+   "iaea": {
+    "items": 0,
+    "error": null
+   },
+   "eu_council": {
+    "items": 0,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 0,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 1,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ReadTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Read timed out. (read timeout=20)"
+   }
+  },
+  "radar_only": []
+ },
+ "manifests": {
+  "manifest_short_15778f1aef.json": {
+   "run_id": "20261225T232614Z",
+   "title": "Christmas Ceasefire Concludes in Ukraine",
+   "used": [
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "46-101-0548 Lviv Latin Cathedral RB 18.jpg",
+     "creator": "Rbrechko",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg/3840px-46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "c036bad25fe42305699e7bac3eb965d27a29568e5a4e60b024f282563855f8c2",
+     "date": "2017-01-14 16:12:40",
+     "restrictions": null,
+     "credit_short": "Archive photo: Rbrechko / CC BY-SA 4.0",
+     "credit_full": "“46-101-0548 Lviv Latin Cathedral RB 18.jpg” by Rbrechko — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg",
+     "retrieved_at": "2026-12-25T23:30:08+00:00"
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "title": "Novodevichy Convent Night.jpg",
+     "creator": "This photo was taken by Anton Zelenov . Please credit this with : Photo : Anton Zelenov in the immediate vicinity of the image. If you use one of my photos, please email me (account needed) or leave me a short message on my discussion page . It would be greatly appreciated. Do not copy this image illegally by ignoring the terms of the license below, as it is not in the public domain. If you would like special permission to use, license, or purchase the image please contact me to negotiate terms.",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Novodevichy_Convent_Night.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Novodevichy_Convent_Night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "8ba0ba046ef960bc80001d791b367402ae60938952b961a46108acc6329184ec",
+     "date": "Taken on 4 July 2007, 23:35:24",
+     "restrictions": null,
+     "credit_short": "Archive photo: This photo was taken by… / CC BY-SA 3.0",
+     "credit_full": "“Novodevichy Convent Night.jpg” by This photo was taken by Anton Zelenov . Please credit this with : Photo : Anton Zelenov in the immediate vicinity of the image. If you use one of my photos, please email me (account needed) or leave me a short message on my discussion page . It would be greatly appreciated. Do not copy this image illegally by ignoring the terms of the license below, as it is not in the public domain. If you would like special permission to use, license, or purchase the image please contact me to negotiate terms. — CC BY-SA 3.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Novodevichy_Convent_Night.jpg",
+     "retrieved_at": "2026-12-25T23:30:12+00:00"
+    }
+   ],
+   "rejected": []
+  }
+ }
+}
