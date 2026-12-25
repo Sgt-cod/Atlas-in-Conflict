@@ -1,0 +1,193 @@
+{
+ "summary": {
+  "run_id": "20261225T144558Z",
+  "fmt": "short",
+  "dry_run": false,
+  "started": "2026-12-25T14:45:59+00:00",
+  "produced": [
+   {
+    "format": "short",
+    "title": "Children in Ukraine's Kherson Region Share Christmas Wishes #Shorts",
+    "cluster_ids": [
+     "7dce4981b4"
+    ],
+    "signature": [
+     "christma",
+     "communitie",
+     "ent:ukraine",
+     "frontline",
+     "making",
+     "miracle",
+     "possible",
+     "ukraine"
+    ],
+    "entities": [
+     "ukraine"
+    ],
+    "claims": {
+     "confirmed": 4,
+     "reported": 0,
+     "unverified": 0
+    },
+    "manifest": "manifest_short_7dce4981b4.json",
+    "status": "uploaded",
+    "video_id": "leU8PPbKLzk",
+    "url": "https://youtu.be/leU8PPbKLzk",
+    "privacy": "public",
+    "duration": 29.433008,
+    "file": "short_7dce4981b4.mp4"
+   }
+  ],
+  "skipped": [
+   {
+    "cluster": "3d851ddf14",
+    "headline": "DR Congo: République démocratique du Congo - Ituri : Aperçu des mouvements de populations au 31 octobre 2026",
+    "reason": "script failed validation after retries: ['scene 3: chart value 8.7 (South Sudan…) is not in the evidence of claim c8', \"scene 4: narration contains numbers not present in the evidence: ['619,000', '166,000', '600,000', '80,000']\", \"scene 5: narration cites ['c9'] (not confirmed) but has no attribution ('according to…', 'X said…')\"]"
+   }
+  ],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 20,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 9,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 0,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 1,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 24,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 10,
+    "error": null
+   },
+   "sky_world": {
+    "items": 4,
+    "error": null
+   },
+   "un_news": {
+    "items": 6,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 20,
+    "error": null
+   },
+   "iaea": {
+    "items": 0,
+    "error": null
+   },
+   "eu_council": {
+    "items": 0,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 1,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 8,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ReadTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Read timed out. (read timeout=20)"
+   }
+  },
+  "radar_only": [
+   "Macron calls on Iranian president to stop  hostile action against France – Ghanamma . com",
+   "Iranian , French presidents discuss regional crisis by phone",
+   "China says U . S . should  cease threats of force  against Cuba",
+   "US and Israel shift to covert tactics against Iran as Senate summons Hegseth",
+   "US and Israel shift to covert tactics against Iran as Senate summons Hegseth"
+  ]
+ },
+ "manifests": {
+  "manifest_short_7dce4981b4.json": {
+   "run_id": "20261225T144558Z",
+   "title": "Children in Ukraine's Kherson Region Share Christmas Wishes",
+   "used": [
+    {
+     "scene": 2,
+     "provider": "commons",
+     "title": "Flag of Ukraine.svg",
+     "creator": "Government of Ukraine",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Ukraine.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Ukraine.svg/3840px-Flag_of_Ukraine.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "848c9220a088f5c5935fa01d86c02cd3289b1aec55c65bd62e5f62f8894cba71",
+     "date": "2006-09-01",
+     "restrictions": "insignia",
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of Ukraine.svg” by Government of Ukraine — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_Ukraine.svg",
+     "retrieved_at": "2026-12-25T14:55:14+00:00"
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "title": "Rusanivka Canal and Hotel Slavutych. Kyiv, Ukraine.jpg",
+     "creator": "Ввласенко",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Rusanivka_Canal_and_Hotel_Slavutych._Kyiv,_Ukraine.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Rusanivka_Canal_and_Hotel_Slavutych._Kyiv%2C_Ukraine.jpg/3840px-Rusanivka_Canal_and_Hotel_Slavutych._Kyiv%2C_Ukraine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "4fdb11b381488667eef27609902654c728f535e51b3563f924f5fb851d6adabb",
+     "date": "2024-07-06 15:55:38",
+     "restrictions": null,
+     "credit_short": "Archive photo: Ввласенко / CC BY-SA 4.0",
+     "credit_full": "“Rusanivka Canal and Hotel Slavutych. Kyiv, Ukraine.jpg” by Ввласенко — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Rusanivka_Canal_and_Hotel_Slavutych._Kyiv,_Ukraine.jpg",
+     "retrieved_at": "2026-12-25T14:55:22+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "Secretary Kerry Addresses Delegates Before Signing the COP21 Climate Change Agreement on Earth Day in New York (26514585581).jpg",
+     "creator": "U.S. Department of State from United States",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_(26514585581).jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_%2826514585581%29.jpg/3840px-Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_%2826514585581%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "deec791868128f8310e3118c4729bd57148bb19321799faa058eed025cdec581",
+     "date": "2016-04-22 09:10",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Secretary Kerry Addresses Delegates Before Signing the COP21 Climate Change Agreement on Earth Day in New York (26514585581).jpg” by U.S. Department of State from United States — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_(26514585581).jpg",
+     "retrieved_at": "2026-12-25T14:55:33+00:00"
+    }
+   ],
+   "rejected": [
+    {
+     "scene": 3,
+     "provider": "commons",
+     "key": "commons:File:Maidan Nezalezhnosti view.jpg",
+     "title": "Maidan Nezalezhnosti view.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2018"
+     ]
+    }
+   ]
+  }
+ }
+}

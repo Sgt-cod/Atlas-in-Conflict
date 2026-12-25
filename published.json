@@ -1315,6 +1315,38 @@
    "privacy": "public",
    "ts": "2026-12-24T23:56:48+00:00",
    "id": "1798156608-18"
+  },
+  {
+   "format": "short",
+   "title": "Children in Ukraine's Kherson Region Share Christmas Wishes #Shorts",
+   "cluster_ids": [
+    "7dce4981b4"
+   ],
+   "signature": [
+    "christma",
+    "communitie",
+    "ent:ukraine",
+    "frontline",
+    "making",
+    "miracle",
+    "possible",
+    "ukraine"
+   ],
+   "entities": [
+    "ukraine"
+   ],
+   "claims": {
+    "confirmed": 4,
+    "reported": 0,
+    "unverified": 0
+   },
+   "manifest": "manifest_short_7dce4981b4.json",
+   "status": "uploaded",
+   "video_id": "leU8PPbKLzk",
+   "url": "https://youtu.be/leU8PPbKLzk",
+   "privacy": "public",
+   "ts": "2026-12-25T15:25:07+00:00",
+   "id": "1798212307-19"
   }
  ]
 }
