@@ -1347,6 +1347,77 @@
    "privacy": "public",
    "ts": "2026-12-25T15:25:07+00:00",
    "id": "1798212307-19"
+  },
+  {
+   "format": "long",
+   "title": "Daily world briefing: Pope Leo Addresses Global Conflicts… | Ukraine Christmas Truce Ends",
+   "cluster_ids": [
+    "edc3a18e56",
+    "e699233fb1",
+    "21a29e7f29"
+   ],
+   "signature": [
+    "ai",
+    "all",
+    "attack",
+    "between",
+    "blessing",
+    "ceasefire",
+    "children",
+    "christma",
+    "darkness",
+    "ends",
+    "ent:gaza",
+    "ent:palestine",
+    "ent:russia",
+    "ent:sudan",
+    "ent:ukraine",
+    "ent:united_states",
+    "fear",
+    "gaza",
+    "justice",
+    "lament",
+    "leo",
+    "major",
+    "message",
+    "peace",
+    "pope",
+    "pray",
+    "renewed",
+    "risk",
+    "russia",
+    "strike",
+    "sudan",
+    "truce",
+    "ukraine",
+    "ukrainian",
+    "warn",
+    "wars",
+    "wishe"
+   ],
+   "entities": [
+    "ukraine",
+    "sudan",
+    "gaza",
+    "russia",
+    "ukraine",
+    "united_states",
+    "russia",
+    "gaza",
+    "palestine"
+   ],
+   "claims": {
+    "confirmed": 5,
+    "reported": 6,
+    "unverified": 0
+   },
+   "manifest": "manifest_long_edc3a18e56.json",
+   "status": "uploaded",
+   "video_id": "ktNN9dHas2k",
+   "url": "https://youtu.be/ktNN9dHas2k",
+   "privacy": "public",
+   "ts": "2026-12-25T22:22:19+00:00",
+   "id": "1798237339-20"
   }
  ]
 }

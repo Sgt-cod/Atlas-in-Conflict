@@ -1,0 +1,536 @@
+{
+ "summary": {
+  "run_id": "20261225T214017Z",
+  "fmt": "long",
+  "dry_run": false,
+  "started": "2026-12-25T21:40:18+00:00",
+  "produced": [
+   {
+    "format": "long",
+    "title": "Daily world briefing: Pope Leo Addresses Global Conflicts… | Ukraine Christmas Truce Ends",
+    "cluster_ids": [
+     "edc3a18e56",
+     "e699233fb1",
+     "21a29e7f29"
+    ],
+    "signature": [
+     "ai",
+     "all",
+     "attack",
+     "between",
+     "blessing",
+     "ceasefire",
+     "children",
+     "christma",
+     "darkness",
+     "ends",
+     "ent:gaza",
+     "ent:palestine",
+     "ent:russia",
+     "ent:sudan",
+     "ent:ukraine",
+     "ent:united_states",
+     "fear",
+     "gaza",
+     "justice",
+     "lament",
+     "leo",
+     "major",
+     "message",
+     "peace",
+     "pope",
+     "pray",
+     "renewed",
+     "risk",
+     "russia",
+     "strike",
+     "sudan",
+     "truce",
+     "ukraine",
+     "ukrainian",
+     "warn",
+     "wars",
+     "wishe"
+    ],
+    "entities": [
+     "ukraine",
+     "sudan",
+     "gaza",
+     "russia",
+     "ukraine",
+     "united_states",
+     "russia",
+     "gaza",
+     "palestine"
+    ],
+    "claims": {
+     "confirmed": 5,
+     "reported": 6,
+     "unverified": 0
+    },
+    "manifest": "manifest_long_edc3a18e56.json",
+    "status": "uploaded",
+    "video_id": "ktNN9dHas2k",
+    "url": "https://youtu.be/ktNN9dHas2k",
+    "privacy": "public",
+    "duration": 239.916667,
+    "file": "long_20261225T214017Z.mp4"
+   }
+  ],
+  "skipped": [
+   {
+    "cluster": "15778f1aef",
+    "headline": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
+    "reason": "script failed validation after retries: ['total narration must be 150-300 words, got 133 — add about 27 words: give each claim 2-3 spoken sentences (what happened, who says so, why it matters) using ONLY the claims, no new facts', \"scene 5: narration cites ['c1', 'c2'] (not confirmed) but has no attribution ('according to…', 'X said…')\"]"
+   },
+   {
+    "cluster": "0db588eaa3",
+    "headline": "Sudan Humanitarian Fund (SHF): 2026 Eighth Reserve Allocation Strategy",
+    "reason": "script failed validation after retries: [\"scene 6: narration cites ['c1'] (not confirmed) but has no attribution ('according to…', 'X said…')\"]"
+   }
+  ],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 19,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 6,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 0,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 0,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 23,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 4,
+    "error": null
+   },
+   "sky_world": {
+    "items": 1,
+    "error": null
+   },
+   "un_news": {
+    "items": 2,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 16,
+    "error": null
+   },
+   "iaea": {
+    "items": 0,
+    "error": null
+   },
+   "eu_council": {
+    "items": 0,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 0,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 2,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ReadTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Read timed out. (read timeout=20)"
+   }
+  },
+  "radar_only": []
+ },
+ "manifests": {
+  "manifest_long_edc3a18e56.json": {
+   "run_id": "20261225T214017Z",
+   "title": "Pope Leo Addresses Global Conflicts and AI Risks",
+   "used": [
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "title": "NASA Demonstrates New Star-Watching Technology with Thousands of Tiny Shutters",
+     "creator": "James Webb Space Telescope",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0/",
+     "share_alike": false,
+     "attribution_required": true,
+     "page_url": "https://www.flickr.com/photos/50785054@N03/49168853661",
+     "file_url": "https://live.staticflickr.com/65535/49168853661_6a4aafaf46_b.jpg",
+     "sha256": "5fe7b29ef7272dbcb0e101a61342bf1251f0e178dd2989dc08189c5fd62e9a64",
+     "date": null,
+     "restrictions": null,
+     "credit_short": "Archive photo: James Webb Space Telescope / CC BY 2.0",
+     "credit_full": "“NASA Demonstrates New Star-Watching Technology with Thousands of Tiny Shutters” by James Webb Space Telescope — CC BY 2.0 — via Openverse: https://www.flickr.com/photos/50785054@N03/49168853661",
+     "retrieved_at": "2026-12-25T21:50:21+00:00"
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "title": "LocationUkraine.svg",
+     "creator": "By Rei-artur pt en Rei-artur blog",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:LocationUkraine.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/LocationUkraine.svg/3840px-LocationUkraine.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "d15aef65a31472983e818aeb63040a3597661714221ee50f51906b522c9cd167",
+     "date": "2006-12-10 02:23",
+     "restrictions": null,
+     "credit_short": "Archive photo: By Rei-artur pt en… / CC BY-SA 3.0",
+     "credit_full": "“LocationUkraine.svg” by By Rei-artur pt en Rei-artur blog — CC BY-SA 3.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:LocationUkraine.svg",
+     "retrieved_at": "2026-12-25T21:50:26+00:00"
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "46-101-0548 Lviv Latin Cathedral RB 18.jpg",
+     "creator": "Rbrechko",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg/3840px-46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "c036bad25fe42305699e7bac3eb965d27a29568e5a4e60b024f282563855f8c2",
+     "date": "2017-01-14 16:12:40",
+     "restrictions": null,
+     "credit_short": "Archive photo: Rbrechko / CC BY-SA 4.0",
+     "credit_full": "“46-101-0548 Lviv Latin Cathedral RB 18.jpg” by Rbrechko — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg",
+     "retrieved_at": "2026-12-25T21:50:50+00:00"
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "title": "City Lights of the United States 2012.jpg",
+     "creator": "NASA Earth Observatory",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:City_Lights_of_the_United_States_2012.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/City_Lights_of_the_United_States_2012.jpg/3840px-City_Lights_of_the_United_States_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "cac1ee1e3d6f822acaa95110095c6c4da8d7b46d5c710de4bd004b4e5907df5b",
+     "date": "2012-12-05",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“City Lights of the United States 2012.jpg” by NASA Earth Observatory — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:City_Lights_of_the_United_States_2012.jpg",
+     "retrieved_at": "2026-12-25T21:51:04+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "Rusanivka Canal and Hotel Slavutych. Kyiv, Ukraine.jpg",
+     "creator": "Ввласенко",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Rusanivka_Canal_and_Hotel_Slavutych._Kyiv,_Ukraine.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Rusanivka_Canal_and_Hotel_Slavutych._Kyiv%2C_Ukraine.jpg/3840px-Rusanivka_Canal_and_Hotel_Slavutych._Kyiv%2C_Ukraine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "4fdb11b381488667eef27609902654c728f535e51b3563f924f5fb851d6adabb",
+     "date": "2024-07-06 15:55:38",
+     "restrictions": null,
+     "credit_short": "Archive photo: Ввласенко / CC BY-SA 4.0",
+     "credit_full": "“Rusanivka Canal and Hotel Slavutych. Kyiv, Ukraine.jpg” by Ввласенко — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Rusanivka_Canal_and_Hotel_Slavutych._Kyiv,_Ukraine.jpg",
+     "retrieved_at": "2026-12-25T21:51:15+00:00"
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "Gaza Strip - Palestine.JPG",
+     "creator": "Al Mogheer shurrab",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Gaza_Strip_-_Palestine.JPG",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Gaza_Strip_-_Palestine.JPG/3840px-Gaza_Strip_-_Palestine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "d5e2a78eaec532add375ce4ed818b2ea7a361a95d19a33fb2fc467239445dfb4",
+     "date": "2015-05-10 19:11:40",
+     "restrictions": null,
+     "credit_short": "Archive photo: Al Mogheer shurrab / CC BY-SA 3.0",
+     "credit_full": "“Gaza Strip - Palestine.JPG” by Al Mogheer shurrab — CC BY-SA 3.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Gaza_Strip_-_Palestine.JPG",
+     "retrieved_at": "2026-12-25T21:51:56+00:00"
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "title": "Flag of Palestine.svg",
+     "creator": "Orionist , previous versions by Makaristos , Mysid , etc.",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Palestine.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Palestine.svg/3840px-Flag_of_Palestine.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "f9a9ae5d75853c486e198d406a2718386cd20de350c5e5cf515ca555cb9f5b2f",
+     "date": "2010-08-14",
+     "restrictions": "insignia|noresize",
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of Palestine.svg” by Orionist , previous versions by Makaristos , Mysid , etc. — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_Palestine.svg",
+     "retrieved_at": "2026-12-25T21:52:09+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "Palestian free- palestian children in El Salvador.png",
+     "creator": "Marta Zablah",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Palestian_free-_palestian_children_in_El_Salvador.png",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Palestian_free-_palestian_children_in_El_Salvador.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "1b5663673b52f05ec70b6b89d7b5529561fc4c536da7fdb35f4d2bdc7de10e10",
+     "date": "2022-04-04",
+     "restrictions": null,
+     "credit_short": "Archive photo: Marta Zablah / CC BY-SA 4.0",
+     "credit_full": "“Palestian free- palestian children in El Salvador.png” by Marta Zablah — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Palestian_free-_palestian_children_in_El_Salvador.png",
+     "retrieved_at": "2026-12-25T21:52:18+00:00"
+    }
+   ],
+   "rejected": [
+    {
+     "scene": 3,
+     "provider": "openverse",
+     "key": "openverse:138ab351-3f2b-46a3-9d6e-cd90cbf57ec1",
+     "title": "Pope Francis Speaks to John Boehner",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "too_small:1024x480",
+      "context_blocklist:caricature"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "openverse",
+     "key": "openverse:4cbe207a-aa94-4653-96e3-a7f0b6dc38a5",
+     "title": "Pope's Speech To Congress - But What Happens When The State Is A Slave to the Economy?",
+     "license": "PDM",
+     "reasons": [
+      "too_small:1024x425"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "openverse",
+     "key": "openverse:b726738b-3ec7-45e1-a728-ba69ead0471a",
+     "title": "Governor Wolf and First Lady Frances Wolf Greet Pope Francis on His Arrival to Philadelphia",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "download_failed:HTTPError"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "openverse",
+     "key": "openverse:d7c40ec3-7e6c-490a-9dbc-e99dd964bc1d",
+     "title": "Pope's Desk",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "download_failed:HTTPError"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "openverse",
+     "key": "openverse:7f4287d2-27c6-44a2-ae61-b41567caafd2",
+     "title": "Two Popes...and half...miracle!",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "download_failed:HTTPError"
+     ]
+    },
+    {
+     "scene": 3,
+     "provider": "openverse",
+     "key": "openverse:82e89cd2-fe6d-4be8-82ef-78f4e84abf56",
+     "title": "Governor Wolf and First Lady Frances Wolf Greet Pope Francis on His Arrival to Philadelphia",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "download_failed:HTTPError"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:3c365019-6f39-4ce9-b7f4-a925c9af9b43",
+     "title": "NASA Demonstrates New Star-Watching Technology with Thousands of Tiny Shutters",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "too_small:500x228"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:df786e54-7f6a-4e96-9493-a171239dabfd",
+     "title": "Carbon Fiber Technology Facility",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "too_small:439x1024"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:3566bcc9-e826-481a-916e-b96a3daf426a",
+     "title": "Business Technology",
+     "license": "CC0",
+     "reasons": [
+      "download_failed:HTTPError"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:2f437384-4b2a-422c-8a9e-7d80e4c887d2",
+     "title": "WIPO-AUTM International Knowledge and Technology Transfer Leadership Summit 2022",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "download_failed:HTTPError"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:004970d3-239a-4c9c-bb7e-554f64ad6fb3",
+     "title": "WIPO Director General Meets with Cuba's Minister of Science, Technology and Environment",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "download_failed:HTTPError"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Maidan Nezalezhnosti view.jpg",
+     "title": "Maidan Nezalezhnosti view.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2018"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Palestine - 20190204-DSC 0007.jpg",
+     "title": "Palestine - 20190204-DSC 0007.jpg",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "event_photo_too_old:2019"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:These Jewish children are on their way to Palestine after having been released from the Buchenwald Concentration... - NARA - 531300.tif",
+     "title": "These Jewish children are on their way to Palestine after having been released from the Buchenwald Concentration... - NA",
+     "license": "Public domain",
+     "reasons": [
+      "mime:image/tiff",
+      "event_photo_too_old:1945"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Smallpox epidemic, Palestine; children after vaccination Wellcome V0029326.jpg",
+     "title": "Smallpox epidemic, Palestine; children after vaccination Wellcome V0029326.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2014"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Children-of-palestine-1882573.jpg",
+     "title": "Children-of-palestine-1882573.jpg",
+     "license": "CC0",
+     "reasons": [
+      "event_photo_too_old:2016"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Father and children, showing costumes, Ramallah, Palestine LCCN2003675313.jpg",
+     "title": "Father and children, showing costumes, Ramallah, Palestine LCCN2003675313.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:1905"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Father and children, showing costumes, Ramallah, Palestine LCCN2003675313.tif",
+     "title": "Father and children, showing costumes, Ramallah, Palestine LCCN2003675313.tif",
+     "license": "Public domain",
+     "reasons": [
+      "mime:image/tiff",
+      "event_photo_too_old:1905"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Free Palestine -2 (53253567471).jpg",
+     "title": "Free Palestine -2 (53253567471).jpg",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "graphic:killed",
+      "not_a_photo:map of"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Children of Palestine in military fatiguese.jpg",
+     "title": "Children of Palestine in military fatiguese.jpg",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_too_old:2012"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:ISM Palestine, Children with flags in Hebron.jpg",
+     "title": "ISM Palestine, Children with flags in Hebron.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "not_a_photo:flag of",
+      "event_photo_too_old:2009"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:CPT Palestine, Palestinian children playing in the Old City of Hebron.jpg",
+     "title": "CPT Palestine, Palestinian children playing in the Old City of Hebron.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2015"
+     ]
+    }
+   ]
+  }
+ }
+}
