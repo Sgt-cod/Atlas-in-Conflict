@@ -1,0 +1,208 @@
+{
+ "summary": {
+  "run_id": "20261226T140931Z",
+  "fmt": "short",
+  "dry_run": false,
+  "started": "2026-12-26T14:09:32+00:00",
+  "produced": [
+   {
+    "format": "short",
+    "title": "Finland Reports Airspace Incidents and NATO Security Response #Shorts",
+    "cluster_ids": [
+     "c91432e3c9"
+    ],
+    "signature": [
+     "accuse",
+     "airspace",
+     "bolster",
+     "days",
+     "defence",
+     "ent:nato",
+     "ent:russia",
+     "ent:ukraine",
+     "finland",
+     "missile",
+     "nato",
+     "russia",
+     "russian",
+     "shooting",
+     "shot",
+     "suspected",
+     "violation"
+    ],
+    "entities": [
+     "russia",
+     "nato",
+     "ukraine"
+    ],
+    "claims": {
+     "confirmed": 0,
+     "reported": 4,
+     "unverified": 0
+    },
+    "manifest": "manifest_short_c91432e3c9.json",
+    "status": "uploaded",
+    "video_id": "w2E3Lsx1OlU",
+    "url": "https://youtu.be/w2E3Lsx1OlU",
+    "privacy": "public",
+    "duration": 44.566667,
+    "file": "short_c91432e3c9.mp4"
+   }
+  ],
+  "skipped": [
+   {
+    "cluster": "84cc4a5f4c",
+    "headline": "Russia hits Kyiv with missiles after Christmas truce ends",
+    "reason": "script failed validation after retries: [\"scene 5: narration cites ['c5'] (not confirmed) but has no attribution ('according to…', 'X said…')\"]"
+   }
+  ],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 16,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 2,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 0,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 4,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 27,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 6,
+    "error": null
+   },
+   "sky_world": {
+    "items": 2,
+    "error": null
+   },
+   "un_news": {
+    "items": 2,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 5,
+    "error": null
+   },
+   "iaea": {
+    "items": 0,
+    "error": null
+   },
+   "eu_council": {
+    "items": 0,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 0,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 1,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ReadTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Read timed out. (read timeout=20)"
+   }
+  },
+  "radar_only": []
+ },
+ "manifests": {
+  "manifest_short_c91432e3c9.json": {
+   "run_id": "20261226T140931Z",
+   "title": "Finland Reports Airspace Incidents and NATO Security Response",
+   "used": [
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "НАТО Самит 2021 NATO Summit 2021 -14.06.2021- (51245988182).jpg",
+     "creator": "Влада на Република Северна Македонија",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%90%D0%A2%D0%9E_%D0%A1%D0%B0%D0%BC%D0%B8%D1%82_2021_NATO_Summit_2021_-14.06.2021-_(51245988182).jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/%D0%9D%D0%90%D0%A2%D0%9E_%D0%A1%D0%B0%D0%BC%D0%B8%D1%82_2021_NATO_Summit_2021_-14.06.2021-_%2851245988182%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "6a47e7a8c073a0d47a2c04701c7df42d94784fd486484f3542c0d00b3673cb4b",
+     "date": "2021-06-14 12:50",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“НАТО Самит 2021 NATO Summit 2021 -14.06.2021- (51245988182).jpg” by Влада на Република Северна Македонија — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%D0%9D%D0%90%D0%A2%D0%9E_%D0%A1%D0%B0%D0%BC%D0%B8%D1%82_2021_NATO_Summit_2021_-14.06.2021-_(51245988182).jpg",
+     "retrieved_at": "2026-12-26T14:15:57+00:00"
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "title": "НАТО Самит 2021 NATO Summit 2021 -14.06.2021- (51245988182).jpg",
+     "creator": "Влада на Република Северна Македонија",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%90%D0%A2%D0%9E_%D0%A1%D0%B0%D0%BC%D0%B8%D1%82_2021_NATO_Summit_2021_-14.06.2021-_(51245988182).jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/%D0%9D%D0%90%D0%A2%D0%9E_%D0%A1%D0%B0%D0%BC%D0%B8%D1%82_2021_NATO_Summit_2021_-14.06.2021-_%2851245988182%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "6a47e7a8c073a0d47a2c04701c7df42d94784fd486484f3542c0d00b3673cb4b",
+     "date": "2021-06-14 12:50",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“НАТО Самит 2021 NATO Summit 2021 -14.06.2021- (51245988182).jpg” by Влада на Република Северна Македонија — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%D0%9D%D0%90%D0%A2%D0%9E_%D0%A1%D0%B0%D0%BC%D0%B8%D1%82_2021_NATO_Summit_2021_-14.06.2021-_(51245988182).jpg",
+     "retrieved_at": "2026-12-26T14:16:17+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "НАТО Самит 2021 NATO Summit 2021 -14.06.2021- (51245988182).jpg",
+     "creator": "Влада на Република Северна Македонија",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%90%D0%A2%D0%9E_%D0%A1%D0%B0%D0%BC%D0%B8%D1%82_2021_NATO_Summit_2021_-14.06.2021-_(51245988182).jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/%D0%9D%D0%90%D0%A2%D0%9E_%D0%A1%D0%B0%D0%BC%D0%B8%D1%82_2021_NATO_Summit_2021_-14.06.2021-_%2851245988182%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "6a47e7a8c073a0d47a2c04701c7df42d94784fd486484f3542c0d00b3673cb4b",
+     "date": "2021-06-14 12:50",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“НАТО Самит 2021 NATO Summit 2021 -14.06.2021- (51245988182).jpg” by Влада на Република Северна Македонија — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%D0%9D%D0%90%D0%A2%D0%9E_%D0%A1%D0%B0%D0%BC%D0%B8%D1%82_2021_NATO_Summit_2021_-14.06.2021-_(51245988182).jpg",
+     "retrieved_at": "2026-12-26T14:16:48+00:00"
+    }
+   ],
+   "rejected": [
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Russia 87.74494E 66.20034N.jpg",
+     "title": "Russia 87.74494E 66.20034N.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2016"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Kremlin Moscow.jpg",
+     "title": "Kremlin Moscow.jpg",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_too_old:2012"
+     ]
+    }
+   ]
+  }
+ }
+}
