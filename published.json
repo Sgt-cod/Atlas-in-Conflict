@@ -1589,6 +1589,55 @@
    "privacy": "public",
    "ts": "2026-12-26T21:12:54+00:00",
    "id": "1798319574-23"
+  },
+  {
+   "format": "short",
+   "title": "Kyiv Strikes Reported Following Expiration of Christmas Ceasefire #Shorts",
+   "cluster_ids": [
+    "371e268bd5"
+   ],
+   "signature": [
+    "accuse",
+    "ceasefire",
+    "christma",
+    "ends",
+    "ent:kyiv",
+    "ent:moscow",
+    "ent:russia",
+    "ent:ukraine",
+    "firing",
+    "hit",
+    "hits",
+    "korean",
+    "kyiv",
+    "mayor",
+    "missile",
+    "north",
+    "plant",
+    "power",
+    "russia",
+    "shortly",
+    "truce",
+    "ukraine"
+   ],
+   "entities": [
+    "russia",
+    "kyiv",
+    "ukraine",
+    "moscow"
+   ],
+   "claims": {
+    "confirmed": 0,
+    "reported": 6,
+    "unverified": 0
+   },
+   "manifest": "manifest_short_371e268bd5.json",
+   "status": "uploaded",
+   "video_id": "LIY-lsrvSvI",
+   "url": "https://youtu.be/LIY-lsrvSvI",
+   "privacy": "public",
+   "ts": "2026-12-26T23:18:10+00:00",
+   "id": "1798327090-24"
   }
  ]
 }
