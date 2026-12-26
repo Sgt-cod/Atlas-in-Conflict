@@ -1,0 +1,825 @@
+{
+ "summary": {
+  "run_id": "20261226T203058Z",
+  "fmt": "long",
+  "dry_run": false,
+  "started": "2026-12-26T20:30:59+00:00",
+  "produced": [
+   {
+    "format": "long",
+    "title": "Daily world briefing: Briefing on Gaza, Yemen Strikes and… | US and Cuba Tensions Rise Amid…",
+    "cluster_ids": [
+     "190a65a3dc",
+     "5f529ad491",
+     "3f28e59648"
+    ],
+    "signature": [
+     "11",
+     "action",
+     "against",
+     "al",
+     "attack",
+     "banned",
+     "bans",
+     "between",
+     "child",
+     "country",
+     "cuba",
+     "ent:gaza",
+     "ent:israel",
+     "ent:lebanon",
+     "ent:pakistan",
+     "ent:palestine",
+     "ent:qatar",
+     "ent:trump",
+     "ent:united_states",
+     "fire",
+     "freedom",
+     "gaza",
+     "high",
+     "including",
+     "increasingly",
+     "israeli",
+     "jazeera",
+     "kill",
+     "lawmaker",
+     "least",
+     "mideast",
+     "military",
+     "move",
+     "network",
+     "now",
+     "operating",
+     "other",
+     "pakistan",
+     "palestinian",
+     "press",
+     "right",
+     "taking",
+     "tension",
+     "trump",
+     "undermine",
+     "warn",
+     "why"
+    ],
+    "entities": [
+     "israel",
+     "gaza",
+     "palestine",
+     "lebanon",
+     "united_states",
+     "trump",
+     "pakistan",
+     "qatar"
+    ],
+    "claims": {
+     "confirmed": 3,
+     "reported": 10,
+     "unverified": 0
+    },
+    "manifest": "manifest_long_190a65a3dc.json",
+    "status": "uploaded",
+    "video_id": "GexR_NOnxtU",
+    "url": "https://youtu.be/GexR_NOnxtU",
+    "privacy": "public",
+    "duration": 273.166667,
+    "file": "long_20261226T203058Z.mp4"
+   }
+  ],
+  "skipped": [
+   {
+    "cluster": "371e268bd5",
+    "headline": "Russia hits Kyiv with missiles after Christmas truce ends",
+    "reason": "script failed validation after retries: [\"scene 6: narration cites ['c3', 'c4', 'c6'] (not confirmed) but has no attribution ('according to…', 'X said…')\"]"
+   }
+  ],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 19,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 3,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 2,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 4,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 26,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 4,
+    "error": null
+   },
+   "sky_world": {
+    "items": 3,
+    "error": null
+   },
+   "un_news": {
+    "items": 1,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 4,
+    "error": null
+   },
+   "iaea": {
+    "items": 0,
+    "error": null
+   },
+   "eu_council": {
+    "items": 0,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 0,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 1,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ReadTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Read timed out. (read timeout=20)"
+   }
+  },
+  "radar_only": []
+ },
+ "manifests": {
+  "manifest_long_190a65a3dc.json": {
+   "run_id": "20261226T203058Z",
+   "title": "Briefing on Gaza, Yemen Strikes and Beirut Protests",
+   "used": [
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "Gaza Strip - Palestine.JPG",
+     "creator": "Al Mogheer shurrab",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Gaza_Strip_-_Palestine.JPG",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Gaza_Strip_-_Palestine.JPG/3840px-Gaza_Strip_-_Palestine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "d5e2a78eaec532add375ce4ed818b2ea7a361a95d19a33fb2fc467239445dfb4",
+     "date": "2015-05-10 19:11:40",
+     "restrictions": null,
+     "credit_short": "Archive photo: Al Mogheer shurrab / CC BY-SA 3.0",
+     "credit_full": "“Gaza Strip - Palestine.JPG” by Al Mogheer shurrab — CC BY-SA 3.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Gaza_Strip_-_Palestine.JPG",
+     "retrieved_at": "2026-12-26T20:37:18+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "Flag of Yemen.svg",
+     "creator": "Nightstallion et al., see File history below for details.",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Yemen.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Flag_of_Yemen.svg/3840px-Flag_of_Yemen.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "239f63e260791439bb2ae802c3c8a37a909cefb504d68921f4531407a324ef19",
+     "date": "1990-present",
+     "restrictions": "insignia",
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of Yemen.svg” by Nightstallion et al., see File history below for details. — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_Yemen.svg",
+     "retrieved_at": "2026-12-26T20:37:50+00:00"
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "City Lights of the United States 2012.jpg",
+     "creator": "NASA Earth Observatory",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:City_Lights_of_the_United_States_2012.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/City_Lights_of_the_United_States_2012.jpg/3840px-City_Lights_of_the_United_States_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "cac1ee1e3d6f822acaa95110095c6c4da8d7b46d5c710de4bd004b4e5907df5b",
+     "date": "2012-12-05",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“City Lights of the United States 2012.jpg” by NASA Earth Observatory — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:City_Lights_of_the_United_States_2012.jpg",
+     "retrieved_at": "2026-12-26T20:38:32+00:00"
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "title": "Flag of the United States (1818–1819).svg",
+     "creator": "No machine-readable author provided. Jacobolus assumed (based on copyright claims).",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(1818%E2%80%931819).svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Flag_of_the_United_States_%281818%E2%80%931819%29.svg/3840px-Flag_of_the_United_States_%281818%E2%80%931819%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "79a135459725e96b54afdd5ea8361480ac6d915ca2bd6eb5d429a9c77474f5ce",
+     "date": "26 April 2006 (original upload date)",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of the United States (1818–1819).svg” by No machine-readable author provided. Jacobolus assumed (based on copyright claims). — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(1818%E2%80%931819).svg",
+     "retrieved_at": "2026-12-26T20:38:44+00:00"
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "title": "Aerial view of White House and downtown, Washington, D.C LCCN2010630891.jpg",
+     "creator": "Carol M. Highsmith",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_White_House_and_downtown,_Washington,_D.C_LCCN2010630891.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Aerial_view_of_White_House_and_downtown%2C_Washington%2C_D.C_LCCN2010630891.jpg/3840px-Aerial_view_of_White_House_and_downtown%2C_Washington%2C_D.C_LCCN2010630891.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "53c6a9023a069bcd3430c0237225d5b5c89f40e1d3046059a755135e4abadc80",
+     "date": "Taken on 30 April 2007, 14:19 (according to Exif data)",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Aerial view of White House and downtown, Washington, D.C LCCN2010630891.jpg” by Carol M. Highsmith — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Aerial_view_of_White_House_and_downtown,_Washington,_D.C_LCCN2010630891.jpg",
+     "retrieved_at": "2026-12-26T20:38:57+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "Flag of the United States (1818–1819).svg",
+     "creator": "No machine-readable author provided. Jacobolus assumed (based on copyright claims).",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(1818%E2%80%931819).svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Flag_of_the_United_States_%281818%E2%80%931819%29.svg/3840px-Flag_of_the_United_States_%281818%E2%80%931819%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "79a135459725e96b54afdd5ea8361480ac6d915ca2bd6eb5d429a9c77474f5ce",
+     "date": "26 April 2006 (original upload date)",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of the United States (1818–1819).svg” by No machine-readable author provided. Jacobolus assumed (based on copyright claims). — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(1818%E2%80%931819).svg",
+     "retrieved_at": "2026-12-26T20:39:10+00:00"
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "title": "Flag of the United States (1818–1819).svg",
+     "creator": "No machine-readable author provided. Jacobolus assumed (based on copyright claims).",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(1818%E2%80%931819).svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Flag_of_the_United_States_%281818%E2%80%931819%29.svg/3840px-Flag_of_the_United_States_%281818%E2%80%931819%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "79a135459725e96b54afdd5ea8361480ac6d915ca2bd6eb5d429a9c77474f5ce",
+     "date": "26 April 2006 (original upload date)",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of the United States (1818–1819).svg” by No machine-readable author provided. Jacobolus assumed (based on copyright claims). — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(1818%E2%80%931819).svg",
+     "retrieved_at": "2026-12-26T20:39:23+00:00"
+    },
+    {
+     "scene": 6,
+     "provider": "commons",
+     "title": "LocationUSA.svg",
+     "creator": "By Rei-artur pt en Rei-artur blog",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:LocationUSA.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/LocationUSA.svg/3840px-LocationUSA.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "c186be6b617507a514147809a5b08542e0232d3f5d84f133a502168dd5626815",
+     "date": "2006-11-19 14:36",
+     "restrictions": null,
+     "credit_short": "Archive photo: By Rei-artur pt en… / CC BY-SA 3.0",
+     "credit_full": "“LocationUSA.svg” by By Rei-artur pt en Rei-artur blog — CC BY-SA 3.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:LocationUSA.svg",
+     "retrieved_at": "2026-12-26T20:39:40+00:00"
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "The Supreme Court of Pakistan Islamabad night view.jpg",
+     "creator": "Rangbaz",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Supreme_Court_of_Pakistan_Islamabad_night_view.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/The_Supreme_Court_of_Pakistan_Islamabad_night_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "778f238c52697e7afee243c9fd3d8bd2736a7cc030318db5372ae99b0444b70c",
+     "date": "2012-11-20 08:22:41",
+     "restrictions": null,
+     "credit_short": "Archive photo: Rangbaz / CC BY-SA 3.0",
+     "credit_full": "“The Supreme Court of Pakistan Islamabad night view.jpg” by Rangbaz — CC BY-SA 3.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:The_Supreme_Court_of_Pakistan_Islamabad_night_view.jpg",
+     "retrieved_at": "2026-12-26T20:41:01+00:00"
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "title": "Flag of Pakistan.svg",
+     "creator": "User:Zscout370",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Pakistan.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_Pakistan.svg/3840px-Flag_of_Pakistan.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "35969f0e73acae9d845f1b32b75a019483df8da741aeacf1de83f054d468421e",
+     "date": "1947-08-11",
+     "restrictions": "insignia",
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of Pakistan.svg” by User:Zscout370 — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_Pakistan.svg",
+     "retrieved_at": "2026-12-26T20:41:13+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "Flag of Pakistan.svg",
+     "creator": "User:Zscout370",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Pakistan.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_Pakistan.svg/3840px-Flag_of_Pakistan.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "35969f0e73acae9d845f1b32b75a019483df8da741aeacf1de83f054d468421e",
+     "date": "1947-08-11",
+     "restrictions": "insignia",
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of Pakistan.svg” by User:Zscout370 — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_Pakistan.svg",
+     "retrieved_at": "2026-12-26T20:41:29+00:00"
+    }
+   ],
+   "rejected": [
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Beirutcity.jpg",
+     "title": "Beirutcity.jpg",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "event_photo_too_old:2007"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Beirutcity.jpg",
+     "title": "Beirutcity.jpg",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "event_photo_too_old:2007"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Beirut 1913.jpg",
+     "title": "Beirut 1913.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:1913"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Courtyard, Beirut, Lebanon.jpg",
+     "title": "Courtyard, Beirut, Lebanon.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Streets of Beirut, Lebanon.jpg",
+     "title": "Streets of Beirut, Lebanon.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Central Beirut, Lebanon.jpg",
+     "title": "Central Beirut, Lebanon.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:The Corniche Beirut, Beirut, Lebanon.jpg",
+     "title": "The Corniche Beirut, Beirut, Lebanon.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Cliffs, Beirut, Lebanon.jpg",
+     "title": "Cliffs, Beirut, Lebanon.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:A sunset on the Mediterranean sea, Pigeon Rocks, Beirut, Lebanon.jpg",
+     "title": "A sunset on the Mediterranean sea, Pigeon Rocks, Beirut, Lebanon.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Corniche Beirut at sunset, seaside promenade, Beirut, Lebanon.jpg",
+     "title": "Corniche Beirut at sunset, seaside promenade, Beirut, Lebanon.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Beirut Corniche, Beirut, Lebanon.jpg",
+     "title": "Beirut Corniche, Beirut, Lebanon.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Beirut skyline, Beirut, Lebanon.jpg",
+     "title": "Beirut skyline, Beirut, Lebanon.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Corniche Beirut, Beirut, Lebanon.jpg",
+     "title": "Corniche Beirut, Beirut, Lebanon.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Beirut protest in 2010.jpg",
+     "title": "Beirut protest in 2010.jpg",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_too_old:2010"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:2019 Lebanese protests - Beirut 1.jpg",
+     "title": "2019 Lebanese protests - Beirut 1.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "not_a_photo:flag of",
+      "event_photo_too_old:2019"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:2019 Lebanese protests - Beirut 2.jpg",
+     "title": "2019 Lebanese protests - Beirut 2.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2019"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:2019 Lebanese protests - Beirut 3.jpg",
+     "title": "2019 Lebanese protests - Beirut 3.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2019"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:2019 Lebanese protests - Beirut 5.jpg",
+     "title": "2019 Lebanese protests - Beirut 5.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "not_a_photo:flag of",
+      "event_photo_too_old:2019"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:2019 Lebanese protests - Beirut 6.jpg",
+     "title": "2019 Lebanese protests - Beirut 6.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "not_a_photo:flag of",
+      "event_photo_too_old:2019"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:2019 Lebanese protests - Beirut 7.jpg",
+     "title": "2019 Lebanese protests - Beirut 7.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "not_a_photo:flag of",
+      "event_photo_too_old:2019"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Beirut protests 2019 - 2.jpg",
+     "title": "Beirut protests 2019 - 2.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "not_a_photo:flag of",
+      "event_photo_too_old:2019"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Beirut protests 2019.jpg",
+     "title": "Beirut protests 2019.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2019"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Beirut protests 2019 - 1.jpg",
+     "title": "Beirut protests 2019 - 1.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "not_a_photo:flag of",
+      "event_photo_too_old:2019"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Beirut Protests 2019.jpg",
+     "title": "Beirut Protests 2019.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2019"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Beirut Protests 2019 - 5.jpg",
+     "title": "Beirut Protests 2019 - 5.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2019"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:North of Beirut Port.jpg",
+     "title": "North of Beirut Port.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2005"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:13af4a39-447c-4a3b-a1d7-c7c9578caf10",
+     "title": "Beirut. Beirut American University Matson",
+     "license": "CC0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:6f0ba6c4-79fa-4dac-88a2-07597695d375",
+     "title": "Beirut. Beirut count's house Matson",
+     "license": "CC0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:c58709a9-faa2-48b9-ab05-9ff724e7263b",
+     "title": "",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:b3bc2474-19d6-4592-a8fc-6f1b2f56a3e7",
+     "title": "Assistant Secretary of State for Diplomatic Security Gentry Smith Travels 2022",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:776f3bab-378d-4e12-88a2-51beea09ee8d",
+     "title": "The Splitting of the Clouds",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:7ea4faec-7e7e-4fc4-a673-0a46e754fed5",
+     "title": "Back in the 60' in Beyrouth",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:3d78e1cc-1c07-427b-b940-234cbc261195",
+     "title": "Assistant Secretary of State for Diplomatic Security Gentry Smith Travels 2022",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:3c6faad2-3882-4cd9-a82d-1cf9968015bd",
+     "title": "Jordan, Robert 2011",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "too_small:500x202",
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:21a99a3a-9893-4370-b58b-5de64d60f496",
+     "title": "Assistant Secretary of State for Diplomatic Security Gentry Smith Travels 2022",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:eb3e6bd4-0ec1-42fa-89e5-5dd7fa4d5fab",
+     "title": "Assistant Secretary of State for Diplomatic Security Gentry Smith Travels 2022",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:334136f7-83bd-4c3d-97e2-ee3a5976371a",
+     "title": "Vitor Santa - Lançamento do Disco O cantor e compositor Vitor Santana está lançando disco novo O cantor e compositor Vit",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:5caf59db-7134-4d93-b1d0-ce446dd72742",
+     "title": "La femme à l'ombrelle, the woman with an umbrella. Stereographic photo (right view) tagged 'Beyrouth' (Beirut) circa 192",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:440fc70c-9498-436b-ba85-73c09a648bc4",
+     "title": "Vitor Santa - Lançamento do Disco O cantor e compositor Vitor Santana está lançando disco novo O cantor e compositor Vit",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:b131e772-2f72-447d-b8fb-44cba7b9780d",
+     "title": "330-CFD-DN-SC-85-12370",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:f18391f5-3e04-4d33-829d-48b1842608ea",
+     "title": "Vitor Santa - Lançamento do Disco O cantor e compositor Vitor Santana está lançando disco novo O cantor e compositor Vit",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Blue Hour at Pakistan Monument.jpg",
+     "title": "Blue Hour at Pakistan Monument.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "context_blocklist:memorial"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Blue Hour at Pakistan Monument.jpg",
+     "title": "Blue Hour at Pakistan Monument.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "context_blocklist:memorial"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Blue Hour at Pakistan Monument.jpg",
+     "title": "Blue Hour at Pakistan Monument.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "context_blocklist:memorial"
+     ]
+    }
+   ]
+  }
+ }
+}
