@@ -1638,6 +1638,44 @@
    "privacy": "public",
    "ts": "2026-12-26T23:18:10+00:00",
    "id": "1798327090-24"
+  },
+  {
+   "format": "short",
+   "title": "US Lawmakers Respond to Escalating Tensions with Cuba #Shorts",
+   "cluster_ids": [
+    "525b0eb3a8"
+   ],
+   "signature": [
+    "attacking",
+    "between",
+    "cuba",
+    "ent:trump",
+    "ent:united_states",
+    "high",
+    "lawmaker",
+    "now",
+    "right",
+    "tension",
+    "trump",
+    "warned",
+    "why"
+   ],
+   "entities": [
+    "united_states",
+    "trump"
+   ],
+   "claims": {
+    "confirmed": 0,
+    "reported": 4,
+    "unverified": 0
+   },
+   "manifest": "manifest_short_525b0eb3a8.json",
+   "status": "uploaded",
+   "video_id": "ZFS6KIo-JFQ",
+   "url": "https://youtu.be/ZFS6KIo-JFQ",
+   "privacy": "public",
+   "ts": "2026-12-27T15:07:23+00:00",
+   "id": "1798384043-25"
   }
  ]
 }
