@@ -1,0 +1,945 @@
+{
+ "summary": {
+  "run_id": "20261227T210750Z",
+  "fmt": "long",
+  "dry_run": false,
+  "started": "2026-12-27T21:07:51+00:00",
+  "produced": [
+   {
+    "format": "long",
+    "title": "Daily world briefing: Israeli Airstrike Kills Hezbollah… | Reported Escalation and Drone Strikes…",
+    "cluster_ids": [
+     "e0d32e989f",
+     "d9a5271f15",
+     "f9c101b814"
+    ],
+    "signature": [
+     "14",
+     "action",
+     "aimed",
+     "airstrike",
+     "attack",
+     "ballistic",
+     "beirut",
+     "between",
+     "caribbean",
+     "caricom",
+     "chief",
+     "city",
+     "commander",
+     "countrie",
+     "crowd",
+     "cuba",
+     "defiance",
+     "drone",
+     "ent:beirut",
+     "ent:hezbollah",
+     "ent:houthis",
+     "ent:iran",
+     "ent:israel",
+     "ent:lebanon",
+     "ent:saudi_arabia",
+     "ent:trump",
+     "ent:united_states",
+     "ent:yemen",
+     "escalate",
+     "funeral",
+     "gather",
+     "held",
+     "hezbollah",
+     "high",
+     "hold",
+     "houthi",
+     "israel",
+     "israeli",
+     "kill",
+     "killed",
+     "launch",
+     "lebanon",
+     "major",
+     "mediate",
+     "military",
+     "missile",
+     "now",
+     "offer",
+     "procession",
+     "reportedly",
+     "right",
+     "rising",
+     "school",
+     "seven",
+     "show",
+     "strike",
+     "taiz",
+     "tension",
+     "top",
+     "toward",
+     "why",
+     "yemen",
+     "yemeni"
+    ],
+    "entities": [
+     "israel",
+     "hezbollah",
+     "beirut",
+     "lebanon",
+     "yemen",
+     "houthis",
+     "iran",
+     "saudi_arabia",
+     "united_states",
+     "trump"
+    ],
+    "claims": {
+     "confirmed": 4,
+     "reported": 10,
+     "unverified": 0
+    },
+    "manifest": "manifest_long_e0d32e989f.json",
+    "status": "uploaded",
+    "video_id": "hBccuBLzO1M",
+    "url": "https://youtu.be/hBccuBLzO1M",
+    "privacy": "public",
+    "duration": 211.833008,
+    "file": "long_20261227T210750Z.mp4"
+   }
+  ],
+  "skipped": [],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 22,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 3,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 4,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 4,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 30,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 7,
+    "error": null
+   },
+   "sky_world": {
+    "items": 3,
+    "error": null
+   },
+   "un_news": {
+    "items": 2,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 5,
+    "error": null
+   },
+   "iaea": {
+    "items": 0,
+    "error": null
+   },
+   "eu_council": {
+    "items": 0,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 0,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 1,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ReadTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Read timed out. (read timeout=20)"
+   }
+  },
+  "radar_only": []
+ },
+ "manifests": {
+  "manifest_long_e0d32e989f.json": {
+   "run_id": "20261227T210750Z",
+   "title": "Israeli Airstrike Kills Hezbollah Commander South of Beirut",
+   "used": [
+    {
+     "scene": 2,
+     "provider": "commons",
+     "title": "Hezbollah's foreign relations.png",
+     "creator": "Franco el estudiante",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Hezbollah%27s_foreign_relations.png",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Hezbollah%27s_foreign_relations.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "a5987540b27be9295c8cbaac03558fa814cb0f4ad55a87daff942a399e690c23",
+     "date": "2020-02-20",
+     "restrictions": null,
+     "credit_short": "Archive photo: Franco el estudiante / CC BY-SA 4.0",
+     "credit_full": "“Hezbollah's foreign relations.png” by Franco el estudiante — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Hezbollah%27s_foreign_relations.png",
+     "retrieved_at": "2026-12-27T21:13:38+00:00"
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "MallaDistrict.jpg",
+     "creator": "Ahmedxalkatheri",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:MallaDistrict.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/MallaDistrict.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "2ac8311eb99f745f661c2fe85396b9d60747f1c30b82399bad0ea1c49cb0bc5e",
+     "date": "2023-05-21",
+     "restrictions": null,
+     "credit_short": "Archive photo: Ahmedxalkatheri / CC BY-SA 4.0",
+     "credit_full": "“MallaDistrict.jpg” by Ahmedxalkatheri — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:MallaDistrict.jpg",
+     "retrieved_at": "2026-12-27T21:17:25+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "MallaDistrict.jpg",
+     "creator": "Ahmedxalkatheri",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:MallaDistrict.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/MallaDistrict.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "2ac8311eb99f745f661c2fe85396b9d60747f1c30b82399bad0ea1c49cb0bc5e",
+     "date": "2023-05-21",
+     "restrictions": null,
+     "credit_short": "Archive photo: Ahmedxalkatheri / CC BY-SA 4.0",
+     "credit_full": "“MallaDistrict.jpg” by Ahmedxalkatheri — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:MallaDistrict.jpg",
+     "retrieved_at": "2026-12-27T21:18:24+00:00"
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "title": "Sanaa HDR (16482367935).jpg",
+     "creator": "المصور أنس الحاج",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Sanaa_HDR_(16482367935).jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Sanaa_HDR_%2816482367935%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "c1e1482d31e3b96d209d7b9c0a7373eb6ef31deee4d48e2e05379b825297ec98",
+     "date": "2015-02-07 17:45",
+     "restrictions": null,
+     "credit_short": "Archive photo: المصور أنس الحاج / CC BY-SA 2.0",
+     "credit_full": "“Sanaa HDR (16482367935).jpg” by المصور أنس الحاج — CC BY-SA 2.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Sanaa_HDR_(16482367935).jpg",
+     "retrieved_at": "2026-12-27T21:18:46+00:00"
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "Flag of the United States (1818–1819).svg",
+     "creator": "No machine-readable author provided. Jacobolus assumed (based on copyright claims).",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(1818%E2%80%931819).svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Flag_of_the_United_States_%281818%E2%80%931819%29.svg/3840px-Flag_of_the_United_States_%281818%E2%80%931819%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "79a135459725e96b54afdd5ea8361480ac6d915ca2bd6eb5d429a9c77474f5ce",
+     "date": "26 April 2006 (original upload date)",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of the United States (1818–1819).svg” by No machine-readable author provided. Jacobolus assumed (based on copyright claims). — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(1818%E2%80%931819).svg",
+     "retrieved_at": "2026-12-27T21:22:16+00:00"
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "title": "Flag of the United States (1818–1819).svg",
+     "creator": "No machine-readable author provided. Jacobolus assumed (based on copyright claims).",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(1818%E2%80%931819).svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Flag_of_the_United_States_%281818%E2%80%931819%29.svg/3840px-Flag_of_the_United_States_%281818%E2%80%931819%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "79a135459725e96b54afdd5ea8361480ac6d915ca2bd6eb5d429a9c77474f5ce",
+     "date": "26 April 2006 (original upload date)",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of the United States (1818–1819).svg” by No machine-readable author provided. Jacobolus assumed (based on copyright claims). — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(1818%E2%80%931819).svg",
+     "retrieved_at": "2026-12-27T21:23:00+00:00"
+    }
+   ],
+   "rejected": [
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Satellite image of Israel in January 2003.jpg",
+     "title": "Satellite image of Israel in January 2003.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2003"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Часовая башня султана Абдул Хамида II - panoramio.jpg",
+     "title": "Часовая башня султана Абдул Хамида II - panoramio.jpg",
+     "license": "CC BY 3.0",
+     "reasons": [
+      "event_photo_too_old:2012"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Beirut skyline, Beirut, Lebanon.jpg",
+     "title": "Beirut skyline, Beirut, Lebanon.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Onagers Negev Mountains 1.jpg",
+     "title": "Onagers Negev Mountains 1.jpg",
+     "license": "CC BY 3.0",
+     "reasons": [
+      "event_photo_too_old:2014"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Snow on ramon range.jpg",
+     "title": "Snow on ramon range.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2015"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:נוף מהר רמון על המסלול אל המכתש.jpg",
+     "title": "נוף מהר רמון על המסלול אל המכתש.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2016"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:הר הנגב בחודשי האביב.jpg",
+     "title": "הר הנגב בחודשי האביב.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2016"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Local woman in the Negev Mountain אישה מקומית בהר הנגב.jpg",
+     "title": "Local woman in the Negev Mountain אישה מקומית בהר הנגב.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2010"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:סוף מסלול לאור שקיעה.jpg",
+     "title": "סוף מסלול לאור שקיעה.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2017"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Eilat Mountains, Israel, February 2018.jpg",
+     "title": "Eilat Mountains, Israel, February 2018.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2018"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:The Red Canyon, Eilat Mountains, Israel, February 2018.jpg",
+     "title": "The Red Canyon, Eilat Mountains, Israel, February 2018.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2018"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:שביל הירידה מהר רימון.jpg",
+     "title": "שביל הירידה מהר רימון.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2015"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:נרקיסים בנחל חצץ - OVEDC - 05.jpg",
+     "title": "נרקיסים בנחל חצץ - OVEDC - 05.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2018"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:שמורת טבע חלמונית רכס בוקר - OVEDC - 01.jpg",
+     "title": "שמורת טבע חלמונית רכס בוקר - OVEDC - 01.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2017"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:גשר הרכבת בנחל צין 2194.jpg",
+     "title": "גשר הרכבת בנחל צין 2194.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2018"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:8ac52826-9d07-40ca-a819-0e7fb77fb18d",
+     "title": "United For Freedom For Palestine",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:ba22f050-227f-4bfc-8750-1562850a2a47",
+     "title": "Drumming for Justice",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:9019f03a-c28d-4893-a922-da4d0e41bc47",
+     "title": "We are working to make the whole world friends of Ukraine - address by President Volodymyr Zelenskyy.",
+     "license": "CC0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:d75f158a-b4b4-443e-b93c-2ed6f27df528",
+     "title": "NATO - NO FLY ZONE !",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:2559400d-b183-4c06-bcd7-b6bb815577d6",
+     "title": "Protesting against the occupation outside London's US embassy",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:012aafee-0da7-488d-9443-2b67e9d032d5",
+     "title": "Protesting US support for Israel's occupation and apartheid regime",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:51d36ba9-2702-4c01-93cd-68ae819b300a",
+     "title": "Bell AH-1 Cobra",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:6d649ebe-b52a-4a36-9274-8b1a6d03c6ce",
+     "title": "Boycott Puma",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:7d42a7a6-f1a5-49db-800d-9722210c07c2",
+     "title": "A protester highlighting the situation for football in apartheid Israel",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:47768ad5-16c1-44ef-953e-5443e9326d66",
+     "title": "A reminder to Puma that Israel is an apartheid state.",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:bc2c8a18-40fe-4b0c-8a04-c97bf4e73571",
+     "title": "North American P-51D-20-NA Mustang '472216 / HO-M' 'Miss Helen' (G-BIXL)",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:aa3941c7-d264-4e24-a541-9722c971451f",
+     "title": "National Guard Bureau",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:1098074f-939b-4cc0-abe9-87b626f44771",
+     "title": "Jewish Network for Palestine",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:02564ef9-f72d-4d6f-9360-6423ad7102a2",
+     "title": "51st Winston P. Wilson and 31st Armed Forces Skill at Arms Meeting Sniper Rifle Matches",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:ca4736a5-219c-43b5-8949-7cb365e1b117",
+     "title": "Amr Abdel Wahab",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:3cbc912f-c4ec-4394-b6d4-581c23b11f72",
+     "title": "Baha’i Terrace, Haifa, Israel",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "too_small:1024x341",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:5a58d182-d96d-4933-bac5-4eb86a0a98c3",
+     "title": "Þingvellir pinging",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:3f63bf38-e061-4d7d-a73a-7c25d06e8c17",
+     "title": "1950's Holy City of the Wichitas",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:cc7eb1c1-2712-4ee6-b1c7-2872b33812e0",
+     "title": "1950's Holy City of the Wichitas",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:86edad57-02ca-4dc4-be72-e817511b04a7",
+     "title": "Reconstruction drawing of the mountain palace-fortress, Herodium, Israel",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:560f6b11-1448-427e-9ae8-eed6e4eea081",
+     "title": "Lush pasture",
+     "license": "CC0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:01bc6e53-c744-47d9-b0b1-2a967ae110fc",
+     "title": "Eilat Mountains",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:4acd354d-c421-410e-9c8e-279c1050d398",
+     "title": "Eilat Mountains",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:0bd32dc0-e6e2-4bd8-a855-775f064635b0",
+     "title": "I am back in ebay",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:cca3169c-0da1-4773-8357-5055fcf8174c",
+     "title": "zafon 079",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:5b3e58c2-4061-43f3-91af-6f9614264aab",
+     "title": "IL Jerusalem Judean mountains and reforestation (W63-A09-07)",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:e9e4e74c-63f4-4093-b326-2c4f9784dbc9",
+     "title": "2010-06-18_13-12-23_Israel_Masada_JH",
+     "license": "CC0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:3b43e3cc-457b-4287-81bd-69234d7cdab8",
+     "title": "zafon 112",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:cdf19399-c1c7-4177-9a28-eebf3e279660",
+     "title": "2022-11-20_12-56-40_JO_Amman_JH",
+     "license": "CC0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:b19b0dc9-2f95-45db-8849-aa051e697cc8",
+     "title": "zafon 167",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Beirut skyline, Beirut, Lebanon.jpg",
+     "title": "Beirut skyline, Beirut, Lebanon.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Funeral of Mohsen Hojaji in Tehran 024.jpg",
+     "title": "Funeral of Mohsen Hojaji in Tehran 024.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2017"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Funeral of Mohsen Hojaji in Tehran 025.jpg",
+     "title": "Funeral of Mohsen Hojaji in Tehran 025.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2017"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Funeral of Mohsen Hojaji in Tehran 028.jpg",
+     "title": "Funeral of Mohsen Hojaji in Tehran 028.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2017"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Funeral of Mohsen Hojaji in Tehran 032.jpg",
+     "title": "Funeral of Mohsen Hojaji in Tehran 032.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2017"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Funeral of Mohsen Hojaji in Tehran 039.jpg",
+     "title": "Funeral of Mohsen Hojaji in Tehran 039.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2017"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Hojjatoleslam Akhtari visited the homes of the families of the martyred commanders of the Lebanese Hezbollah 7.jpg",
+     "title": "Hojjatoleslam Akhtari visited the homes of the families of the martyred commanders of the Lebanese Hezbollah 7.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "context_blocklist:memorial"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Hojjatoleslam Akhtari visited the homes of the families of the martyred commanders of the Lebanese Hezbollah 13.jpg",
+     "title": "Hojjatoleslam Akhtari visited the homes of the families of the martyred commanders of the Lebanese Hezbollah 13.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "context_blocklist:memorial"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Hojjatoleslam Akhtari visited the homes of the families of the martyred commanders of the Lebanese Hezbollah 16.jpg",
+     "title": "Hojjatoleslam Akhtari visited the homes of the families of the martyred commanders of the Lebanese Hezbollah 16.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "context_blocklist:memorial"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Hojjatoleslam Akhtari visited the homes of the families of the martyred commanders of the Lebanese Hezbollah 27.jpg",
+     "title": "Hojjatoleslam Akhtari visited the homes of the families of the martyred commanders of the Lebanese Hezbollah 27.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "context_blocklist:memorial"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Hojjatoleslam Akhtari visited the homes of the families of the martyred commanders of the Lebanese Hezbollah 37.jpg",
+     "title": "Hojjatoleslam Akhtari visited the homes of the families of the martyred commanders of the Lebanese Hezbollah 37.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "context_blocklist:memorial"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Hojjatoleslam Akhtari visited the homes of the families of the martyred commanders of the Lebanese Hezbollah 46.jpg",
+     "title": "Hojjatoleslam Akhtari visited the homes of the families of the martyred commanders of the Lebanese Hezbollah 46.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "context_blocklist:memorial"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Hojjatoleslam Akhtari visited the homes of the families of the martyred commanders of the Lebanese Hezbollah 51.jpg",
+     "title": "Hojjatoleslam Akhtari visited the homes of the families of the martyred commanders of the Lebanese Hezbollah 51.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "context_blocklist:memorial"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Hezbollah guys.jpg",
+     "title": "Hezbollah guys.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2006"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Tempo of Hezbollah attacks, 1994-2000.png",
+     "title": "Tempo of Hezbollah attacks, 1994-2000.png",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2014"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Hezbollah Amal 25Nov2019.jpg",
+     "title": "Hezbollah Amal 25Nov2019.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2019"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:TyreSour-Lebanon PowerCables RomanDeckert06112019.jpg",
+     "title": "TyreSour-Lebanon PowerCables RomanDeckert06112019.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2019"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Hezbollah flag at beaufort castle.jpg",
+     "title": "Hezbollah flag at beaufort castle.jpg",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_too_old:2009"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Assassination of Hassan Nasrallah Sep27, 2024.gif",
+     "title": "Assassination of Hassan Nasrallah Sep27, 2024.gif",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "mime:image/gif"
+     ]
+    }
+   ]
+  }
+ }
+}
