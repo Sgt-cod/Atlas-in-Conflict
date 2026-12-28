@@ -1774,6 +1774,53 @@
    "privacy": "public",
    "ts": "2026-12-27T21:53:43+00:00",
    "id": "1798408423-26"
+  },
+  {
+   "format": "short",
+   "title": "Developments in Lebanon and Israel #Shorts",
+   "cluster_ids": [
+    "162cc83e0e"
+   ],
+   "signature": [
+    "action",
+    "aimed",
+    "airstrike",
+    "commander",
+    "ent:hezbollah",
+    "ent:israel",
+    "ent:lebanon",
+    "escalate",
+    "funeral",
+    "held",
+    "hezbollah",
+    "israel",
+    "israeli",
+    "killed",
+    "killing",
+    "lebanon",
+    "mercy",
+    "military",
+    "strike",
+    "warn",
+    "without"
+   ],
+   "entities": [
+    "israel",
+    "hezbollah",
+    "lebanon"
+   ],
+   "claims": {
+    "confirmed": 1,
+    "reported": 4,
+    "unverified": 0
+   },
+   "manifest": "manifest_short_162cc83e0e.json",
+   "status": "uploaded",
+   "video_id": "HMIoE1nMozE",
+   "url": "https://youtu.be/HMIoE1nMozE",
+   "privacy": "public",
+   "ts": "2026-12-28T18:23:28+00:00",
+   "id": "1798482208-27"
   }
  ]
 }

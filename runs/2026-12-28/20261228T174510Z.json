@@ -1,0 +1,746 @@
+{
+ "summary": {
+  "run_id": "20261228T174510Z",
+  "fmt": "short",
+  "dry_run": false,
+  "started": "2026-12-28T17:45:10+00:00",
+  "produced": [
+   {
+    "format": "short",
+    "title": "Developments in Lebanon and Israel #Shorts",
+    "cluster_ids": [
+     "162cc83e0e"
+    ],
+    "signature": [
+     "action",
+     "aimed",
+     "airstrike",
+     "commander",
+     "ent:hezbollah",
+     "ent:israel",
+     "ent:lebanon",
+     "escalate",
+     "funeral",
+     "held",
+     "hezbollah",
+     "israel",
+     "israeli",
+     "killed",
+     "killing",
+     "lebanon",
+     "mercy",
+     "military",
+     "strike",
+     "warn",
+     "without"
+    ],
+    "entities": [
+     "israel",
+     "hezbollah",
+     "lebanon"
+    ],
+    "claims": {
+     "confirmed": 1,
+     "reported": 4,
+     "unverified": 0
+    },
+    "manifest": "manifest_short_162cc83e0e.json",
+    "status": "uploaded",
+    "video_id": "HMIoE1nMozE",
+    "url": "https://youtu.be/HMIoE1nMozE",
+    "privacy": "public",
+    "duration": 40.333333,
+    "file": "short_162cc83e0e.mp4"
+   }
+  ],
+  "skipped": [],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 17,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 3,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 2,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 5,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 35,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 10,
+    "error": null
+   },
+   "sky_world": {
+    "items": 5,
+    "error": null
+   },
+   "un_news": {
+    "items": 6,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 20,
+    "error": null
+   },
+   "iaea": {
+    "items": 0,
+    "error": null
+   },
+   "eu_council": {
+    "items": 0,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 0,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 1,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ReadTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Read timed out. (read timeout=20)"
+   }
+  },
+  "radar_only": []
+ },
+ "manifests": {
+  "manifest_short_162cc83e0e.json": {
+   "run_id": "20261228T174510Z",
+   "title": "Developments in Lebanon and Israel",
+   "used": [
+    {
+     "scene": 2,
+     "provider": "commons",
+     "title": "Israel Germany.jpg",
+     "creator": "Bildkreateur",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Israel_Germany.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Israel_Germany.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "000a6977fc7652795c9bdfdd6bd4c99a592a51f8ca2929ad72fdcad39360277f",
+     "date": "2023-11-03",
+     "restrictions": null,
+     "credit_short": "Archive photo: Bildkreateur / CC BY-SA 4.0",
+     "credit_full": "“Israel Germany.jpg” by Bildkreateur — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Israel_Germany.jpg",
+     "retrieved_at": "2026-12-28T17:52:59+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "Satellite image of Israel in January 2003.jpg",
+     "creator": "Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Satellite_image_of_Israel_in_January_2003.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Satellite_image_of_Israel_in_January_2003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "92a9b13fc946723a4366579bec64bf66ac4a9869f09ea7425a4da0ead67a505e",
+     "date": "2003-02-17",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Satellite image of Israel in January 2003.jpg” by Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Satellite_image_of_Israel_in_January_2003.jpg",
+     "retrieved_at": "2026-12-28T17:54:22+00:00"
+    }
+   ],
+   "rejected": [
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Beirut skyline, Beirut, Lebanon.jpg",
+     "title": "Beirut skyline, Beirut, Lebanon.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Lebanon PA.JPG",
+     "title": "Lebanon PA.JPG",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "event_photo_too_old:2006"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Lebanon mountains from near Maqial el Qalaa.jpg",
+     "title": "Lebanon mountains from near Maqial el Qalaa.jpg",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "event_photo_too_old:2009"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Pano Baalbek 1.jpg",
+     "title": "Pano Baalbek 1.jpg",
+     "license": "CC BY 3.0",
+     "reasons": [
+      "too_small:2000x404",
+      "event_photo_too_old:2010"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Khiam. Nabatieh Governorate. Lebanon..jpg",
+     "title": "Khiam. Nabatieh Governorate. Lebanon..jpg",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Lebanon, Colorado.JPG",
+     "title": "Lebanon, Colorado.JPG",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2019"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Sidon Sea Castle, Sidon, Lebanon.jpg",
+     "title": "Sidon Sea Castle, Sidon, Lebanon.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:View from Sidon's Sea Castle, Sidon, Lebanon.jpg",
+     "title": "View from Sidon's Sea Castle, Sidon, Lebanon.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Sidon Sea Castle, Mediterranean Sea, Sidon, Lebanon.jpg",
+     "title": "Sidon Sea Castle, Mediterranean Sea, Sidon, Lebanon.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:A sunset on the Mediterranean sea, Pigeon Rocks, Beirut, Lebanon.jpg",
+     "title": "A sunset on the Mediterranean sea, Pigeon Rocks, Beirut, Lebanon.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:The Citadel of Raymond de Saint-Gilles, skyline of Tripoli, Lebanon.jpg",
+     "title": "The Citadel of Raymond de Saint-Gilles, skyline of Tripoli, Lebanon.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Bsharri (Becharre, Bsharre) village, Kadisha Valley, Lebanon.jpg",
+     "title": "Bsharri (Becharre, Bsharre) village, Kadisha Valley, Lebanon.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Beirut Corniche, Beirut, Lebanon.jpg",
+     "title": "Beirut Corniche, Beirut, Lebanon.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:92e89166-547d-46ac-8cc0-8b9c29fd9c71",
+     "title": "Funeral U.S. marine killed Lebanon",
+     "license": "CC0",
+     "reasons": [
+      "graphic:killed",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:a24073bb-6845-4f66-9476-29581d838348",
+     "title": "Funeral U.S. marine killed Lebanon",
+     "license": "CC0",
+     "reasons": [
+      "graphic:killed",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:a331f1fb-da1f-42e0-868b-6a1ebcb20c02",
+     "title": "Funeral U.S. marine killed Lebanon",
+     "license": "CC0",
+     "reasons": [
+      "graphic:killed",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:80dd00c7-0aba-48aa-b909-bfe8642cd373",
+     "title": "Funeral U.S. marine killed Lebanon",
+     "license": "CC0",
+     "reasons": [
+      "graphic:killed",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:d4459507-ad2d-4190-8468-d78c45e36557",
+     "title": "Funeral U.S. marine killed Lebanon",
+     "license": "CC0",
+     "reasons": [
+      "graphic:killed",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:ac384e81-08b7-47e9-bd27-dbcb77f4d16d",
+     "title": "Mount Lebanon Shaker Society",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:ade6cebe-5186-4f69-a419-7989d74816ce",
+     "title": "Israel Palestine. The eternal cycle of violence.",
+     "license": "PDM",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:2549c39e-d3c2-4002-8346-5bda95886a34",
+     "title": "Smoke billows from fires in Turkey",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:7873da04-f2f2-4fb7-8e1f-fefbce7e77a3",
+     "title": "Monsieur Johnny Khoury (khoury = curé)",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:847c0d7f-852b-4c58-a6ae-aff62c066e23",
+     "title": "Halloween at Cedars of Lebanon State Park in Tennessee",
+     "license": "PDM",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:243f224b-4901-4517-a581-5d4c5ec8316b",
+     "title": "Halloween at Cedars of Lebanon State Park in Tennessee",
+     "license": "PDM",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:24cfebbf-b506-49cb-aa6b-4b30e12347c8",
+     "title": "Oregon Guard Honors Veterans in Albany",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:6dbc5b93-a566-4f46-918e-c7f1d92236e4",
+     "title": "221027-Z-AL508-1058",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:46c4c5bd-6971-403b-9f21-dfca51405964",
+     "title": "Scent",
+     "license": "CC0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:51d36ba9-2702-4c01-93cd-68ae819b300a",
+     "title": "Bell AH-1 Cobra",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:2ee59b65-9020-4846-9296-8ce9e5f56cf6",
+     "title": "Forest-like",
+     "license": "CC0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:4e6c9f87-9c6a-4190-8f05-a207b6b0200a",
+     "title": "BOOK OF CONDOLENCE",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:6cf79356-a4d0-49a3-8d8a-0a9b47952661",
+     "title": "BOOK OF CONDOLENCE",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:5410440e-20eb-4e72-b286-1abf0b92584e",
+     "title": "BOOK OF CONDOLENCE",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:3b39f61b-08d7-40ce-9467-74c435769850",
+     "title": "BOOK OF CONDOLENCE",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Satellite image of Israel in January 2003.jpg",
+     "title": "Satellite image of Israel in January 2003.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2003"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Часовая башня султана Абдул Хамида II - panoramio.jpg",
+     "title": "Часовая башня султана Абдул Хамида II - panoramio.jpg",
+     "license": "CC BY 3.0",
+     "reasons": [
+      "event_photo_too_old:2012"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Beirut skyline, Beirut, Lebanon.jpg",
+     "title": "Beirut skyline, Beirut, Lebanon.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Bird flu warning sign in Israel.jpg",
+     "title": "Bird flu warning sign in Israel.jpg",
+     "license": "Attribution",
+     "reasons": [
+      "license:unrecognised or restrictive licence",
+      "event_photo_too_old:2006"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Mine warning in Israel.JPG",
+     "title": "Mine warning in Israel.JPG",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "event_photo_too_old:2012"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Warning sign in Palestine.jpg",
+     "title": "Warning sign in Palestine.jpg",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "event_photo_too_old:2012"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Fishing warning sign Israel.JPG",
+     "title": "Fishing warning sign Israel.JPG",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "event_photo_too_old:2012"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Israel-Syria Early Warning Monitoring Stations.png",
+     "title": "Israel-Syria Early Warning Monitoring Stations.png",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:1998"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Warning crossing camels Israel.JPG",
+     "title": "Warning crossing camels Israel.JPG",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "event_photo_too_old:2012"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Israel-2013-Aerial 00-Negev-Makhtesh Ramon.jpg",
+     "title": "Israel-2013-Aerial 00-Negev-Makhtesh Ramon.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Israel-2013-Jaffa 16-Mahmoudiya Mosque.JPG",
+     "title": "Israel-2013-Jaffa 16-Mahmoudiya Mosque.JPG",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Visitor (Griselda Ramirez) Stands by Landmine Warning Sign - Near Tiberias - Galilee - Israel (5710054141).jpg",
+     "title": "Visitor (Griselda Ramirez) Stands by Landmine Warning Sign - Near Tiberias - Galilee - Israel (5710054141).jpg",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_too_old:2011"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Tsunami warning signs. Ashkelon, Israel 01.jpg",
+     "title": "Tsunami warning signs. Ashkelon, Israel 01.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2016"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Tsunami warning signs. Ashkelon, Israel 02.jpg",
+     "title": "Tsunami warning signs. Ashkelon, Israel 02.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2016"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Landmine warning signs in Israel.jpg",
+     "title": "Landmine warning signs in Israel.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2018"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Satellite image of Israel in January 2003.jpg",
+     "title": "Satellite image of Israel in January 2003.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2003"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Israel Aerial Ropeway Masada BW 1.jpg",
+     "title": "Israel Aerial Ropeway Masada BW 1.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Oxalis-pes-caprae-16-Zachi-Evenor.jpg",
+     "title": "Oxalis-pes-caprae-16-Zachi-Evenor.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2009"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Jaffa Clock Tower, Juli 2011.jpg",
+     "title": "Jaffa Clock Tower, Juli 2011.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2011"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Israel-2013-Aerial 21-Masada.jpg",
+     "title": "Israel-2013-Aerial 21-Masada.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "graphic:dead",
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Flag-of-Israel-4-Zachi-Evenor.jpg",
+     "title": "Flag-of-Israel-4-Zachi-Evenor.jpg",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "not_a_photo:flag of",
+      "event_photo_too_old:2015"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:David Ben-Gurion (D597-087).jpg",
+     "title": "David Ben-Gurion (D597-087).jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:1960"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Gaza envelope after coordinated surprise offensive on Israel, October 2023 (KBG GPO05).jpg",
+     "title": "Gaza envelope after coordinated surprise offensive on Israel, October 2023 (KBG GPO05).jpg",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "graphic:massacre"
+     ]
+    }
+   ]
+  }
+ }
+}
