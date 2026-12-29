@@ -1,0 +1,205 @@
+{
+ "summary": {
+  "run_id": "20261229T154613Z",
+  "fmt": "short",
+  "dry_run": false,
+  "started": "2026-12-29T15:46:14+00:00",
+  "produced": [
+   {
+    "format": "short",
+    "title": "Putin Confirms Russian Missile Entered Finnish Airspace #Shorts",
+    "cluster_ids": [
+     "f114ccef0c"
+    ],
+    "signature": [
+     "accident",
+     "admit",
+     "airspace",
+     "crossed",
+     "cruise",
+     "ent:nato",
+     "ent:putin",
+     "ent:russia",
+     "entered",
+     "finland",
+     "finnish",
+     "incident",
+     "incursion",
+     "missile",
+     "near-apology",
+     "putin",
+     "rare",
+     "really",
+     "russian",
+     "unintentional"
+    ],
+    "entities": [
+     "russia",
+     "putin",
+     "nato"
+    ],
+    "claims": {
+     "confirmed": 3,
+     "reported": 1,
+     "unverified": 0
+    },
+    "manifest": "manifest_short_f114ccef0c.json",
+    "status": "uploaded",
+    "video_id": "5uAyRYul_io",
+    "url": "https://youtu.be/5uAyRYul_io",
+    "privacy": "public",
+    "duration": 34.666667,
+    "file": "short_f114ccef0c.mp4"
+   }
+  ],
+  "skipped": [],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 15,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 5,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 0,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 6,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 27,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 10,
+    "error": null
+   },
+   "sky_world": {
+    "items": 1,
+    "error": null
+   },
+   "un_news": {
+    "items": 6,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 20,
+    "error": null
+   },
+   "iaea": {
+    "items": 0,
+    "error": null
+   },
+   "eu_council": {
+    "items": 0,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 0,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 3,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ReadTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Read timed out. (read timeout=20)"
+   }
+  },
+  "radar_only": []
+ },
+ "manifests": {
+  "manifest_short_f114ccef0c.json": {
+   "run_id": "20261229T154613Z",
+   "title": "Putin Confirms Russian Missile Entered Finnish Airspace",
+   "used": [
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "Putin V 2026 08 10.png",
+     "creator": "Пресс-служба Президента России",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "share_alike": false,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Putin_V_2026_08_10.png",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Putin_V_2026_08_10.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "25757de14acbcd2ba32b793a122a4b42cf749ba67e9a55a42a37631faadea3e8",
+     "date": "2026-08-10",
+     "restrictions": null,
+     "credit_short": "Archive photo: Пресс-служба Президента… / CC BY 4.0",
+     "credit_full": "“Putin V 2026 08 10.png” by Пресс-служба Президента России — CC BY 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Putin_V_2026_08_10.png",
+     "retrieved_at": "2026-12-29T15:50:36+00:00"
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "title": "Владимир Путин (08-03-2024) (cropped) (higher res) 2.jpg",
+     "creator": "Пресс-служба Президента РФ",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "share_alike": false,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9F%D1%83%D1%82%D0%B8%D0%BD_(08-03-2024)_(cropped)_(higher_res)_2.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9F%D1%83%D1%82%D0%B8%D0%BD_%2808-03-2024%29_%28cropped%29_%28higher_res%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "cd6ed777ff1852eda8a0652458387063f75ae41e4348868881a4e7cc37f97a77",
+     "date": "2024-03-08",
+     "restrictions": null,
+     "credit_short": "Archive photo: Пресс-служба Президента РФ / CC BY 4.0",
+     "credit_full": "“Владимир Путин (08-03-2024) (cropped) (higher res) 2.jpg” by Пресс-служба Президента РФ — CC BY 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9F%D1%83%D1%82%D0%B8%D0%BD_(08-03-2024)_(cropped)_(higher_res)_2.jpg",
+     "retrieved_at": "2026-12-29T15:51:30+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "Flag of the Russian Soviet Federative Socialist Republic (1954–1991).svg",
+     "creator": "Pianist",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Russian_Soviet_Federative_Socialist_Republic_(1954%E2%80%931991).svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Flag_of_the_Russian_Soviet_Federative_Socialist_Republic_%281954%E2%80%931991%29.svg/3840px-Flag_of_the_Russian_Soviet_Federative_Socialist_Republic_%281954%E2%80%931991%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "2c5e52dd41929c593beefb3c1dfc9ffe29d36431a124ea0e642251388ac510e5",
+     "date": "1954-01-07",
+     "restrictions": "communist|insignia",
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of the Russian Soviet Federative Socialist Republic (1954–1991).svg” by Pianist — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_the_Russian_Soviet_Federative_Socialist_Republic_(1954%E2%80%931991).svg",
+     "retrieved_at": "2026-12-29T15:53:24+00:00"
+    }
+   ],
+   "rejected": [
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Russia 87.74494E 66.20034N.jpg",
+     "title": "Russia 87.74494E 66.20034N.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2016"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Kremlin Moscow.jpg",
+     "title": "Kremlin Moscow.jpg",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_too_old:2012"
+     ]
+    }
+   ]
+  }
+ }
+}
