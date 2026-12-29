@@ -1972,6 +1972,46 @@
    "privacy": "public",
    "ts": "2026-12-29T01:43:28+00:00",
    "id": "1798508608-28"
+  },
+  {
+   "format": "short",
+   "title": "Putin Confirms Russian Missile Entered Finnish Airspace #Shorts",
+   "cluster_ids": [
+    "5edc148e2d"
+   ],
+   "signature": [
+    "admit",
+    "confirm",
+    "crossed",
+    "ent:putin",
+    "ent:russia",
+    "ent:ukraine",
+    "entered",
+    "finland",
+    "kill",
+    "missile",
+    "putin",
+    "russian",
+    "strike",
+    "ukraine"
+   ],
+   "entities": [
+    "russia",
+    "putin",
+    "ukraine"
+   ],
+   "claims": {
+    "confirmed": 2,
+    "reported": 2,
+    "unverified": 0
+   },
+   "manifest": "manifest_short_5edc148e2d.json",
+   "status": "uploaded",
+   "video_id": "68WTiDvYcsI",
+   "url": "https://youtu.be/68WTiDvYcsI",
+   "privacy": "public",
+   "ts": "2026-12-29T02:56:45+00:00",
+   "id": "1798513005-29"
   }
  ]
 }
