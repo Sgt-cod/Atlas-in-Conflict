@@ -1,0 +1,1419 @@
+{
+ "summary": {
+  "run_id": "20261229T004906Z",
+  "fmt": "long",
+  "dry_run": false,
+  "started": "2026-12-29T00:49:07+00:00",
+  "produced": [
+   {
+    "format": "long",
+    "title": "Daily world briefing: Putin Confirms Cruise Missile Entered… | US Precision Strikes Reported on…",
+    "cluster_ids": [
+     "5edc148e2d",
+     "3843c974d6",
+     "3b8a9c66ad",
+     "203114242f"
+    ],
+    "signature": [
+     "across",
+     "action",
+     "admit",
+     "aftermath",
+     "airstrike",
+     "albanese",
+     "all",
+     "alleged",
+     "another",
+     "attack",
+     "auku",
+     "australia",
+     "call",
+     "charged",
+     "chip",
+     "claim",
+     "come",
+     "concern",
+     "condemn",
+     "condemnation",
+     "condemning",
+     "confirm",
+     "convinced",
+     "crossed",
+     "cuba",
+     "cuban",
+     "damage",
+     "defend",
+     "defiance",
+     "destruction",
+     "did",
+     "direct",
+     "do",
+     "doesnt",
+     "domestic",
+     "donald",
+     "drone",
+     "end",
+     "ent:france",
+     "ent:macron",
+     "ent:putin",
+     "ent:russia",
+     "ent:trump",
+     "ent:ukraine",
+     "ent:united_kingdom",
+     "ent:united_states",
+     "entered",
+     "everyone",
+     "expert",
+     "explosion",
+     "expresse",
+     "far",
+     "felt",
+     "finished",
+     "finland",
+     "five",
+     "florida",
+     "frank",
+     "gardner",
+     "glimmer",
+     "go",
+     "hasnt",
+     "havana",
+     "hope",
+     "illegal",
+     "international",
+     "key",
+     "kill",
+     "know",
+     "launched",
+     "law",
+     "leader",
+     "megaspeed",
+     "military",
+     "missile",
+     "now",
+     "nowhere",
+     "photo",
+     "planned",
+     "posed",
+     "predominantly",
+     "protest",
+     "putin",
+     "rallie",
+     "react",
+     "reaction",
+     "rejoice",
+     "russian",
+     "saw",
+     "see",
+     "site",
+     "so",
+     "speech",
+     "strike",
+     "struck",
+     "support",
+     "takeaway",
+     "threat",
+     "transfer",
+     "trump",
+     "uk",
+     "ukraine",
+     "violate",
+     "vows",
+     "want",
+     "war",
+     "way",
+     "what",
+     "why",
+     "without",
+     "witnesse",
+     "woke",
+     "world"
+    ],
+    "entities": [
+     "russia",
+     "putin",
+     "ukraine",
+     "united_states",
+     "france",
+     "trump",
+     "united_states",
+     "trump",
+     "united_states",
+     "trump",
+     "united_kingdom",
+     "macron"
+    ],
+    "claims": {
+     "confirmed": 3,
+     "reported": 18,
+     "unverified": 0
+    },
+    "manifest": "manifest_long_5edc148e2d.json",
+    "status": "uploaded",
+    "video_id": "zt4X16YIUL8",
+    "url": "https://youtu.be/zt4X16YIUL8",
+    "privacy": "public",
+    "duration": 297.416667,
+    "file": "long_20261229T004906Z.mp4"
+   }
+  ],
+  "skipped": [
+   {
+    "cluster": "b6bc73c4c1",
+    "headline": "World: Lives on the line as health funding falls short across the Eastern Mediterranean Region",
+    "reason": "script failed validation after retries: ['scene 2: photo needs entity_ids or search_terms', 'scene 4: photo needs entity_ids or search_terms']"
+   }
+  ],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 14,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 2,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 0,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 7,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 30,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 10,
+    "error": null
+   },
+   "sky_world": {
+    "items": 5,
+    "error": null
+   },
+   "un_news": {
+    "items": 5,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 20,
+    "error": null
+   },
+   "iaea": {
+    "items": 0,
+    "error": null
+   },
+   "eu_council": {
+    "items": 0,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 0,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 2,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ReadTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Read timed out. (read timeout=20)"
+   }
+  },
+  "radar_only": [
+   "Scott Adkins And Dolph Lundgren R - Rated Action Movie Is One Of Netflix Biggest Streaming Hits",
+   "US airstrikes on Cuba draw condemnation and legal questions",
+   "US airstrikes on Cuba draw condemnation and legal questions",
+   "US airstrikes on Cuba draw condemnation and legal questions",
+   "No Deal In Sight : Iran Rejects  Meaningles US Outreach As Trump Concedes War Was  Unpopular  "
+  ]
+ },
+ "manifests": {
+  "manifest_long_5edc148e2d.json": {
+   "run_id": "20261229T004906Z",
+   "title": "Putin Confirms Cruise Missile Entered Finnish Airspace",
+   "used": [
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "Putin V 2026 08 10.png",
+     "creator": "Пресс-служба Президента России",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "share_alike": false,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Putin_V_2026_08_10.png",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Putin_V_2026_08_10.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "25757de14acbcd2ba32b793a122a4b42cf749ba67e9a55a42a37631faadea3e8",
+     "date": "2026-08-10",
+     "restrictions": null,
+     "credit_short": "Archive photo: Пресс-служба Президента… / CC BY 4.0",
+     "credit_full": "“Putin V 2026 08 10.png” by Пресс-служба Президента России — CC BY 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Putin_V_2026_08_10.png",
+     "retrieved_at": "2026-12-29T00:53:04+00:00"
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "title": "Putin V 2026 08 10.png",
+     "creator": "Пресс-служба Президента России",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "share_alike": false,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Putin_V_2026_08_10.png",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Putin_V_2026_08_10.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "25757de14acbcd2ba32b793a122a4b42cf749ba67e9a55a42a37631faadea3e8",
+     "date": "2026-08-10",
+     "restrictions": null,
+     "credit_short": "Archive photo: Пресс-служба Президента… / CC BY 4.0",
+     "credit_full": "“Putin V 2026 08 10.png” by Пресс-служба Президента России — CC BY 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Putin_V_2026_08_10.png",
+     "retrieved_at": "2026-12-29T00:53:31+00:00"
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "title": "Kremlin Moscow.jpg",
+     "creator": "Pavel Kazachkov",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "share_alike": false,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Kremlin_Moscow.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Kremlin_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "dfcd4e7f84a9cc0a3de116b9167c88cab6a91a168f28f952da2f5bdf3e33fdf9",
+     "date": "2012-12-17 17:28:03",
+     "restrictions": null,
+     "credit_short": "Archive photo: Pavel Kazachkov / CC BY 2.0",
+     "credit_full": "“Kremlin Moscow.jpg” by Pavel Kazachkov — CC BY 2.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Kremlin_Moscow.jpg",
+     "retrieved_at": "2026-12-29T00:55:02+00:00"
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "title": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+     "creator": "Daniel Torok",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025)_(3x4).jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "3ea92dd5f55095504c88c7edf0919c8c94029497d15269750a075a5f25f6ce7e",
+     "date": "2025-06-02",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg” by Daniel Torok — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025)_(3x4).jpg",
+     "retrieved_at": "2026-12-29T00:58:51+00:00"
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "Lower Manhattan from Governors Island with a fishing boat (46294p).jpg",
+     "creator": "Rhododendrites",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_(46294p).jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_%2846294p%29.jpg/3840px-Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_%2846294p%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "b78abb142fd66e25f2e32482ac4f6c14404457cec422cb0fedcc6edc39041ef1",
+     "date": "2021-10-24 15:44:54",
+     "restrictions": null,
+     "credit_short": "Archive photo: Rhododendrites / CC BY-SA 4.0",
+     "credit_full": "“Lower Manhattan from Governors Island with a fishing boat (46294p).jpg” by Rhododendrites — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_(46294p).jpg",
+     "retrieved_at": "2026-12-29T01:04:12+00:00"
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "title": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+     "creator": "Daniel Torok",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025)_(3x4).jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "3ea92dd5f55095504c88c7edf0919c8c94029497d15269750a075a5f25f6ce7e",
+     "date": "2025-06-02",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg” by Daniel Torok — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025)_(3x4).jpg",
+     "retrieved_at": "2026-12-29T01:04:45+00:00"
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "title": "Lower Manhattan from Governors Island with a fishing boat (46294p).jpg",
+     "creator": "Rhododendrites",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_(46294p).jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_%2846294p%29.jpg/3840px-Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_%2846294p%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "b78abb142fd66e25f2e32482ac4f6c14404457cec422cb0fedcc6edc39041ef1",
+     "date": "2021-10-24 15:44:54",
+     "restrictions": null,
+     "credit_short": "Archive photo: Rhododendrites / CC BY-SA 4.0",
+     "credit_full": "“Lower Manhattan from Governors Island with a fishing boat (46294p).jpg” by Rhododendrites — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_(46294p).jpg",
+     "retrieved_at": "2026-12-29T01:06:26+00:00"
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "City Lights of the United States 2012.jpg",
+     "creator": "NASA Earth Observatory",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:City_Lights_of_the_United_States_2012.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/City_Lights_of_the_United_States_2012.jpg/3840px-City_Lights_of_the_United_States_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "cac1ee1e3d6f822acaa95110095c6c4da8d7b46d5c710de4bd004b4e5907df5b",
+     "date": "2012-12-05",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“City Lights of the United States 2012.jpg” by NASA Earth Observatory — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:City_Lights_of_the_United_States_2012.jpg",
+     "retrieved_at": "2026-12-29T01:11:38+00:00"
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "title": "Palace of Westminster from the dome on Methodist Central Hall.jpg",
+     "creator": "Colin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg/3840px-Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "e0d7d84437f176901250b041ed2987eac22addfb0ed1cdcc73ddf7469a19575f",
+     "date": "2014-09-21 16:12:35",
+     "restrictions": null,
+     "credit_short": "Archive photo: Colin / CC BY-SA 4.0",
+     "credit_full": "“Palace of Westminster from the dome on Methodist Central Hall.jpg” by Colin — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg",
+     "retrieved_at": "2026-12-29T01:12:05+00:00"
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "title": "Paris from the Arc de Triomphe, 17 October 2019.jpg",
+     "creator": "Pierre Blaché from Paris, France",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Paris_from_the_Arc_de_Triomphe,_17_October_2019.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Paris_from_the_Arc_de_Triomphe%2C_17_October_2019.jpg/3840px-Paris_from_the_Arc_de_Triomphe%2C_17_October_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "480b369226058c01a19c709f49820b8cbe7fdac70700daf9cf4f52a6333eb104",
+     "date": "Taken on 17 October 2019",
+     "restrictions": null,
+     "credit_short": "Archive photo (CC0)",
+     "credit_full": "“Paris from the Arc de Triomphe, 17 October 2019.jpg” by Pierre Blaché from Paris, France — CC0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Paris_from_the_Arc_de_Triomphe,_17_October_2019.jpg",
+     "retrieved_at": "2026-12-29T01:12:32+00:00"
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "title": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+     "creator": "Daniel Torok",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025)_(3x4).jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "3ea92dd5f55095504c88c7edf0919c8c94029497d15269750a075a5f25f6ce7e",
+     "date": "2025-06-02",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg” by Daniel Torok — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025)_(3x4).jpg",
+     "retrieved_at": "2026-12-29T01:13:20+00:00"
+    },
+    {
+     "scene": 6,
+     "provider": "commons",
+     "title": "Lower Manhattan from Governors Island with a fishing boat (46294p).jpg",
+     "creator": "Rhododendrites",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_(46294p).jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_%2846294p%29.jpg/3840px-Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_%2846294p%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "b78abb142fd66e25f2e32482ac4f6c14404457cec422cb0fedcc6edc39041ef1",
+     "date": "2021-10-24 15:44:54",
+     "restrictions": null,
+     "credit_short": "Archive photo: Rhododendrites / CC BY-SA 4.0",
+     "credit_full": "“Lower Manhattan from Governors Island with a fishing boat (46294p).jpg” by Rhododendrites — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_(46294p).jpg",
+     "retrieved_at": "2026-12-29T01:13:45+00:00"
+    }
+   ],
+   "rejected": [
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:United States - Location Map (2013) - USA - UNOCHA.svg",
+     "title": "United States - Location Map (2013) - USA - UNOCHA.svg",
+     "license": "CC BY 3.0",
+     "reasons": [
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:5c22d1c9-d486-4320-839d-f8fc558345ee",
+     "title": "Norfolk Virginia - Ghost Signs - The House of Hofflin - Sailors Suits Made to Order - Gold Medal Flour - United States",
+     "license": "PDM",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:4e0fb8c0-2f54-4615-8065-bbd630f4b031",
+     "title": "Office, Battleship USS Missouri Memorial, Pearl Harbor, Honolulu, HI",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "context_blocklist:memorial",
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:c2cdc98e-6d5b-4fdd-8a5d-4d25c7cd2cf4",
+     "title": "Battleship USS Missouri Memorial, Pearl Harbor, Honolulu, HI",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "context_blocklist:memorial",
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:14449dae-3dc7-4672-ab48-b900d8b7609b",
+     "title": "Battleship USS Missouri Memorial, Pearl Harbor, Honolulu, HI",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "context_blocklist:memorial",
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:9b2766c7-a96b-4dc8-8d7d-3e91c762c44c",
+     "title": "Restoration Work, Battleship USS Missouri Memorial, Pearl Harbor, Honolulu, HI",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "context_blocklist:memorial",
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:5ced81d8-b881-4c00-b95e-025161d51985",
+     "title": "Legal Office, Battleship USS Missouri Memorial, Pearl Harbor, Honolulu, HI",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "context_blocklist:memorial",
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:996ea2f2-e8ef-4bf4-88dc-7ef16d249ad0",
+     "title": "Battleship USS Missouri Memorial, Pearl Harbor, Honolulu, HI",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "context_blocklist:memorial",
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:917ce785-2d76-4e0b-a12b-3314827ffe37",
+     "title": "Battleship USS Missouri Memorial, Pearl Harbor, Honolulu, HI",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "context_blocklist:memorial",
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:31ce470c-5a7a-44c7-a1e4-449f513c1661",
+     "title": "USS Arizona Memorial from Battleship USS Missouri Memorial, Pearl Harbor, Honolulu, HI",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "context_blocklist:memorial",
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:fc928f86-7845-49df-be99-6f5dbf3669c8",
+     "title": "Officers Wardroom, Battleship USS Missouri Memorial, Pearl Harbor, Honolulu, HI",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "context_blocklist:memorial",
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:e9efff44-90bd-44d0-bfe2-3504d8f67bbd",
+     "title": "Teakwood Inn Sign, Battleship USS Missouri Memorial, Pearl Harbor, Honolulu, HI",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "context_blocklist:memorial",
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:e8043878-2148-4a87-a374-054ea10c074b",
+     "title": "Library, Battleship USS Missouri Memorial, Pearl Harbor, Honolulu, HI",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "context_blocklist:memorial",
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:3a5f7214-c05f-4f08-a283-fa920539e33a",
+     "title": "Navigation Center, Battleship USS Missouri Memorial, Pearl Harbor, Honolulu, HI",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "context_blocklist:memorial",
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:1425a4d4-859d-472e-b844-9955adadce29",
+     "title": "Computer Center, Battleship USS Missouri Memorial, Pearl Harbor, Honolulu, HI",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "context_blocklist:memorial",
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:b4060ca6-3227-4253-952a-fae02ab13ff1",
+     "title": "Battleship USS Missouri Memorial, Pearl Harbor, Honolulu, HI",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "context_blocklist:memorial",
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:fc94744a-74fe-421d-aa5e-58ed8ce57548",
+     "title": "Lockheed Martin F-35C Lightning II (BuNo 169601) (with VMFA-314 at Miramar NAS) and McDonnell Douglas (now Boeing) F/A-1",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:f17fb127-057d-43ba-83cc-a273c678fba3",
+     "title": "Lockheed Martin F-35C Lightning II (BuNo 169601) (with VMFA-314 at Miramar NAS) and McDonnell Douglas (now Boeing) F/A-1",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:43764c02-5691-4c90-847b-2e4189481c6a",
+     "title": "Lockheed Martin F-35C Lightning II (BuNo 169601) (with VMFA-314 at Miramar NAS) and McDonnell Douglas F/A-18A-15-MC Horn",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:cef13739-cdda-412e-ae5b-4ed29aa30f4b",
+     "title": "Lockheed Martin F-35C 'Lightning II' (BuNo 169601) (with VMFA-314 at Miramar NAS)",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:63abc31d-cfac-4820-a7f2-8b50e4eb4390",
+     "title": "Lockheed Martin F-35C Lightning II (BuNo 169601) (with VMFA-314 at Miramar NAS) and McDonnell Douglas (now Boeing) F/A-1",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:9dd50273-e252-4fec-a7ab-450d27a22a7a",
+     "title": "Lockheed Martin F-35C Lightning II (BuNo 169601) (with VMFA-314 at Miramar NAS) and McDonnell Douglas (now Boeing) F/A-1",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:d2e8dea7-6502-4d52-bef3-8f862bbf043f",
+     "title": "Lockheed Martin F-35C Lightning II (BuNo 169601) (with VMFA-314 at Miramar NAS) and McDonnell Douglas (now Boeing) F/A-1",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:50299150-8e15-49f1-8a0a-0cc4d917bd45",
+     "title": "McDonnell Douglas F-15E-63-MC Strike Eagle ‘00-3002 / LN’",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:d7184bc2-828f-485c-b949-c17ac41dfe66",
+     "title": "McDonnell Douglas F-15E-52-MC Strike Eagle ‘91-331 / LN’ (91-0331)",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:3365b0ac-d9b7-477c-a775-057295ef3a62",
+     "title": "McDonnell Douglas F-15E-48-MC Strike Eagle ‘89-505 / SJ’ (89-0505)",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:93aaf88b-ca86-4b71-a305-d88553d1fc0c",
+     "title": "Winter Strike 22",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:52a2ed01-52cf-4d2d-a772-67dfae903cc4",
+     "title": "Minnesota National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:9604196e-765a-4013-aa32-afa961b31146",
+     "title": "Massachusetts National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:40f3d607-95ea-4c6c-a0f3-ccaf1c1216c0",
+     "title": "Iowa and Texas National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:74a4fe7e-a1ea-4714-902c-7695adde3d00",
+     "title": "Whiteman Air Force Base - Personnel",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:United States - Location Map (2013) - USA - UNOCHA.svg",
+     "title": "United States - Location Map (2013) - USA - UNOCHA.svg",
+     "license": "CC BY 3.0",
+     "reasons": [
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:36c5b26c-8f42-4f23-b53a-0b30fb904ef5",
+     "title": "Free Julian Assange",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:6aaa503a-b9f3-4dbe-a106-c66375443495",
+     "title": "Noam Chomsky quotation on Julian Assange",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:cb275990-6723-4aee-a9b8-de63833663c2",
+     "title": "Justice and Democracy for Nicaragua.",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:3a2dbf1b-b935-4404-a3dc-8a0356b72924",
+     "title": "The key of return",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:f0e81c4e-5506-41df-9895-2182fc5ea296",
+     "title": "ClimateStrike-210924-4-59494",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:a7964159-363c-47e7-b044-5ad175c3b5a9",
+     "title": "ClimateStrike-210924-4-59119",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:43e07342-2443-46c4-8aa4-08e397dc9cf4",
+     "title": "When will the BBC interview Peace Now demonstrators?",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:ba8fde53-bca8-41c2-b457-1ffdf5597b5c",
+     "title": "Protest: Fight for our Right to Abortion",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:2559400d-b183-4c06-bcd7-b6bb815577d6",
+     "title": "Protesting against the occupation outside London's US embassy",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:52dddc65-0408-4dee-922c-59a295c6f0fa",
+     "title": "Jews Protest in Solidarity with Palestine #1",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:fc573f0e-9509-4e4a-be8a-e75829aa09e2",
+     "title": "Freedom for Palestine",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:fdbe214d-2764-45fa-a166-7e64a9c01885",
+     "title": "Rest in Power Shireen",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:7e153ec1-5396-4833-bdc4-f7e895a275ce",
+     "title": "Assange extradition endangers Assange's life and free speech",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:0e0370f4-fc43-4b5f-8dcf-9ad816a3cc8e",
+     "title": "The CIA considered killing Julian Assange",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:012aafee-0da7-488d-9443-2b67e9d032d5",
+     "title": "Protesting US support for Israel's occupation and apartheid regime",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:376bf586-44bf-4813-a2e2-05c4cfa362a2",
+     "title": "Ohio National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:c774c20b-7908-4dff-94c4-5ed9d0292b26",
+     "title": "Pigeon Point Lighthouse",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:7df36c93-ee62-44a8-a7b3-3b3e6eb6ec93",
+     "title": "Washington National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:ff03b69a-2f28-4c38-9380-ce2fcfff5338",
+     "title": "Jail the war criminals ! Free Assange.",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:7edc0443-a83d-4488-a071-d1201e8888bd",
+     "title": "The road to Belmarsh Prison",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "openverse",
+     "key": "openverse:4260366e-ced9-48ea-bcd5-5ed9b69be8c3",
+     "title": "Defense strategy for every civilized state is to put pressure on Russia to restore peace - address by the President of U",
+     "license": "CC0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:United States - Location Map (2013) - USA - UNOCHA.svg",
+     "title": "United States - Location Map (2013) - USA - UNOCHA.svg",
+     "license": "CC BY 3.0",
+     "reasons": [
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:National Park Service 9-11 Statue of Liberty and WTC fire.jpg",
+     "title": "National Park Service 9-11 Statue of Liberty and WTC fire.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2001"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:United States Declaration of Independence.jpg",
+     "title": "United States Declaration of Independence.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:World War I veteran Joseph Ambrose, 86, at the dedication day parade for the Vietnam Veterans Memorial in 1982.jpg",
+     "title": "World War I veteran Joseph Ambrose, 86, at the dedication day parade for the Vietnam Veterans Memorial in 1982.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "context_blocklist:memorial",
+      "graphic:killed",
+      "not_a_photo:flag of",
+      "event_photo_too_old:1982"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Malcolm X NYWTS 2a.jpg",
+     "title": "Malcolm X NYWTS 2a.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:1964"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Confederate 100 Dollars.jpg",
+     "title": "Confederate 100 Dollars.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Constitution of the United States - DPLA - 9ca804144bd5965e992ae3528bc3c6a3 (page 1).jpg",
+     "title": "Constitution of the United States - DPLA - 9ca804144bd5965e992ae3528bc3c6a3 (page 1).jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:City Lights of the United States 2012.jpg",
+     "title": "City Lights of the United States 2012.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2012"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:American bison in Yellowstone National Park.jpg",
+     "title": "American bison in Yellowstone National Park.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2016"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Bodie September 2016 019.jpg",
+     "title": "Bodie September 2016 019.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2016"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Public Roads of the contiguous United States, from the 2018 TIGER GIS dataset.png",
+     "title": "Public Roads of the contiguous United States, from the 2018 TIGER GIS dataset.png",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2019"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Eastern United States Map.jpg",
+     "title": "Eastern United States Map.jpg",
+     "license": "CC0",
+     "reasons": [
+      "not_a_photo:map of"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:United States - Location Map (2013) - USA - UNOCHA.svg",
+     "title": "United States - Location Map (2013) - USA - UNOCHA.svg",
+     "license": "CC BY 3.0",
+     "reasons": [
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:National Park Service 9-11 Statue of Liberty and WTC fire.jpg",
+     "title": "National Park Service 9-11 Statue of Liberty and WTC fire.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2001"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:United States Declaration of Independence.jpg",
+     "title": "United States Declaration of Independence.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:World War I veteran Joseph Ambrose, 86, at the dedication day parade for the Vietnam Veterans Memorial in 1982.jpg",
+     "title": "World War I veteran Joseph Ambrose, 86, at the dedication day parade for the Vietnam Veterans Memorial in 1982.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "context_blocklist:memorial",
+      "graphic:killed",
+      "not_a_photo:flag of",
+      "event_photo_too_old:1982"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Malcolm X NYWTS 2a.jpg",
+     "title": "Malcolm X NYWTS 2a.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:1964"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Confederate 100 Dollars.jpg",
+     "title": "Confederate 100 Dollars.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Constitution of the United States - DPLA - 9ca804144bd5965e992ae3528bc3c6a3 (page 1).jpg",
+     "title": "Constitution of the United States - DPLA - 9ca804144bd5965e992ae3528bc3c6a3 (page 1).jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:City Lights of the United States 2012.jpg",
+     "title": "City Lights of the United States 2012.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2012"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:American bison in Yellowstone National Park.jpg",
+     "title": "American bison in Yellowstone National Park.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2016"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Bodie September 2016 019.jpg",
+     "title": "Bodie September 2016 019.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2016"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Public Roads of the contiguous United States, from the 2018 TIGER GIS dataset.png",
+     "title": "Public Roads of the contiguous United States, from the 2018 TIGER GIS dataset.png",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2019"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Eastern United States Map.jpg",
+     "title": "Eastern United States Map.jpg",
+     "license": "CC0",
+     "reasons": [
+      "not_a_photo:map of"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "commons",
+     "key": "commons:File:United States - Location Map (2013) - USA - UNOCHA.svg",
+     "title": "United States - Location Map (2013) - USA - UNOCHA.svg",
+     "license": "CC BY 3.0",
+     "reasons": [
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "commons",
+     "key": "commons:File:National Park Service 9-11 Statue of Liberty and WTC fire.jpg",
+     "title": "National Park Service 9-11 Statue of Liberty and WTC fire.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2001"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "commons",
+     "key": "commons:File:United States Declaration of Independence.jpg",
+     "title": "United States Declaration of Independence.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "commons",
+     "key": "commons:File:World War I veteran Joseph Ambrose, 86, at the dedication day parade for the Vietnam Veterans Memorial in 1982.jpg",
+     "title": "World War I veteran Joseph Ambrose, 86, at the dedication day parade for the Vietnam Veterans Memorial in 1982.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "context_blocklist:memorial",
+      "graphic:killed",
+      "not_a_photo:flag of",
+      "event_photo_too_old:1982"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "commons",
+     "key": "commons:File:Malcolm X NYWTS 2a.jpg",
+     "title": "Malcolm X NYWTS 2a.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:1964"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "commons",
+     "key": "commons:File:Confederate 100 Dollars.jpg",
+     "title": "Confederate 100 Dollars.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "commons",
+     "key": "commons:File:Constitution of the United States - DPLA - 9ca804144bd5965e992ae3528bc3c6a3 (page 1).jpg",
+     "title": "Constitution of the United States - DPLA - 9ca804144bd5965e992ae3528bc3c6a3 (page 1).jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "commons",
+     "key": "commons:File:City Lights of the United States 2012.jpg",
+     "title": "City Lights of the United States 2012.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2012"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "commons",
+     "key": "commons:File:American bison in Yellowstone National Park.jpg",
+     "title": "American bison in Yellowstone National Park.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2016"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "commons",
+     "key": "commons:File:Bodie September 2016 019.jpg",
+     "title": "Bodie September 2016 019.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2016"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "commons",
+     "key": "commons:File:Public Roads of the contiguous United States, from the 2018 TIGER GIS dataset.png",
+     "title": "Public Roads of the contiguous United States, from the 2018 TIGER GIS dataset.png",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2019"
+     ]
+    },
+    {
+     "scene": 6,
+     "provider": "commons",
+     "key": "commons:File:Eastern United States Map.jpg",
+     "title": "Eastern United States Map.jpg",
+     "license": "CC0",
+     "reasons": [
+      "not_a_photo:map of"
+     ]
+    }
+   ]
+  }
+ }
+}
