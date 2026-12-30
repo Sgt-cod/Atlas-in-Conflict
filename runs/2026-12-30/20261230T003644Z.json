@@ -1,0 +1,746 @@
+{
+ "summary": {
+  "run_id": "20261230T003644Z",
+  "fmt": "short",
+  "dry_run": false,
+  "started": "2026-12-30T00:36:46+00:00",
+  "produced": [
+   {
+    "format": "short",
+    "title": "UN Security Council Meets Following Reported US Strikes on Cuba #Shorts",
+    "cluster_ids": [
+     "dd7f058b0e"
+    ],
+    "signature": [
+     "attack",
+     "blow",
+     "cheer",
+     "china",
+     "condemn",
+     "condemnation",
+     "council",
+     "criticism",
+     "cuba",
+     "defend",
+     "draw",
+     "emergency",
+     "ent:russia",
+     "ent:un_security_council",
+     "ent:united_nations",
+     "ent:united_states",
+     "fierce",
+     "global",
+     "havana",
+     "international",
+     "isolated",
+     "law",
+     "meeting",
+     "member",
+     "miami",
+     "russia",
+     "security",
+     "spar",
+     "strike",
+     "tense",
+     "trade",
+     "verbal",
+     "while",
+     "widespread"
+    ],
+    "entities": [
+     "united_states",
+     "united_nations",
+     "un_security_council",
+     "russia"
+    ],
+    "claims": {
+     "confirmed": 1,
+     "reported": 5,
+     "unverified": 0
+    },
+    "manifest": "manifest_short_dd7f058b0e.json",
+    "status": "uploaded",
+    "video_id": "AuOaFaYHNTc",
+    "url": "https://youtu.be/AuOaFaYHNTc",
+    "privacy": "public",
+    "duration": 45.6,
+    "file": "short_dd7f058b0e.mp4"
+   }
+  ],
+  "skipped": [],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 19,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 5,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 0,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 4,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 24,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 10,
+    "error": null
+   },
+   "sky_world": {
+    "items": 1,
+    "error": null
+   },
+   "un_news": {
+    "items": 3,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 20,
+    "error": null
+   },
+   "iaea": {
+    "items": 0,
+    "error": null
+   },
+   "eu_council": {
+    "items": 0,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 0,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 4,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ReadTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Read timed out. (read timeout=20)"
+   }
+  },
+  "radar_only": [
+   "Russia , Ukraine to swap POWs , Zelenskiy issues warning",
+   "Russia , Ukraine to swap POWs , Zelenskiy issues warning",
+   "Ukraine braces for Russian strike as prisoner swap scheduled",
+   "Russia , Ukraine to swap POWs , Zelenskiy issues warning",
+   "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire"
+  ]
+ },
+ "manifests": {
+  "manifest_short_dd7f058b0e.json": {
+   "run_id": "20261230T003644Z",
+   "title": "UN Security Council Meets Following Reported US Strikes on Cuba",
+   "used": [
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "UN Security Council Nov 16 2023.jpg",
+     "creator": "Wikiweeki",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "share_alike": false,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:UN_Security_Council_Nov_16_2023.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/UN_Security_Council_Nov_16_2023.jpg/3840px-UN_Security_Council_Nov_16_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "959e364e806c7a0eefa34b6f2528e3c2ed3c9deb07a8459cd69705647eb0fa54",
+     "date": "2023-11-16 14:33:32",
+     "restrictions": null,
+     "credit_short": "Archive photo: Wikiweeki / CC BY 4.0",
+     "credit_full": "“UN Security Council Nov 16 2023.jpg” by Wikiweeki — CC BY 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:UN_Security_Council_Nov_16_2023.jpg",
+     "retrieved_at": "2026-12-30T00:39:58+00:00"
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "title": "A Look Of The Portsmouth Navel Shipyard From a Dock Across From It.jpg",
+     "creator": "TheTrueKittyCat",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:A_Look_Of_The_Portsmouth_Navel_Shipyard_From_a_Dock_Across_From_It.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/A_Look_Of_The_Portsmouth_Navel_Shipyard_From_a_Dock_Across_From_It.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "ebad9ab61df7dfba96a9dc3daaf24044fd080127af0ca1c46fa99fe38134b33b",
+     "date": "Taken on 13 August 2020",
+     "restrictions": null,
+     "credit_short": "Archive photo: TheTrueKittyCat / CC BY-SA 4.0",
+     "credit_full": "“A Look Of The Portsmouth Navel Shipyard From a Dock Across From It.jpg” by TheTrueKittyCat — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:A_Look_Of_The_Portsmouth_Navel_Shipyard_From_a_Dock_Across_From_It.jpg",
+     "retrieved_at": "2026-12-30T00:40:27+00:00"
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "title": "António Guterres United Nations Secretary-General in 2024 (cropped).jpg",
+     "creator": "U.S. Department of State from United States",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Ant%C3%B3nio_Guterres_United_Nations_Secretary-General_in_2024_(cropped).jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Ant%C3%B3nio_Guterres_United_Nations_Secretary-General_in_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "c4968ba21cf4a1063853d119fb1177a2a433a0eee8d9ea109a6b863a296852df",
+     "date": "2024-06-04 10:16",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“António Guterres United Nations Secretary-General in 2024 (cropped).jpg” by U.S. Department of State from United States — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Ant%C3%B3nio_Guterres_United_Nations_Secretary-General_in_2024_(cropped).jpg",
+     "retrieved_at": "2026-12-30T00:40:53+00:00"
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "title": "United States Embassy, London (cropped).png",
+     "creator": "JayG22",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:United_States_Embassy,_London_(cropped).png",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/United_States_Embassy%2C_London_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "ebff09f80313c8fea75090fb6f86904d483ba07f8d0942e0f27f0838ce70b79d",
+     "date": "2023-03-14",
+     "restrictions": null,
+     "credit_short": "Archive photo: JayG22 / CC BY-SA 4.0",
+     "credit_full": "“United States Embassy, London (cropped).png” by JayG22 — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:United_States_Embassy,_London_(cropped).png",
+     "retrieved_at": "2026-12-30T00:41:48+00:00"
+    },
+    {
+     "scene": 6,
+     "provider": "commons",
+     "title": "United States - Location Map (2013) - USA - UNOCHA.svg",
+     "creator": "UN Office for the Coordination of Humanitarian Affairs (OCHA)",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "share_alike": false,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:United_States_-_Location_Map_(2013)_-_USA_-_UNOCHA.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/United_States_-_Location_Map_%282013%29_-_USA_-_UNOCHA.svg/3840px-United_States_-_Location_Map_%282013%29_-_USA_-_UNOCHA.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "3834ca06a79988ed9329322f53b78825edc614c7e8169317a70d22f2a7e13f8b",
+     "date": "2013",
+     "restrictions": null,
+     "credit_short": "Archive photo: UN Office for the… / CC BY 3.0",
+     "credit_full": "“United States - Location Map (2013) - USA - UNOCHA.svg” by UN Office for the Coordination of Humanitarian Affairs (OCHA) — CC BY 3.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:United_States_-_Location_Map_(2013)_-_USA_-_UNOCHA.svg",
+     "retrieved_at": "2026-12-30T00:42:17+00:00"
+    }
+   ],
+   "rejected": [
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:United States - Location Map (2013) - USA - UNOCHA.svg",
+     "title": "United States - Location Map (2013) - USA - UNOCHA.svg",
+     "license": "CC BY 3.0",
+     "reasons": [
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Aerial view of the Philadelphia Naval Shipyard Reserve Basin on 19 May 1955 (80-G-668655).jpg",
+     "title": "Aerial view of the Philadelphia Naval Shipyard Reserve Basin on 19 May 1955 (80-G-668655).jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:1955"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Aker Shipyard at Naval Yard.jpg",
+     "title": "Aker Shipyard at Naval Yard.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2016"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Spanish flu in the United States, United States Navy medical Hospital corpsmen at Mare Island Naval Shipyard in 1918, from- 09-5036-043 influenza (7839561772) (cropped).jpg",
+     "title": "Spanish flu in the United States, United States Navy medical Hospital corpsmen at Mare Island Naval Shipyard in 1918, fr",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_too_old:2009"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Navy Yard, Brooklyn. New York. 1918 - NH 117794.jpg",
+     "title": "Navy Yard, Brooklyn. New York. 1918 - NH 117794.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:1918"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Tampa Shipyard, 1945.jpg",
+     "title": "Tampa Shipyard, 1945.jpg",
+     "license": "CC0",
+     "reasons": [
+      "event_photo_too_old:1945"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Baltimore Inner Harbor Skyline Night Panorama.jpg",
+     "title": "Baltimore Inner Harbor Skyline Night Panorama.jpg",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "too_small:2000x489",
+      "event_photo_too_old:2011"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:United States war-ships at Bar Harbor LCCN2007662215.tif",
+     "title": "United States war-ships at Bar Harbor LCCN2007662215.tif",
+     "license": "Public domain",
+     "reasons": [
+      "mime:image/tiff",
+      "event_photo_too_old:1904"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Bar Harbor, United States (Unsplash).jpg",
+     "title": "Bar Harbor, United States (Unsplash).jpg",
+     "license": "CC0",
+     "reasons": [
+      "event_photo_too_old:2017"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Stone Harbor, United States (Unsplash).jpg",
+     "title": "Stone Harbor, United States (Unsplash).jpg",
+     "license": "CC0",
+     "reasons": [
+      "event_photo_too_old:2016"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Inner Harbor, Baltimore, United States (Unsplash).jpg",
+     "title": "Inner Harbor, Baltimore, United States (Unsplash).jpg",
+     "license": "CC0",
+     "reasons": [
+      "event_photo_too_old:2015"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Roche Harbor, United States (Unsplash).jpg",
+     "title": "Roche Harbor, United States (Unsplash).jpg",
+     "license": "CC0",
+     "reasons": [
+      "event_photo_too_old:2016"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Lahaina Harbor, Lahaina, United States (Unsplash).jpg",
+     "title": "Lahaina Harbor, Lahaina, United States (Unsplash).jpg",
+     "license": "CC0",
+     "reasons": [
+      "event_photo_too_old:2016"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:United States Harbor Line Reference Mark.jpg",
+     "title": "United States Harbor Line Reference Mark.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2017"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:A643, Bar Harbor and Cadillac Mountain from Bar Island, Maine, United States, 2009.jpg",
+     "title": "A643, Bar Harbor and Cadillac Mountain from Bar Island, Maine, United States, 2009.jpg",
+     "license": "FAL",
+     "reasons": [
+      "license:GFDL/Free Art licences are not accepted (impractical for video)",
+      "event_photo_too_old:2009"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Remember Pearl Harbor - Flickr - United States Marine Corps Official Page.jpg",
+     "title": "Remember Pearl Harbor - Flickr - United States Marine Corps Official Page.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2011"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:United States Harbor Improvements Lake Michigan, Chicago Harbor, Sheet 38 - DPLA - 5ba7f7001adf5c7acb49dfd93ef38cf0.jpg",
+     "title": "United States Harbor Improvements Lake Michigan, Chicago Harbor, Sheet 38 - DPLA - 5ba7f7001adf5c7acb49dfd93ef38cf0.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:A643, Bar Harbor and Cadillac Mountain from Bar Island, Maine, United States, 2009 (cropped).jpg",
+     "title": "A643, Bar Harbor and Cadillac Mountain from Bar Island, Maine, United States, 2009 (cropped).jpg",
+     "license": "FAL",
+     "reasons": [
+      "license:GFDL/Free Art licences are not accepted (impractical for video)",
+      "too_small:2000x286",
+      "event_photo_too_old:2009"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:National Park Service 9-11 Statue of Liberty and WTC fire.jpg",
+     "title": "National Park Service 9-11 Statue of Liberty and WTC fire.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2001"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:United States Declaration of Independence.jpg",
+     "title": "United States Declaration of Independence.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:World War I veteran Joseph Ambrose, 86, at the dedication day parade for the Vietnam Veterans Memorial in 1982.jpg",
+     "title": "World War I veteran Joseph Ambrose, 86, at the dedication day parade for the Vietnam Veterans Memorial in 1982.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "context_blocklist:memorial",
+      "graphic:killed",
+      "not_a_photo:flag of",
+      "event_photo_too_old:1982"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Malcolm X NYWTS 2a.jpg",
+     "title": "Malcolm X NYWTS 2a.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:1964"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Confederate 100 Dollars.jpg",
+     "title": "Confederate 100 Dollars.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Constitution of the United States - DPLA - 9ca804144bd5965e992ae3528bc3c6a3 (page 1).jpg",
+     "title": "Constitution of the United States - DPLA - 9ca804144bd5965e992ae3528bc3c6a3 (page 1).jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:City Lights of the United States 2012.jpg",
+     "title": "City Lights of the United States 2012.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2012"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:American bison in Yellowstone National Park.jpg",
+     "title": "American bison in Yellowstone National Park.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2016"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Bodie September 2016 019.jpg",
+     "title": "Bodie September 2016 019.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2016"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Public Roads of the contiguous United States, from the 2018 TIGER GIS dataset.png",
+     "title": "Public Roads of the contiguous United States, from the 2018 TIGER GIS dataset.png",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2019"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Eastern United States Map.jpg",
+     "title": "Eastern United States Map.jpg",
+     "license": "CC0",
+     "reasons": [
+      "not_a_photo:map of"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:United States - Location Map (2013) - USA - UNOCHA.svg",
+     "title": "United States - Location Map (2013) - USA - UNOCHA.svg",
+     "license": "CC BY 3.0",
+     "reasons": [
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:United States Embassy in Tokyo.jpg",
+     "title": "United States Embassy in Tokyo.jpg",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_too_old:2005"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:United States Embassy in Montevideo.jpg",
+     "title": "United States Embassy in Montevideo.jpg",
+     "license": "CC0",
+     "reasons": [
+      "event_photo_too_old:2017"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:President Ronald Reagan and Nancy Reagan Honor The Victims of The Bombing of The United States Embassy in Beirut Lebanon at Andrews Air Force Base in Maryland - DPLA - f5a22232239e738977a3633da4c2dc1e.jpg",
+     "title": "President Ronald Reagan and Nancy Reagan Honor The Victims of The Bombing of The United States Embassy in Beirut Lebanon",
+     "license": "Public domain",
+     "reasons": [
+      "graphic:victim",
+      "not_a_photo:flag of",
+      "event_photo_too_old:1983"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Embassy of the United States in Dublin, 1987.jpg",
+     "title": "Embassy of the United States in Dublin, 1987.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:1987"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:The Embassy of the United States, Taipei, 1962.jpg",
+     "title": "The Embassy of the United States, Taipei, 1962.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:1962"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:United States embassy in Sanaa gate.jpg",
+     "title": "United States embassy in Sanaa gate.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Demonstrations and protests against United States recognition of Jerusalem in Tehran 032.jpg",
+     "title": "Demonstrations and protests against United States recognition of Jerusalem in Tehran 032.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "not_a_photo:flag of",
+      "event_photo_too_old:2017"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Rally in support of Ukraine in Columbus, Ohio, United States, 26 February 2022 (51906586684) - edited.jpg",
+     "title": "Rally in support of Ukraine in Columbus, Ohio, United States, 26 February 2022 (51906586684) - edited.jpg",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "not_a_photo:flag of"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:National Park Service 9-11 Statue of Liberty and WTC fire.jpg",
+     "title": "National Park Service 9-11 Statue of Liberty and WTC fire.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2001"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:United States Declaration of Independence.jpg",
+     "title": "United States Declaration of Independence.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:World War I veteran Joseph Ambrose, 86, at the dedication day parade for the Vietnam Veterans Memorial in 1982.jpg",
+     "title": "World War I veteran Joseph Ambrose, 86, at the dedication day parade for the Vietnam Veterans Memorial in 1982.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "context_blocklist:memorial",
+      "graphic:killed",
+      "not_a_photo:flag of",
+      "event_photo_too_old:1982"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Malcolm X NYWTS 2a.jpg",
+     "title": "Malcolm X NYWTS 2a.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:1964"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Confederate 100 Dollars.jpg",
+     "title": "Confederate 100 Dollars.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2008"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Constitution of the United States - DPLA - 9ca804144bd5965e992ae3528bc3c6a3 (page 1).jpg",
+     "title": "Constitution of the United States - DPLA - 9ca804144bd5965e992ae3528bc3c6a3 (page 1).jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:City Lights of the United States 2012.jpg",
+     "title": "City Lights of the United States 2012.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2012"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:American bison in Yellowstone National Park.jpg",
+     "title": "American bison in Yellowstone National Park.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2016"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Bodie September 2016 019.jpg",
+     "title": "Bodie September 2016 019.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2016"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Public Roads of the contiguous United States, from the 2018 TIGER GIS dataset.png",
+     "title": "Public Roads of the contiguous United States, from the 2018 TIGER GIS dataset.png",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2019"
+     ]
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "key": "commons:File:Eastern United States Map.jpg",
+     "title": "Eastern United States Map.jpg",
+     "license": "CC0",
+     "reasons": [
+      "not_a_photo:map of"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -2058,6 +2058,67 @@
    "privacy": "public",
    "ts": "2026-12-29T16:01:02+00:00",
    "id": "1798560062-30"
+  },
+  {
+   "format": "short",
+   "title": "UN Security Council Meets Following Reported US Strikes on Cuba #Shorts",
+   "cluster_ids": [
+    "dd7f058b0e"
+   ],
+   "signature": [
+    "attack",
+    "blow",
+    "cheer",
+    "china",
+    "condemn",
+    "condemnation",
+    "council",
+    "criticism",
+    "cuba",
+    "defend",
+    "draw",
+    "emergency",
+    "ent:russia",
+    "ent:un_security_council",
+    "ent:united_nations",
+    "ent:united_states",
+    "fierce",
+    "global",
+    "havana",
+    "international",
+    "isolated",
+    "law",
+    "meeting",
+    "member",
+    "miami",
+    "russia",
+    "security",
+    "spar",
+    "strike",
+    "tense",
+    "trade",
+    "verbal",
+    "while",
+    "widespread"
+   ],
+   "entities": [
+    "united_states",
+    "united_nations",
+    "un_security_council",
+    "russia"
+   ],
+   "claims": {
+    "confirmed": 1,
+    "reported": 5,
+    "unverified": 0
+   },
+   "manifest": "manifest_short_dd7f058b0e.json",
+   "status": "uploaded",
+   "video_id": "AuOaFaYHNTc",
+   "url": "https://youtu.be/AuOaFaYHNTc",
+   "privacy": "public",
+   "ts": "2026-12-30T01:09:57+00:00",
+   "id": "1798592997-31"
   }
  ]
 }
