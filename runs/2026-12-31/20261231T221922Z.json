@@ -1,0 +1,932 @@
+{
+ "summary": {
+  "run_id": "20261231T221922Z",
+  "fmt": "long",
+  "dry_run": false,
+  "started": "2026-12-31T22:19:23+00:00",
+  "produced": [
+   {
+    "format": "long",
+    "title": "Daily world briefing: Global Humanitarian Briefing: Aid… | Tensions Rise Over Potential US and…",
+    "cluster_ids": [
+     "f592a488b3",
+     "9e21f3aa64",
+     "bb7e4f836f",
+     "3937c7fc6b"
+    ],
+    "signature": [
+     "11",
+     "2026",
+     "24",
+     "30",
+     "31",
+     "alert",
+     "area",
+     "assessment",
+     "attack",
+     "au",
+     "bank",
+     "carrefour",
+     "changed",
+     "cholera",
+     "cluster",
+     "commune",
+     "dans",
+     "dashboard",
+     "de",
+     "death",
+     "december",
+     "decembre",
+     "deplacement",
+     "detained",
+     "detention",
+     "displacement",
+     "drought",
+     "emergency",
+     "ent:gaza",
+     "ent:iran",
+     "ent:israel",
+     "ent:jerusalem",
+     "ent:palestine",
+     "ent:tehran",
+     "ent:trump",
+     "ent:united_nations",
+     "ent:united_states",
+     "ent:west_bank",
+     "et",
+     "etc",
+     "facing",
+     "factsheet",
+     "family",
+     "flash",
+     "fresh",
+     "gaza",
+     "gedaref",
+     "goes",
+     "haiti",
+     "humanitarian",
+     "hunger",
+     "impact",
+     "iran",
+     "israel",
+     "israeli",
+     "jump",
+     "kot",
+     "large-scale",
+     "les",
+     "loaded",
+     "locked",
+     "ltc",
+     "major",
+     "msrna",
+     "multi-sector",
+     "need",
+     "nothing",
+     "oil",
+     "operational",
+     "opt",
+     "outbreak",
+     "pakistan",
+     "palestine",
+     "palestinian",
+     "palestinian-american",
+     "planning",
+     "port-au-prince",
+     "price",
+     "protection",
+     "rapid",
+     "rapport",
+     "reported",
+     "reportedly",
+     "right",
+     "sindh",
+     "situation",
+     "snapshot",
+     "still",
+     "strike",
+     "strip",
+     "sudan",
+     "telecom",
+     "telecommunication",
+     "tharparkar",
+     "trump",
+     "ukraine",
+     "umer",
+     "unhcr",
+     "unicef",
+     "violation",
+     "violence",
+     "warn",
+     "weigh",
+     "weighing",
+     "west",
+     "zambia"
+    ],
+    "entities": [
+     "united_nations",
+     "palestine",
+     "united_states",
+     "gaza",
+     "iran",
+     "trump",
+     "united_states",
+     "tehran",
+     "israel",
+     "palestine",
+     "united_states",
+     "jerusalem",
+     "palestine",
+     "gaza",
+     "west_bank",
+     "united_nations"
+    ],
+    "claims": {
+     "confirmed": 7,
+     "reported": 11,
+     "unverified": 0
+    },
+    "manifest": "manifest_long_f592a488b3.json",
+    "status": "uploaded",
+    "video_id": "l3va20B9SBA",
+    "url": "https://youtu.be/l3va20B9SBA",
+    "privacy": "public",
+    "duration": 359.625,
+    "file": "long_20261231T221922Z.mp4"
+   }
+  ],
+  "skipped": [
+   {
+    "cluster": "55aeac1f24",
+    "headline": "New Year ceasefire between Russia and Ukraine takes effect - but violations reported",
+    "reason": "script failed validation after retries: [\"scene 7: narration cites ['c3', 'c5'] (not confirmed) but has no attribution ('according to…', 'X said…')\"]"
+   },
+   {
+    "cluster": "5d65b33cf1",
+    "headline": "Middle East respiratory syndrome (MERS) - China",
+    "reason": "script failed validation after retries: ['need 5-10 scenes, got 4 — split the content into at least 5 scenes', 'total narration must be 150-300 words, got 140 — add about 20 words: give each claim 2-3 spoken sentences (what happened, who says so, why it matters) using ONLY the claims, no new facts']"
+   },
+   {
+    "cluster": "c55e80c120",
+    "headline": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
+    "reason": "script failed validation after retries: ['need 5-10 scenes, got 4 — split the content into at least 5 scenes', 'total narration must be 150-300 words, got 111 — add about 49 words: give each claim 2-3 spoken sentences (what happened, who says so, why it matters) using ONLY the claims, no new facts']"
+   }
+  ],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 26,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 4,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 1,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 5,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 38,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 5,
+    "error": null
+   },
+   "sky_world": {
+    "items": 3,
+    "error": null
+   },
+   "un_news": {
+    "items": 5,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 20,
+    "error": null
+   },
+   "iaea": {
+    "items": 2,
+    "error": null
+   },
+   "eu_council": {
+    "items": 0,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 1,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 7,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ReadTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Read timed out. (read timeout=20)"
+   }
+  },
+  "radar_only": []
+ },
+ "manifests": {
+  "manifest_long_f592a488b3.json": {
+   "run_id": "20261231T221922Z",
+   "title": "Global Humanitarian Briefing: Aid Appeals, Displacements, and Climate Impacts",
+   "used": [
+    {
+     "scene": 2,
+     "provider": "commons",
+     "title": "Flag of Palestine.svg",
+     "creator": "Orionist , previous versions by Makaristos , Mysid , etc.",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Palestine.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Palestine.svg/3840px-Flag_of_Palestine.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "f9a9ae5d75853c486e198d406a2718386cd20de350c5e5cf515ca555cb9f5b2f",
+     "date": "2010-08-14",
+     "restrictions": "insignia|noresize",
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of Palestine.svg” by Orionist , previous versions by Makaristos , Mysid , etc. — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_Palestine.svg",
+     "retrieved_at": "2026-12-31T22:29:56+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "Secretary Kerry Addresses Delegates Before Signing the COP21 Climate Change Agreement on Earth Day in New York (26514585581).jpg",
+     "creator": "U.S. Department of State from United States",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_(26514585581).jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_%2826514585581%29.jpg/3840px-Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_%2826514585581%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "deec791868128f8310e3118c4729bd57148bb19321799faa058eed025cdec581",
+     "date": "2016-04-22 09:10",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Secretary Kerry Addresses Delegates Before Signing the COP21 Climate Change Agreement on Earth Day in New York (26514585581).jpg” by U.S. Department of State from United States — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_(26514585581).jpg",
+     "retrieved_at": "2026-12-31T22:32:08+00:00"
+    },
+    {
+     "scene": 6,
+     "provider": "commons",
+     "title": "46-101-0548 Lviv Latin Cathedral RB 18.jpg",
+     "creator": "Rbrechko",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg/3840px-46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "c036bad25fe42305699e7bac3eb965d27a29568e5a4e60b024f282563855f8c2",
+     "date": "2017-01-14 16:12:40",
+     "restrictions": null,
+     "credit_short": "Archive photo: Rbrechko / CC BY-SA 4.0",
+     "credit_full": "“46-101-0548 Lviv Latin Cathedral RB 18.jpg” by Rbrechko — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:46-101-0548_Lviv_Latin_Cathedral_RB_18.jpg",
+     "retrieved_at": "2026-12-31T22:34:41+00:00"
+    },
+    {
+     "scene": 7,
+     "provider": "commons",
+     "title": "The Nyirangongo volcano, one of the most active in the Great Lakes region, erupted on Saturday, May 22, causing the displacement of populations who feared for their safety (51229714585).jpg",
+     "creator": "MONUSCO Photos",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:The_Nyirangongo_volcano,_one_of_the_most_active_in_the_Great_Lakes_region,_erupted_on_Saturday,_May_22,_causing_the_displacement_of_populations_who_feared_for_their_safety_(51229714585).jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/The_Nyirangongo_volcano%2C_one_of_the_most_active_in_the_Great_Lakes_region%2C_erupted_on_Saturday%2C_May_22%2C_causing_the_displacement_of_populations_who_feared_for_their_safety_%2851229714585%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "3b90cac069f2b40b65914fb91a4b31b0df80b10730882c40df573413b2761fb9",
+     "date": "2021-06-06 13:44",
+     "restrictions": null,
+     "credit_short": "Archive photo: MONUSCO Photos / CC BY-SA 2.0",
+     "credit_full": "“The Nyirangongo volcano, one of the most active in the Great Lakes region, erupted on Saturday, May 22, causing the displacement of populations who feared for their safety (51229714585).jpg” by MONUSCO Photos — CC BY-SA 2.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:The_Nyirangongo_volcano,_one_of_the_most_active_in_the_Great_Lakes_region,_erupted_on_Saturday,_May_22,_causing_the_displacement_of_populations_who_feared_for_their_safety_(51229714585).jpg",
+     "retrieved_at": "2026-12-31T22:35:55+00:00"
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "Conscription in Iran - Military service (6).jpg",
+     "creator": "Nima Najafzadeh",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Conscription_in_Iran_-_Military_service_(6).jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Conscription_in_Iran_-_Military_service_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "be31f2bb7e00d28d529e67e1f14d1310edb47e6298cd65872df47f3df9244b3c",
+     "date": "2021-03-17",
+     "restrictions": null,
+     "credit_short": "Archive photo: Nima Najafzadeh / CC BY-SA 4.0",
+     "credit_full": "“Conscription in Iran - Military service (6).jpg” by Nima Najafzadeh — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Conscription_in_Iran_-_Military_service_(6).jpg",
+     "retrieved_at": "2026-12-31T22:39:50+00:00"
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "title": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+     "creator": "Daniel Torok",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025)_(3x4).jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "3ea92dd5f55095504c88c7edf0919c8c94029497d15269750a075a5f25f6ce7e",
+     "date": "2025-06-02",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg” by Daniel Torok — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025)_(3x4).jpg",
+     "retrieved_at": "2026-12-31T22:41:00+00:00"
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "title": "Aerial view of White House and downtown, Washington, D.C LCCN2010630891.jpg",
+     "creator": "Carol M. Highsmith",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_White_House_and_downtown,_Washington,_D.C_LCCN2010630891.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Aerial_view_of_White_House_and_downtown%2C_Washington%2C_D.C_LCCN2010630891.jpg/3840px-Aerial_view_of_White_House_and_downtown%2C_Washington%2C_D.C_LCCN2010630891.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "53c6a9023a069bcd3430c0237225d5b5c89f40e1d3046059a755135e4abadc80",
+     "date": "Taken on 30 April 2007, 14:19 (according to Exif data)",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Aerial view of White House and downtown, Washington, D.C LCCN2010630891.jpg” by Carol M. Highsmith — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Aerial_view_of_White_House_and_downtown,_Washington,_D.C_LCCN2010630891.jpg",
+     "retrieved_at": "2026-12-31T22:42:11+00:00"
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "title": "Locatie Straat van Hormuz.PNG",
+     "creator": "edited by M.Minderhoud",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Locatie_Straat_van_Hormuz.PNG",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Locatie_Straat_van_Hormuz.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "f8dfb71a1b5b9d6e02f1086bc96c4e4a8fb66ddd3e6e7f84e881a8b4adc0dcfe",
+     "date": "2006-09-16 22:33:27",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Locatie Straat van Hormuz.PNG” by edited by M.Minderhoud — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Locatie_Straat_van_Hormuz.PNG",
+     "retrieved_at": "2026-12-31T22:44:31+00:00"
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "City Lights of the United States 2012.jpg",
+     "creator": "NASA Earth Observatory",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:City_Lights_of_the_United_States_2012.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/City_Lights_of_the_United_States_2012.jpg/3840px-City_Lights_of_the_United_States_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "cac1ee1e3d6f822acaa95110095c6c4da8d7b46d5c710de4bd004b4e5907df5b",
+     "date": "2012-12-05",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“City Lights of the United States 2012.jpg” by NASA Earth Observatory — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:City_Lights_of_the_United_States_2012.jpg",
+     "retrieved_at": "2026-12-31T22:48:40+00:00"
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "title": "Flag of Israel.svg",
+     "creator": "Israel Belkind and Fanny Abramovitch (original) “The Provisional Council of State Proclamation of the Flag of the State of Israel” of 25 Tishrei 5709 (28 October 1948) provides the official specification for the design of the Israeli flag. The color of the Magen David and the stripes of the Israeli flag is not precisely specified by the above legislation. The color depicted in the current version of the image is typical of flags used in Israel today, although individual flags can and do vary. The flag legislation officially specifies dimensions of 220 cm × 160 cm. However, the sizes of actual flags vary (although the aspect ratio is usually retained).",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Israel.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Israel.svg/3840px-Flag_of_Israel.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "2ac5f0e49509f34ec90d9602f983f693733abea0aaf6b1dd619552e3fe04c062",
+     "date": "1948-10-28",
+     "restrictions": "israelflag|insignia",
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of Israel.svg” by Israel Belkind and Fanny Abramovitch (original) “The Provisional Council of State Proclamation of the Flag of the State of Israel” of 25 Tishrei 5709 (28 October 1948) provides the official specification for the design of the Israeli flag. The color of the Magen David and the stripes of the Israeli flag is not precisely specified by the above legislation. The color depicted in the current version of the image is typical of flags used in Israel today, although individual flags can and do vary. The flag legislation officially specifies dimensions of 220 cm × 160 cm. However, the sizes of actual flags vary (although the aspect ratio is usually retained). — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_Israel.svg",
+     "retrieved_at": "2026-12-31T22:51:10+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "United States - Location Map (2013) - USA - UNOCHA.svg",
+     "creator": "UN Office for the Coordination of Humanitarian Affairs (OCHA)",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "share_alike": false,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:United_States_-_Location_Map_(2013)_-_USA_-_UNOCHA.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/United_States_-_Location_Map_%282013%29_-_USA_-_UNOCHA.svg/3840px-United_States_-_Location_Map_%282013%29_-_USA_-_UNOCHA.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "3834ca06a79988ed9329322f53b78825edc614c7e8169317a70d22f2a7e13f8b",
+     "date": "2013",
+     "restrictions": null,
+     "credit_short": "Archive photo: UN Office for the… / CC BY 3.0",
+     "credit_full": "“United States - Location Map (2013) - USA - UNOCHA.svg” by UN Office for the Coordination of Humanitarian Affairs (OCHA) — CC BY 3.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:United_States_-_Location_Map_(2013)_-_USA_-_UNOCHA.svg",
+     "retrieved_at": "2026-12-31T22:52:12+00:00"
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "Secretary Kerry Addresses Delegates Before Signing the COP21 Climate Change Agreement on Earth Day in New York (26514585581).jpg",
+     "creator": "U.S. Department of State from United States",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_(26514585581).jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_%2826514585581%29.jpg/3840px-Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_%2826514585581%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "deec791868128f8310e3118c4729bd57148bb19321799faa058eed025cdec581",
+     "date": "2016-04-22 09:10",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Secretary Kerry Addresses Delegates Before Signing the COP21 Climate Change Agreement on Earth Day in New York (26514585581).jpg” by U.S. Department of State from United States — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_(26514585581).jpg",
+     "retrieved_at": "2026-12-31T22:54:59+00:00"
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "title": "Flag of Palestine.svg",
+     "creator": "Orionist , previous versions by Makaristos , Mysid , etc.",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Palestine.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Palestine.svg/3840px-Flag_of_Palestine.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "f9a9ae5d75853c486e198d406a2718386cd20de350c5e5cf515ca555cb9f5b2f",
+     "date": "2010-08-14",
+     "restrictions": "insignia|noresize",
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of Palestine.svg” by Orionist , previous versions by Makaristos , Mysid , etc. — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_Palestine.svg",
+     "retrieved_at": "2026-12-31T22:57:27+00:00"
+    }
+   ],
+   "rejected": [
+    {
+     "scene": 7,
+     "provider": "commons",
+     "key": "commons:File:Secretary Kerry Addresses Delegates Before Signing the COP21 Climate Change Agreement on Earth Day in New York (26514585581).jpg",
+     "title": "Secretary Kerry Addresses Delegates Before Signing the COP21 Climate Change Agreement on Earth Day in New York (26514585",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2016"
+     ]
+    },
+    {
+     "scene": 7,
+     "provider": "commons",
+     "key": "commons:File:US Navy 091116-N-9797W-273 U.S. National Security Council member Samantha Powers, along with representatives from the United Nations, hold meetings with representatives from the Iraqi Ministry of Displacement and Migration.jpg",
+     "title": "US Navy 091116-N-9797W-273 U.S. National Security Council member Samantha Powers, along with representatives from the Un",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2009"
+     ]
+    },
+    {
+     "scene": 7,
+     "provider": "commons",
+     "key": "commons:File:Nzolo displacement camp (8595014596).jpg",
+     "title": "Nzolo displacement camp (8595014596).jpg",
+     "license": "OGL v1.0",
+     "reasons": [
+      "license:unrecognised or restrictive licence",
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 7,
+     "provider": "commons",
+     "key": "commons:File:Nzolo displacement camp (8595014586).jpg",
+     "title": "Nzolo displacement camp (8595014586).jpg",
+     "license": "OGL v1.0",
+     "reasons": [
+      "license:unrecognised or restrictive licence",
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 7,
+     "provider": "commons",
+     "key": "commons:File:FAN HOUSE INTERIOR. THREE MOTOR DRIVES FOR POSITIVE DISPLACEMENT BLOWERS LINE UP ON NORTH WALL. CONCRETE PEDESTALS. CAMERA FACES NORTHEAST. INL NEGATIVE NO. 4291.; Unknown HAER ID-33-G-276.tif",
+     "title": "FAN HOUSE INTERIOR. THREE MOTOR DRIVES FOR POSITIVE DISPLACEMENT BLOWERS LINE UP ON NORTH WALL. CONCRETE PEDESTALS. CAME",
+     "license": "Public domain",
+     "reasons": [
+      "mime:image/tiff",
+      "no_entity_match",
+      "event_photo_too_old:1968"
+     ]
+    },
+    {
+     "scene": 7,
+     "provider": "commons",
+     "key": "commons:File:The naval history of the United States (1896) (14784139262).jpg",
+     "title": "The naval history of the United States (1896) (14784139262).jpg",
+     "license": "No restrictions",
+     "reasons": [
+      "license:unrecognised or restrictive licence",
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 7,
+     "provider": "commons",
+     "key": "commons:File:Data on demolition and displacement in the West Bank.png",
+     "title": "Data on demolition and displacement in the West Bank.png",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "no_entity_match"
+     ]
+    },
+    {
+     "scene": 7,
+     "provider": "commons",
+     "key": "commons:File:Castle Company Sapper Demonstrates how to Prepare a Mine Displacement Charge (4737357).jpg",
+     "title": "Castle Company Sapper Demonstrates how to Prepare a Mine Displacement Charge (4737357).jpg",
+     "license": "Public domain",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_too_old:2018"
+     ]
+    },
+    {
+     "scene": 7,
+     "provider": "commons",
+     "key": "commons:File:Yamen was injured in his leg during his sixth displacement in Jabalia refugee camp, and he was forced to flee while wounded.jpg",
+     "title": "Yamen was injured in his leg during his sixth displacement in Jabalia refugee camp, and he was forced to flee while woun",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "graphic:wounded",
+      "no_entity_match"
+     ]
+    },
+    {
+     "scene": 7,
+     "provider": "commons",
+     "key": "commons:File:Meher Afroze Speech UN Headquarters Rural Women Climate-Induced Displacement 2018-03-20 (PID-0045037).jpg",
+     "title": "Meher Afroze Speech UN Headquarters Rural Women Climate-Induced Displacement 2018-03-20 (PID-0045037).jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2018"
+     ]
+    },
+    {
+     "scene": 7,
+     "provider": "commons",
+     "key": "commons:File:US Navy 061209-N-7770P-055 Workers from the United Nations High Commissioner for Refugees, UNHCR, and CARE gather bundles of shelters and mosquito nets that have been dropped from a U.S. Air Force C-130 cargo plane onto a field.jpg",
+     "title": "US Navy 061209-N-7770P-055 Workers from the United Nations High Commissioner for Refugees, UNHCR, and CARE gather bundle",
+     "license": "Public domain",
+     "reasons": [
+      "graphic:victim",
+      "event_photo_too_old:2006"
+     ]
+    },
+    {
+     "scene": 7,
+     "provider": "commons",
+     "key": "commons:File:US Navy 100125-N-5345W-193 Displaced Haitians wait in line for fresh drinking water from a United Nations water truck at the Lifeline Christian Ministries Mission in Grand Goave, Haiti.jpg",
+     "title": "US Navy 100125-N-5345W-193 Displaced Haitians wait in line for fresh drinking water from a United Nations water truck at",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2010"
+     ]
+    },
+    {
+     "scene": 7,
+     "provider": "commons",
+     "key": "commons:File:Food distribution at UN Shelter - Flickr - Al Jazeera English.jpg",
+     "title": "Food distribution at UN Shelter - Flickr - Al Jazeera English.jpg",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_too_old:2009"
+     ]
+    },
+    {
+     "scene": 7,
+     "provider": "commons",
+     "key": "commons:File:Alan Duncan meets the Head of the United Nations humanitarian agency Valerie Amos (8743189605).jpg",
+     "title": "Alan Duncan meets the Head of the United Nations humanitarian agency Valerie Amos (8743189605).jpg",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 7,
+     "provider": "commons",
+     "key": "commons:File:Shelter Cluster.jpg",
+     "title": "Shelter Cluster.jpg",
+     "license": "CC BY-SA 3.0",
+     "reasons": [
+      "too_small:2000x361",
+      "not_a_photo:logo",
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 7,
+     "provider": "commons",
+     "key": "commons:File:Paying it forward, 'Kings of Battle' Marines clean up homeless veterans shelter DVIDS351878.jpg",
+     "title": "Paying it forward, 'Kings of Battle' Marines clean up homeless veterans shelter DVIDS351878.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_too_old:2010"
+     ]
+    },
+    {
+     "scene": 7,
+     "provider": "commons",
+     "key": "commons:File:Paying it forward, 'Kings of Battle' Marines clean up homeless veterans shelter DVIDS351875.jpg",
+     "title": "Paying it forward, 'Kings of Battle' Marines clean up homeless veterans shelter DVIDS351875.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_too_old:2010"
+     ]
+    },
+    {
+     "scene": 7,
+     "provider": "commons",
+     "key": "commons:File:Secure Shelter (15247414334).jpg",
+     "title": "Secure Shelter (15247414334).jpg",
+     "license": "Public domain",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_too_old:2014"
+     ]
+    },
+    {
+     "scene": 7,
+     "provider": "commons",
+     "key": "commons:File:Shelter in place (5374934).jpg",
+     "title": "Shelter in place (5374934).jpg",
+     "license": "Public domain",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_too_old:2019"
+     ]
+    },
+    {
+     "scene": 7,
+     "provider": "commons",
+     "key": "commons:File:Air raid shelter in Nagasaki 02.jpg",
+     "title": "Air raid shelter in Nagasaki 02.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "no_entity_match"
+     ]
+    },
+    {
+     "scene": 7,
+     "provider": "commons",
+     "key": "commons:File:Air raid shelter in Nagasaki 01.jpg",
+     "title": "Air raid shelter in Nagasaki 01.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "no_entity_match"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Iran - Location Map (2013) - IRN - UNOCHA.svg",
+     "title": "Iran - Location Map (2013) - IRN - UNOCHA.svg",
+     "license": "CC BY 3.0",
+     "reasons": [
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Ali Khamenei at Afsari University 2019 3.jpg",
+     "title": "Ali Khamenei at Afsari University 2019 3.jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_too_old:2019"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Unknown Martyrs-Iran Qom City-Pardisan City- Photo by Mostafa Meraji (16).jpg",
+     "title": "Unknown Martyrs-Iran Qom City-Pardisan City- Photo by Mostafa Meraji (16).jpg",
+     "license": "CC0",
+     "reasons": [
+      "graphic:casualt",
+      "event_photo_too_old:2010"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Unknown Martyrs-Iran Qom City-Pardisan City- Photojournalist Mostafa Meraji (60).jpg",
+     "title": "Unknown Martyrs-Iran Qom City-Pardisan City- Photojournalist Mostafa Meraji (60).jpg",
+     "license": "CC0",
+     "reasons": [
+      "graphic:casualt",
+      "event_photo_too_old:2010"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Unknown Martyrs-Iran Qom City-Pardisan City- Photojournalist Mostafa Meraji (61).jpg",
+     "title": "Unknown Martyrs-Iran Qom City-Pardisan City- Photojournalist Mostafa Meraji (61).jpg",
+     "license": "CC0",
+     "reasons": [
+      "graphic:casualt",
+      "event_photo_too_old:2010"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Conscription in Iran - Military service (7).jpg",
+     "title": "Conscription in Iran - Military service (7).jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "graphic:killed"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Conscription in Iran - Military service (10).jpg",
+     "title": "Conscription in Iran - Military service (10).jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "graphic:killed"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Conscription in Iran - Military service (12).jpg",
+     "title": "Conscription in Iran - Military service (12).jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "graphic:killed"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Conscription in Iran - Military service (11).jpg",
+     "title": "Conscription in Iran - Military service (11).jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "graphic:killed"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Conscription in Iran - Military service (14).jpg",
+     "title": "Conscription in Iran - Military service (14).jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "graphic:killed"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Conscription in Iran - Military service (13).jpg",
+     "title": "Conscription in Iran - Military service (13).jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "graphic:killed"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Azadi Tower at night in low angle.jpg",
+     "title": "Azadi Tower at night in low angle.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2017"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Tehran in a clean day.jpg",
+     "title": "Tehran in a clean day.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2019"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:North of tehran.jpg",
+     "title": "North of tehran.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:2019"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:2018-09-26 Iran, Tehran, Azadi Tower (1).jpg",
+     "title": "2018-09-26 Iran, Tehran, Azadi Tower (1).jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2018"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:2018-09-26 Iran, Tehran, Azadi Tower (2).jpg",
+     "title": "2018-09-26 Iran, Tehran, Azadi Tower (2).jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2018"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:2018-09-26 Iran, Tehran, Azadi Tower (3).jpg",
+     "title": "2018-09-26 Iran, Tehran, Azadi Tower (3).jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2018"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:2018-09-26 Iran, Tehran, Azadi Tower (4).jpg",
+     "title": "2018-09-26 Iran, Tehran, Azadi Tower (4).jpg",
+     "license": "CC BY 4.0",
+     "reasons": [
+      "event_photo_too_old:2018"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Iran 1999 Tehran (1).jpg",
+     "title": "Iran 1999 Tehran (1).jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:1999"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Iran 1999 Tehran (2).jpg",
+     "title": "Iran 1999 Tehran (2).jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:1999"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Iran 1999 Tehran (3).jpg",
+     "title": "Iran 1999 Tehran (3).jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:1999"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Iran 1999 Tehran market.jpg",
+     "title": "Iran 1999 Tehran market.jpg",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "event_photo_too_old:1999"
+     ]
+    }
+   ]
+  }
+ }
+}
