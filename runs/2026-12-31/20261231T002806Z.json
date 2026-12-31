@@ -1,0 +1,438 @@
+{
+ "summary": {
+  "run_id": "20261231T002806Z",
+  "fmt": "short",
+  "dry_run": false,
+  "started": "2026-12-31T00:28:08+00:00",
+  "produced": [
+   {
+    "format": "short",
+    "title": "Global Humanitarian and Environmental Updates #Shorts",
+    "cluster_ids": [
+     "e998b9939d"
+    ],
+    "signature": [
+     "06",
+     "17",
+     "20212026",
+     "2026",
+     "2027",
+     "21",
+     "22",
+     "2228",
+     "27",
+     "28",
+     "29",
+     "30",
+     "31",
+     "52",
+     "actualizacion",
+     "africa",
+     "afrique",
+     "al",
+     "alimentaire",
+     "america",
+     "analysi",
+     "area",
+     "au",
+     "bref",
+     "bronce",
+     "cameroon",
+     "cameroun",
+     "caribbean",
+     "caribe",
+     "central",
+     "centrale",
+     "chile",
+     "congo",
+     "dashboard",
+     "date",
+     "de",
+     "dec",
+     "december",
+     "decembre",
+     "dernier",
+     "des",
+     "diciembre",
+     "dr",
+     "du",
+     "during",
+     "ebola",
+     "economic",
+     "el",
+     "emergency",
+     "en",
+     "ent:dr_congo",
+     "ent:sudan",
+     "ent:ukraine",
+     "ent:united_nations",
+     "environmental",
+     "et",
+     "evenement",
+     "event",
+     "evolution",
+     "food",
+     "glance",
+     "global",
+     "group",
+     "haut-uele",
+     "hazard",
+     "health",
+     "inclusion",
+     "insecurity",
+     "january",
+     "july",
+     "la",
+     "latin",
+     "latinoamerica",
+     "lean",
+     "linsecurite",
+     "los",
+     "louest",
+     "ltc",
+     "meeting",
+     "mexico",
+     "mine",
+     "minute",
+     "monitoring",
+     "n3",
+     "nigeria",
+     "nino",
+     "nutrition",
+     "nutritionnelle",
+     "october",
+     "ongoing",
+     "operationnelle",
+     "paraguay",
+     "partenaire",
+     "periode",
+     "poland",
+     "presence",
+     "protection",
+     "riposte",
+     "sahel",
+     "season",
+     "september",
+     "service",
+     "situacion",
+     "situation",
+     "six",
+     "soudure",
+     "south",
+     "sudan",
+     "summary",
+     "telecom",
+     "trend",
+     "ukraine",
+     "weather",
+     "week",
+     "weekly",
+     "west",
+     "who",
+     "working",
+     "world",
+     "year"
+    ],
+    "entities": [
+     "united_nations",
+     "dr_congo",
+     "ukraine",
+     "sudan"
+    ],
+    "claims": {
+     "confirmed": 4,
+     "reported": 1,
+     "unverified": 0
+    },
+    "manifest": "manifest_short_e998b9939d.json",
+    "status": "uploaded",
+    "video_id": "edMVSZgLr-8",
+    "url": "https://youtu.be/edMVSZgLr-8",
+    "privacy": "public",
+    "duration": 59.133008,
+    "file": "short_e998b9939d.mp4"
+   }
+  ],
+  "skipped": [
+   {
+    "cluster": "5cc14a8242",
+    "headline": "Russia and Ukraine exchange prisoners ahead of New Year ceasefires",
+    "reason": "script failed validation after retries: ['total narration must be 80-150 words, got 160 — shorten', \"scene 3: narration cites ['c3'] (not confirmed) but has no attribution ('according to…', 'X said…')\", \"scene 6: narration cites ['c6'] (not confirmed) but has no attribution ('according to…', 'X said…')\", \"scene 7: narration cites ['c5', 'c6'] (not confirmed) but has no attribution ('according to…', 'X said…')\"]"
+   }
+  ],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 27,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 7,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 1,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 8,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 31,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 10,
+    "error": null
+   },
+   "sky_world": {
+    "items": 6,
+    "error": null
+   },
+   "un_news": {
+    "items": 3,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 20,
+    "error": null
+   },
+   "iaea": {
+    "items": 0,
+    "error": null
+   },
+   "eu_council": {
+    "items": 0,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 1,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 13,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ConnectTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Max retries exceeded with url: /events/president/news/feed (Caused by ConnectTimeoutError(<HTTPConnection(host='en.kremlin.ru', port=80) at 0x7faed88a64e0>, 'Connection to en.kremlin.ru timed out. (connect timeout=20)'))"
+   }
+  },
+  "radar_only": []
+ },
+ "manifests": {
+  "manifest_short_e998b9939d.json": {
+   "run_id": "20261231T002806Z",
+   "title": "Global Humanitarian and Environmental Updates",
+   "used": [
+    {
+     "scene": 2,
+     "provider": "commons",
+     "title": "United Nations Command Holds Award Ceremony (9996311).jpg",
+     "creator": "Cpl. Luke Kern Choi",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:United_Nations_Command_Holds_Award_Ceremony_(9996311).jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/United_Nations_Command_Holds_Award_Ceremony_%289996311%29.jpg/3840px-United_Nations_Command_Holds_Award_Ceremony_%289996311%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "692564baf29137c0e2f69372456241533ee5a981eff4055daecb36cd316366e6",
+     "date": "Taken on 4 October 2026",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“United Nations Command Holds Award Ceremony (9996311).jpg” by Cpl. Luke Kern Choi — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:United_Nations_Command_Holds_Award_Ceremony_(9996311).jpg",
+     "retrieved_at": "2026-12-31T00:33:58+00:00"
+    },
+    {
+     "scene": 3,
+     "provider": "commons",
+     "title": "United States - Location Map (2013) - USA - UNOCHA.svg",
+     "creator": "UN Office for the Coordination of Humanitarian Affairs (OCHA)",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "share_alike": false,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:United_States_-_Location_Map_(2013)_-_USA_-_UNOCHA.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/United_States_-_Location_Map_%282013%29_-_USA_-_UNOCHA.svg/3840px-United_States_-_Location_Map_%282013%29_-_USA_-_UNOCHA.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "3834ca06a79988ed9329322f53b78825edc614c7e8169317a70d22f2a7e13f8b",
+     "date": "2013",
+     "restrictions": null,
+     "credit_short": "Archive photo: UN Office for the… / CC BY 3.0",
+     "credit_full": "“United States - Location Map (2013) - USA - UNOCHA.svg” by UN Office for the Coordination of Humanitarian Affairs (OCHA) — CC BY 3.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:United_States_-_Location_Map_(2013)_-_USA_-_UNOCHA.svg",
+     "retrieved_at": "2026-12-31T00:34:46+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "Secretary Kerry Addresses Delegates Before Signing the COP21 Climate Change Agreement on Earth Day in New York (26514585581).jpg",
+     "creator": "U.S. Department of State from United States",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_(26514585581).jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_%2826514585581%29.jpg/3840px-Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_%2826514585581%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "deec791868128f8310e3118c4729bd57148bb19321799faa058eed025cdec581",
+     "date": "2016-04-22 09:10",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Secretary Kerry Addresses Delegates Before Signing the COP21 Climate Change Agreement on Earth Day in New York (26514585581).jpg” by U.S. Department of State from United States — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_(26514585581).jpg",
+     "retrieved_at": "2026-12-31T00:35:33+00:00"
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "title": "Flag of the United Nations.svg",
+     "creator": "See File history below for details. Denelson83 , Zscout370 ve Madden",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Nations.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Flag_of_the_United_Nations.svg/3840px-Flag_of_the_United_Nations.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "4f16b8d492fd796df87b854a16bcff8c265313f3edab89f777f068384b9f8575",
+     "date": "2022-07-20 12:40:01",
+     "restrictions": "insignia",
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Flag of the United Nations.svg” by See File history below for details. Denelson83 , Zscout370 ve Madden — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Nations.svg",
+     "retrieved_at": "2026-12-31T00:36:16+00:00"
+    }
+   ],
+   "rejected": [
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Secretary Kerry Addresses Delegates Before Signing the COP21 Climate Change Agreement on Earth Day in New York (26514585581).jpg",
+     "title": "Secretary Kerry Addresses Delegates Before Signing the COP21 Climate Change Agreement on Earth Day in New York (26514585",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2016"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:US Navy 091116-N-9797W-273 U.S. National Security Council member Samantha Powers, along with representatives from the United Nations, hold meetings with representatives from the Iraqi Ministry of Displacement and Migration.jpg",
+     "title": "US Navy 091116-N-9797W-273 U.S. National Security Council member Samantha Powers, along with representatives from the Un",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2009"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Nzolo displacement camp (8595014596).jpg",
+     "title": "Nzolo displacement camp (8595014596).jpg",
+     "license": "OGL v1.0",
+     "reasons": [
+      "license:unrecognised or restrictive licence",
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Nzolo displacement camp (8595014586).jpg",
+     "title": "Nzolo displacement camp (8595014586).jpg",
+     "license": "OGL v1.0",
+     "reasons": [
+      "license:unrecognised or restrictive licence",
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:FAN HOUSE INTERIOR. THREE MOTOR DRIVES FOR POSITIVE DISPLACEMENT BLOWERS LINE UP ON NORTH WALL. CONCRETE PEDESTALS. CAMERA FACES NORTHEAST. INL NEGATIVE NO. 4291.; Unknown HAER ID-33-G-276.tif",
+     "title": "FAN HOUSE INTERIOR. THREE MOTOR DRIVES FOR POSITIVE DISPLACEMENT BLOWERS LINE UP ON NORTH WALL. CONCRETE PEDESTALS. CAME",
+     "license": "Public domain",
+     "reasons": [
+      "mime:image/tiff",
+      "no_entity_match",
+      "event_photo_too_old:1968"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:The naval history of the United States (1896) (14784139262).jpg",
+     "title": "The naval history of the United States (1896) (14784139262).jpg",
+     "license": "No restrictions",
+     "reasons": [
+      "license:unrecognised or restrictive licence",
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Data on demolition and displacement in the West Bank.png",
+     "title": "Data on demolition and displacement in the West Bank.png",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "no_entity_match"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Castle Company Sapper Demonstrates how to Prepare a Mine Displacement Charge (4737357).jpg",
+     "title": "Castle Company Sapper Demonstrates how to Prepare a Mine Displacement Charge (4737357).jpg",
+     "license": "Public domain",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_too_old:2018"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Yamen was injured in his leg during his sixth displacement in Jabalia refugee camp, and he was forced to flee while wounded.jpg",
+     "title": "Yamen was injured in his leg during his sixth displacement in Jabalia refugee camp, and he was forced to flee while woun",
+     "license": "CC BY-SA 4.0",
+     "reasons": [
+      "graphic:wounded",
+      "no_entity_match"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:Meher Afroze Speech UN Headquarters Rural Women Climate-Induced Displacement 2018-03-20 (PID-0045037).jpg",
+     "title": "Meher Afroze Speech UN Headquarters Rural Women Climate-Induced Displacement 2018-03-20 (PID-0045037).jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2018"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:UNEF.Canada.Panama.74.jpeg",
+     "title": "UNEF.Canada.Panama.74.jpeg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2006"
+     ]
+    },
+    {
+     "scene": 2,
+     "provider": "commons",
+     "key": "commons:File:United Nations Command Farewells Peace Builder (9384534).jpg",
+     "title": "United Nations Command Farewells Peace Builder (9384534).jpg",
+     "license": "Public domain",
+     "reasons": [
+      "not_a_photo:flag of"
+     ]
+    }
+   ]
+  }
+ }
+}
