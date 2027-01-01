@@ -2634,6 +2634,64 @@
    "privacy": "public",
    "ts": "2026-12-31T23:35:53+00:00",
    "id": "1798760153-34"
+  },
+  {
+   "format": "short",
+   "title": "Ukraine and Russia Implement Ceasefire #Shorts",
+   "cluster_ids": [
+    "218d21dec1"
+   ],
+   "signature": [
+    "2-day",
+    "ahead",
+    "attack",
+    "between",
+    "ceasefire",
+    "claim",
+    "despite",
+    "effect",
+    "ends",
+    "ent:kharkiv",
+    "ent:moscow",
+    "ent:russia",
+    "ent:ukraine",
+    "enter",
+    "exchange",
+    "hold",
+    "hope",
+    "outage",
+    "power",
+    "prisoner",
+    "reported",
+    "respite",
+    "russia",
+    "set",
+    "swap",
+    "take",
+    "threat",
+    "ukraine",
+    "ukrainian",
+    "violation",
+    "year"
+   ],
+   "entities": [
+    "ukraine",
+    "russia",
+    "moscow",
+    "kharkiv"
+   ],
+   "claims": {
+    "confirmed": 1,
+    "reported": 5,
+    "unverified": 0
+   },
+   "manifest": "manifest_short_218d21dec1.json",
+   "status": "uploaded",
+   "video_id": "S-vxiA8dte0",
+   "url": "https://youtu.be/S-vxiA8dte0",
+   "privacy": "public",
+   "ts": "2027-01-01T01:07:53+00:00",
+   "id": "1798765673-35"
   }
  ]
 }
