@@ -1,0 +1,540 @@
+{
+ "summary": {
+  "run_id": "20270101T222914Z",
+  "fmt": "long",
+  "dry_run": false,
+  "started": "2027-01-01T22:29:15+00:00",
+  "produced": [
+   {
+    "format": "long",
+    "title": "Daily world briefing: Updates on Gaza Strikes, West Bank… | UK withdraws diplomatic staff from…",
+    "cluster_ids": [
+     "39efca303d",
+     "7c24004537"
+    ],
+    "signature": [
+     "20",
+     "activity",
+     "attack",
+     "bank",
+     "burst",
+     "children",
+     "diplomatic",
+     "during",
+     "embassy",
+     "ent:gaza",
+     "ent:iran",
+     "ent:israel",
+     "ent:palestine",
+     "ent:trump",
+     "ent:united_kingdom",
+     "ent:united_states",
+     "ent:west_bank",
+     "foreign",
+     "fresh",
+     "gaza",
+     "injured",
+     "iran",
+     "israeli",
+     "jump",
+     "kill",
+     "least",
+     "medic",
+     "mulling",
+     "office",
+     "oil",
+     "palestinian",
+     "price",
+     "pulled",
+     "renewed",
+     "reportedly",
+     "settler",
+     "staff",
+     "strike",
+     "temporarily",
+     "trump",
+     "two",
+     "uk",
+     "weighing",
+     "west",
+     "witnesse"
+    ],
+    "entities": [
+     "israel",
+     "palestine",
+     "gaza",
+     "west_bank",
+     "trump",
+     "iran",
+     "united_states",
+     "united_kingdom"
+    ],
+    "claims": {
+     "confirmed": 2,
+     "reported": 9,
+     "unverified": 0
+    },
+    "manifest": "manifest_long_39efca303d.json",
+    "status": "uploaded",
+    "video_id": "KupVw0_wDdA",
+    "url": "https://youtu.be/KupVw0_wDdA",
+    "privacy": "public",
+    "duration": 154.916667,
+    "file": "long_20270101T222914Z.mp4"
+   }
+  ],
+  "skipped": [
+   {
+    "cluster": "39cad01ab0",
+    "headline": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+    "reason": "script failed validation after retries: ['need 5-10 scenes, got 4 — split the content into at least 5 scenes', 'total narration must be 150-300 words, got 139 — add about 21 words: give each claim 2-3 spoken sentences (what happened, who says so, why it matters) using ONLY the claims, no new facts']"
+   }
+  ],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 22,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 4,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 2,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 2,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 29,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 4,
+    "error": null
+   },
+   "sky_world": {
+    "items": 5,
+    "error": null
+   },
+   "un_news": {
+    "items": 1,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 4,
+    "error": null
+   },
+   "iaea": {
+    "items": 0,
+    "error": null
+   },
+   "eu_council": {
+    "items": 1,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 0,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 2,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ReadTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Read timed out. (read timeout=20)"
+   }
+  },
+  "radar_only": [
+   "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+   "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations",
+   "Ukraine war : Russian attack kills 6 , both sides say ceasefire violated",
+   "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+   "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations"
+  ]
+ },
+ "manifests": {
+  "manifest_long_39efca303d.json": {
+   "run_id": "20270101T222914Z",
+   "title": "Updates on Gaza Strikes, West Bank Incidents, and Israeli Leadership",
+   "used": [
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "Satellite image of Israel in January 2003.jpg",
+     "creator": "Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Satellite_image_of_Israel_in_January_2003.jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Satellite_image_of_Israel_in_January_2003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "92a9b13fc946723a4366579bec64bf66ac4a9869f09ea7425a4da0ead67a505e",
+     "date": "2003-02-17",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Satellite image of Israel in January 2003.jpg” by Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Satellite_image_of_Israel_in_January_2003.jpg",
+     "retrieved_at": "2027-01-01T22:43:17+00:00"
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "title": "Palace of Westminster from the dome on Methodist Central Hall.jpg",
+     "creator": "Colin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg/3840px-Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "e0d7d84437f176901250b041ed2987eac22addfb0ed1cdcc73ddf7469a19575f",
+     "date": "2014-09-21 16:12:35",
+     "restrictions": null,
+     "credit_short": "Archive photo: Colin / CC BY-SA 4.0",
+     "credit_full": "“Palace of Westminster from the dome on Methodist Central Hall.jpg” by Colin — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg",
+     "retrieved_at": "2027-01-01T22:45:28+00:00"
+    }
+   ],
+   "rejected": [
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Satellite image of Israel in January 2003.jpg",
+     "title": "Satellite image of Israel in January 2003.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2003"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "key": "commons:File:Часовая башня султана Абдул Хамида II - panoramio.jpg",
+     "title": "Часовая башня султана Абдул Хамида II - panoramio.jpg",
+     "license": "CC BY 3.0",
+     "reasons": [
+      "event_photo_too_old:2012"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:8ac52826-9d07-40ca-a819-0e7fb77fb18d",
+     "title": "United For Freedom For Palestine",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:ba22f050-227f-4bfc-8750-1562850a2a47",
+     "title": "Drumming for Justice",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:9019f03a-c28d-4893-a922-da4d0e41bc47",
+     "title": "We are working to make the whole world friends of Ukraine - address by President Volodymyr Zelenskyy.",
+     "license": "CC0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:d75f158a-b4b4-443e-b93c-2ed6f27df528",
+     "title": "NATO - NO FLY ZONE !",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:2559400d-b183-4c06-bcd7-b6bb815577d6",
+     "title": "Protesting against the occupation outside London's US embassy",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:012aafee-0da7-488d-9443-2b67e9d032d5",
+     "title": "Protesting US support for Israel's occupation and apartheid regime",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:51d36ba9-2702-4c01-93cd-68ae819b300a",
+     "title": "Bell AH-1 Cobra",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:6d649ebe-b52a-4a36-9274-8b1a6d03c6ce",
+     "title": "Boycott Puma",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:47768ad5-16c1-44ef-953e-5443e9326d66",
+     "title": "A reminder to Puma that Israel is an apartheid state.",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:7d42a7a6-f1a5-49db-800d-9722210c07c2",
+     "title": "A protester highlighting the situation for football in apartheid Israel",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:bc2c8a18-40fe-4b0c-8a04-c97bf4e73571",
+     "title": "North American P-51D-20-NA Mustang '472216 / HO-M' 'Miss Helen' (G-BIXL)",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:aa3941c7-d264-4e24-a541-9722c971451f",
+     "title": "National Guard Bureau",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:1098074f-939b-4cc0-abe9-87b626f44771",
+     "title": "Jewish Network for Palestine",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:02564ef9-f72d-4d6f-9360-6423ad7102a2",
+     "title": "51st Winston P. Wilson and 31st Armed Forces Skill at Arms Meeting Sniper Rifle Matches",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:ca4736a5-219c-43b5-8949-7cb365e1b117",
+     "title": "Amr Abdel Wahab",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:6f5723d3-42bd-4171-b6ca-b397182b511b",
+     "title": "US Navy Surgeon General, Rear Adm. Bruce Gillingham, meets with Surgeon General of Israel Defense Forces, Brig. Gen. Elo",
+     "license": "PDM",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:2b952dc5-9ff4-4c23-8d9c-069e8993da23",
+     "title": "US Navy Surgeon General, Rear Adm. Bruce Gillingham, meets with Surgeon General of Israel Defense Forces, Brig. Gen. Elo",
+     "license": "PDM",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:b3e81661-2c47-47c8-b131-5ce0f188fd84",
+     "title": "221121-A-YF786-7887",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:c08193ba-1e63-4861-812b-19eb522a6f39",
+     "title": "The Street Market (bazaar, souq) in the Old City of Jerusalem",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:8b1d1c4b-a157-4e3d-bec1-6538a0d0bbf8",
+     "title": "USUN Amb. Linda Thomas-Greenfield visit to Israel",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:ecb52f19-a250-481d-b33e-f7a6e2793648",
+     "title": "USUN Amb. Linda Thomas-Greenfield visit to Israel",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:4c56666a-3187-4680-bdac-9e478921d536",
+     "title": "USUN Amb. Linda Thomas-Greenfield visit to Israel",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:708cc01f-798b-48d5-8552-51598c626c08",
+     "title": "USUN Amb. Linda Thomas-Greenfield visit to Israel",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:5750773d-4fdb-4011-aa2b-109bca82c440",
+     "title": "USUN Amb. Linda Thomas-Greenfield visit to Israel",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:94cb9109-59a5-4eb0-8a37-f8c4abd91d88",
+     "title": "USUN Amb. Linda Thomas-Greenfield visit to Israel",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:9b391964-85af-4a65-a2bc-ec307e4932db",
+     "title": "USUN Amb. Linda Thomas-Greenfield visit to Israel",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:1d67cfd6-8cbc-444a-9c9e-1fb252a2f2ea",
+     "title": "USUN Amb. Linda Thomas-Greenfield visit to Israel",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:4e49aa64-4461-4cd4-a9e0-99a3afd0412d",
+     "title": "USUN Amb. Linda Thomas-Greenfield visit to Israel",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:eabd4f95-a53d-41c8-ba18-b09aabc3b0a2",
+     "title": "USUN Amb. Linda Thomas-Greenfield visit to Israel",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 4,
+     "provider": "openverse",
+     "key": "openverse:3d6bcc05-730a-4aee-a377-b9290e919fc0",
+     "title": "USUN Amb. Linda Thomas-Greenfield visit to Israel",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    }
+   ]
+  }
+ }
+}
