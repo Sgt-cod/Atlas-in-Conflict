@@ -1,0 +1,785 @@
+{
+ "summary": {
+  "run_id": "20270102T142728Z",
+  "fmt": "short",
+  "dry_run": false,
+  "started": "2027-01-02T14:27:29+00:00",
+  "produced": [
+   {
+    "format": "short",
+    "title": "US and Israel Launch Joint Military Strikes Targeting Iran #Shorts",
+    "cluster_ids": [
+     "a8c9dca2f7"
+    ],
+    "signature": [
+     "10",
+     "abdul",
+     "across",
+     "aftermath",
+     "again",
+     "against",
+     "aide",
+     "alert",
+     "alternative",
+     "analysi",
+     "attack",
+     "back",
+     "bank",
+     "bowen",
+     "burnham",
+     "calculated",
+     "call",
+     "casualtie",
+     "citie",
+     "clear",
+     "cloud",
+     "conference",
+     "congress",
+     "consider",
+     "criticise",
+     "cuba",
+     "danger",
+     "decade",
+     "defiance",
+     "discuss",
+     "east",
+     "el-sayed",
+     "end",
+     "enemy",
+     "ent:iran",
+     "ent:israel",
+     "ent:trump",
+     "ent:united_states",
+     "fight",
+     "fire",
+     "following",
+     "fresh",
+     "gamble",
+     "give",
+     "grow",
+     "gulf",
+     "happen",
+     "hasnt",
+     "hit",
+     "hold",
+     "home",
+     "house",
+     "how",
+     "huge",
+     "intelligence",
+     "iran",
+     "iranian",
+     "israel",
+     "israeli",
+     "issued",
+     "jeremy",
+     "justification",
+     "key",
+     "lame-duck",
+     "lashe",
+     "launch",
+     "launched",
+     "leadership",
+     "little",
+     "madness",
+     "meet",
+     "middle",
+     "military",
+     "missile",
+     "moment",
+     "mount",
+     "nation",
+     "next",
+     "objective",
+     "occupied",
+     "offer",
+     "old",
+     "one",
+     "option",
+     "photo",
+     "pledge",
+     "power",
+     "presidency",
+     "prompt",
+     "prove",
+     "rally",
+     "react",
+     "readie",
+     "reignite",
+     "release",
+     "renewed",
+     "reportedly",
+     "response",
+     "resume",
+     "retaliate",
+     "retaliation",
+     "return",
+     "security",
+     "sending",
+     "show",
+     "sky",
+     "smoke",
+     "strategic",
+     "street",
+     "strike",
+     "successful",
+     "take",
+     "time",
+     "top",
+     "trump",
+     "unfolded",
+     "urged",
+     "us-israel",
+     "us-israeli",
+     "vows",
+     "war",
+     "wars",
+     "watch",
+     "wave",
+     "weaker",
+     "west",
+     "what",
+     "white",
+     "why",
+     "world"
+    ],
+    "entities": [
+     "iran",
+     "united_states",
+     "israel",
+     "trump"
+    ],
+    "claims": {
+     "confirmed": 1,
+     "reported": 7,
+     "unverified": 0
+    },
+    "manifest": "manifest_short_a8c9dca2f7.json",
+    "status": "uploaded",
+    "video_id": "xMK7T93Dc64",
+    "url": "https://youtu.be/xMK7T93Dc64",
+    "privacy": "public",
+    "duration": 52.466667,
+    "file": "short_a8c9dca2f7.mp4"
+   }
+  ],
+  "skipped": [],
+  "errors": [],
+  "feed_health": {
+   "bbc_world": {
+    "items": 20,
+    "error": null
+   },
+   "bbc_europe": {
+    "items": 3,
+    "error": null
+   },
+   "bbc_middle_east": {
+    "items": 6,
+    "error": null
+   },
+   "bbc_asia": {
+    "items": 4,
+    "error": null
+   },
+   "guardian_world": {
+    "items": 28,
+    "error": null
+   },
+   "aljazeera_en": {
+    "items": 25,
+    "error": null
+   },
+   "npr_world": {
+    "items": 7,
+    "error": null
+   },
+   "sky_world": {
+    "items": 3,
+    "error": null
+   },
+   "un_news": {
+    "items": 3,
+    "error": null
+   },
+   "reliefweb": {
+    "items": 1,
+    "error": null
+   },
+   "iaea": {
+    "items": 0,
+    "error": null
+   },
+   "eu_council": {
+    "items": 2,
+    "error": null
+   },
+   "uk_mod": {
+    "items": 0,
+    "error": null
+   },
+   "uk_fcdo": {
+    "items": 19,
+    "error": null
+   },
+   "kremlin_en": {
+    "items": 0,
+    "error": "RuntimeError: GET http://en.kremlin.ru/events/president/news/feed failed: ReadTimeout: HTTPConnectionPool(host='en.kremlin.ru', port=80): Read timed out. (read timeout=20)"
+   }
+  },
+  "radar_only": [
+   "Iran Former Chief Nuclear Negotiator Saeed Jalili Killed in US - Israeli Strikes",
+   "Who was Saeed Jalili , top Iranian official confirmed dead in strikes ? ",
+   "Iran says armed forces will make US , Israel  regret this crime  after fresh strikes",
+   "Khamenei fate uncertain as US - Israeli strikes hit Iran leadership",
+   "Jutarnji list - Bijela kuća : Pogledajte ove dokumente , Iran je pripremao atentat na Trumpa ! "
+  ]
+ },
+ "manifests": {
+  "manifest_short_a8c9dca2f7.json": {
+   "run_id": "20270102T142728Z",
+   "title": "US and Israel Launch Joint Military Strikes Targeting Iran",
+   "used": [
+    {
+     "scene": 2,
+     "provider": "commons",
+     "title": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+     "creator": "Daniel Torok",
+     "license": "Public domain",
+     "license_url": "",
+     "share_alike": false,
+     "attribution_required": false,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025)_(3x4).jpg",
+     "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "sha256": "3ea92dd5f55095504c88c7edf0919c8c94029497d15269750a075a5f25f6ce7e",
+     "date": "2025-06-02",
+     "restrictions": null,
+     "credit_short": "Archive photo (Public domain)",
+     "credit_full": "“Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg” by Daniel Torok — Public domain — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025)_(3x4).jpg",
+     "retrieved_at": "2027-01-02T14:33:16+00:00"
+    },
+    {
+     "scene": 4,
+     "provider": "commons",
+     "title": "Palace of Westminster from the dome on Methodist Central Hall.jpg",
+     "creator": "Colin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "share_alike": true,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg/3840px-Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "e0d7d84437f176901250b041ed2987eac22addfb0ed1cdcc73ddf7469a19575f",
+     "date": "2014-09-21 16:12:35",
+     "restrictions": null,
+     "credit_short": "Archive photo: Colin / CC BY-SA 4.0",
+     "credit_full": "“Palace of Westminster from the dome on Methodist Central Hall.jpg” by Colin — CC BY-SA 4.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg",
+     "retrieved_at": "2027-01-02T14:35:37+00:00"
+    },
+    {
+     "scene": 5,
+     "provider": "commons",
+     "title": "United States - Location Map (2013) - USA - UNOCHA.svg",
+     "creator": "UN Office for the Coordination of Humanitarian Affairs (OCHA)",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "share_alike": false,
+     "attribution_required": true,
+     "page_url": "https://commons.wikimedia.org/wiki/File:United_States_-_Location_Map_(2013)_-_USA_-_UNOCHA.svg",
+     "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/United_States_-_Location_Map_%282013%29_-_USA_-_UNOCHA.svg/3840px-United_States_-_Location_Map_%282013%29_-_USA_-_UNOCHA.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "sha256": "3834ca06a79988ed9329322f53b78825edc614c7e8169317a70d22f2a7e13f8b",
+     "date": "2013",
+     "restrictions": null,
+     "credit_short": "Archive photo: UN Office for the… / CC BY 3.0",
+     "credit_full": "“United States - Location Map (2013) - USA - UNOCHA.svg” by UN Office for the Coordination of Humanitarian Affairs (OCHA) — CC BY 3.0 — via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:United_States_-_Location_Map_(2013)_-_USA_-_UNOCHA.svg",
+     "retrieved_at": "2027-01-02T14:36:50+00:00"
+    }
+   ],
+   "rejected": [
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:United States - Location Map (2013) - USA - UNOCHA.svg",
+     "title": "United States - Location Map (2013) - USA - UNOCHA.svg",
+     "license": "CC BY 3.0",
+     "reasons": [
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Satellite image of Israel in January 2003.jpg",
+     "title": "Satellite image of Israel in January 2003.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2003"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Часовая башня султана Абдул Хамида II - panoramio.jpg",
+     "title": "Часовая башня султана Абдул Хамида II - panoramio.jpg",
+     "license": "CC BY 3.0",
+     "reasons": [
+      "event_photo_too_old:2012"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Iran - Location Map (2013) - IRN - UNOCHA.svg",
+     "title": "Iran - Location Map (2013) - IRN - UNOCHA.svg",
+     "license": "CC BY 3.0",
+     "reasons": [
+      "event_photo_too_old:2013"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:CVW-5 Apr2007.jpg",
+     "title": "CVW-5 Apr2007.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2007"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:US Navy 090711-N-9712C-011 Two F-A-18 Hornets assigned to Strike Fighter Squadron (VFA) 204 and two F-15 Strike Eagles assigned to the Louisiana Air National Guard 159th Fighter Wing fly in an echelon formation.jpg",
+     "title": "US Navy 090711-N-9712C-011 Two F-A-18 Hornets assigned to Strike Fighter Squadron (VFA) 204 and two F-15 Strike Eagles a",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2009"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:US Navy 090711-N-9712C-007 ight F-A-18 Hornets assigned the River Rattlers, Strike Fighter Squadron (VFA) 204, fly in a column formation over southern Louisiana's wetlands during a photo exercise.jpg",
+     "title": "US Navy 090711-N-9712C-007 ight F-A-18 Hornets assigned the River Rattlers, Strike Fighter Squadron (VFA) 204, fly in a ",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2009"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:4th FW Strike Eagles assist shuttle launch.jpg",
+     "title": "4th FW Strike Eagles assist shuttle launch.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2010"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Strike Fighter Squadron 115 (United States Navy) insignia, 2004.png",
+     "title": "Strike Fighter Squadron 115 (United States Navy) insignia, 2004.png",
+     "license": "Public domain",
+     "reasons": [
+      "not_a_photo:emblem",
+      "event_photo_too_old:2004"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Green Flag West 11-08.jpg",
+     "title": "Green Flag West 11-08.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2011"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Reconstruction - Strikes - United States - Camp of the Eleventh Cavalry Colorado Strike duty, 1914. - NARA - 55249733.jpg",
+     "title": "Reconstruction - Strikes - United States - Camp of the Eleventh Cavalry Colorado Strike duty, 1914. - NARA - 55249733.jp",
+     "license": "Public domain",
+     "reasons": [
+      "too_small:2000x392",
+      "event_photo_too_old:1917"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Strike for God and (...) 25th United States Colored Troops LCCN98506833.jpg",
+     "title": "Strike for God and (...) 25th United States Colored Troops LCCN98506833.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Latvian Military Police escorting Saber Strike 17 (11-20).jpg",
+     "title": "Latvian Military Police escorting Saber Strike 17 (11-20).jpg",
+     "license": "Public domain",
+     "reasons": [
+      "event_photo_too_old:2017"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Strike Fighter Squadron 303 (United States Navy) insignia, 1994.png",
+     "title": "Strike Fighter Squadron 303 (United States Navy) insignia, 1994.png",
+     "license": "Public domain",
+     "reasons": [
+      "not_a_photo:emblem",
+      "event_photo_too_old:1994"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Strike Fighter Squadron 305 (United States Navy) insignia, 1994.png",
+     "title": "Strike Fighter Squadron 305 (United States Navy) insignia, 1994.png",
+     "license": "Public domain",
+     "reasons": [
+      "not_a_photo:emblem",
+      "event_photo_too_old:1994"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "commons",
+     "key": "commons:File:Seal of United States Strike Command.jpg",
+     "title": "Seal of United States Strike Command.jpg",
+     "license": "Public domain",
+     "reasons": [
+      "not_a_photo:seal of",
+      "event_photo_too_old:1962"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:43764c02-5691-4c90-847b-2e4189481c6a",
+     "title": "Lockheed Martin F-35C Lightning II (BuNo 169601) (with VMFA-314 at Miramar NAS) and McDonnell Douglas F/A-18A-15-MC Horn",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:f17fb127-057d-43ba-83cc-a273c678fba3",
+     "title": "Lockheed Martin F-35C Lightning II (BuNo 169601) (with VMFA-314 at Miramar NAS) and McDonnell Douglas (now Boeing) F/A-1",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:cef13739-cdda-412e-ae5b-4ed29aa30f4b",
+     "title": "Lockheed Martin F-35C 'Lightning II' (BuNo 169601) (with VMFA-314 at Miramar NAS)",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:fc94744a-74fe-421d-aa5e-58ed8ce57548",
+     "title": "Lockheed Martin F-35C Lightning II (BuNo 169601) (with VMFA-314 at Miramar NAS) and McDonnell Douglas (now Boeing) F/A-1",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:9dd50273-e252-4fec-a7ab-450d27a22a7a",
+     "title": "Lockheed Martin F-35C Lightning II (BuNo 169601) (with VMFA-314 at Miramar NAS) and McDonnell Douglas (now Boeing) F/A-1",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:63abc31d-cfac-4820-a7f2-8b50e4eb4390",
+     "title": "Lockheed Martin F-35C Lightning II (BuNo 169601) (with VMFA-314 at Miramar NAS) and McDonnell Douglas (now Boeing) F/A-1",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:d2e8dea7-6502-4d52-bef3-8f862bbf043f",
+     "title": "Lockheed Martin F-35C Lightning II (BuNo 169601) (with VMFA-314 at Miramar NAS) and McDonnell Douglas (now Boeing) F/A-1",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:50299150-8e15-49f1-8a0a-0cc4d917bd45",
+     "title": "McDonnell Douglas F-15E-63-MC Strike Eagle ‘00-3002 / LN’",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:d7184bc2-828f-485c-b949-c17ac41dfe66",
+     "title": "McDonnell Douglas F-15E-52-MC Strike Eagle ‘91-331 / LN’ (91-0331)",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:3365b0ac-d9b7-477c-a775-057295ef3a62",
+     "title": "McDonnell Douglas F-15E-48-MC Strike Eagle ‘89-505 / SJ’ (89-0505)",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:93aaf88b-ca86-4b71-a305-d88553d1fc0c",
+     "title": "Winter Strike 22",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:52a2ed01-52cf-4d2d-a772-67dfae903cc4",
+     "title": "Minnesota National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:9604196e-765a-4013-aa32-afa961b31146",
+     "title": "Massachusetts National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:40f3d607-95ea-4c6c-a0f3-ccaf1c1216c0",
+     "title": "Iowa and Texas National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:74a4fe7e-a1ea-4714-902c-7695adde3d00",
+     "title": "Whiteman Air Force Base - Personnel",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:85c01050-42bb-46f8-8065-f9b64c8f6560",
+     "title": "NB-00014 - CF-101 Voodoo",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:6b098dfa-f018-46c4-ae6b-5136f44b65be",
+     "title": "Third Nor'easter in 10 Days Impacts New England",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:d4725abe-c205-48fa-92d6-99b0dd4417a4",
+     "title": "Nebraska National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:e33755fa-f15a-4587-b77d-b04c761603a0",
+     "title": "U.S. Navy Recovers Fighter Jet That Was Blown Off Aircraft Carrier In Mediterranean Sea During Heavy Weather",
+     "license": "CC0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:3162dc1d-f2aa-4a27-84a6-dfcb66a8b0e9",
+     "title": "New Jersey National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:34b2f54c-86bf-4d78-b299-34ee959147c3",
+     "title": "Missouri National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:0242a807-d069-464b-864f-00693731df54",
+     "title": "Cultural Garden, Central Concourse, Terminal 2, Daniel K. Inouye International Airport, Honolulu, HI",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:1602bce4-f3db-4a89-9a7d-38222a29eb1a",
+     "title": "Boeing C-32A ‘90017’ (09-0017)",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:776d3c2c-4291-4865-a825-98aae6a72495",
+     "title": "Phone Booths, Diamond Head Concourse Terminal 2, Daniel K. Inouye International Airport, Honolulu, HI",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:28ef5065-1331-4609-85b8-df7501aa4435",
+     "title": "Congresswoman Mace visits McEntire Joint National Guard Base, South Carolina",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:4d19f7f0-6cef-486e-8919-eb8264066a0e",
+     "title": "South Carolina National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:d64e750c-311d-4297-bdca-94c34b621a78",
+     "title": "Operation Noble Defender",
+     "license": "PDM",
+     "reasons": [
+      "no_entity_match",
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:7bb075cc-bdbd-4bdf-948d-831b53b42682",
+     "title": "2311 Casa HC-144B Ocean Sentry United States Coast Guard Opa Locka 18.1.23",
+     "license": "CC BY-SA 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:5ee042c8-55ea-4fdc-8319-4df047881b40",
+     "title": "Vermont National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    },
+    {
+     "scene": 1,
+     "provider": "openverse",
+     "key": "openverse:5c3ac0d6-8024-4004-bbfa-8f79f9376dc9",
+     "title": "Vermont National Guard",
+     "license": "CC BY 2.0",
+     "reasons": [
+      "event_photo_unknown_date"
+     ]
+    }
+   ]
+  }
+ }
+}
