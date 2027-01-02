@@ -2769,6 +2769,54 @@
    "privacy": "public",
    "ts": "2027-01-01T23:14:16+00:00",
    "id": "1798845256-36"
+  },
+  {
+   "format": "short",
+   "title": "Gaza Strikes and West Bank Incidents Reported #Shorts",
+   "cluster_ids": [
+    "39efca303d"
+   ],
+   "signature": [
+    "20",
+    "attack",
+    "bank",
+    "children",
+    "during",
+    "ent:gaza",
+    "ent:israel",
+    "ent:palestine",
+    "ent:west_bank",
+    "gaza",
+    "injured",
+    "israeli",
+    "kill",
+    "least",
+    "medic",
+    "palestinian",
+    "settler",
+    "strike",
+    "two",
+    "west",
+    "witnesse"
+   ],
+   "entities": [
+    "israel",
+    "palestine",
+    "gaza",
+    "west_bank"
+   ],
+   "claims": {
+    "confirmed": 0,
+    "reported": 4,
+    "unverified": 0
+   },
+   "manifest": "manifest_short_39efca303d.json",
+   "status": "uploaded",
+   "video_id": "nEgYsXj5qxA",
+   "url": "https://youtu.be/nEgYsXj5qxA",
+   "privacy": "public",
+   "ts": "2027-01-02T01:12:47+00:00",
+   "id": "1798852367-37"
   }
  ]
 }
